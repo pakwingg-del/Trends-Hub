@@ -10,137 +10,185 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 73,
+      "keywords_count": 80,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-11-28 06:31:12"
+      "last_updated_hkt": "2026-11-28 21:31:00"
     }
   },
   "trending_seeds": [
     {
-      "query": "gayle king",
-      "search_volume": 50000,
+      "query": "p. j. gallagher",
+      "search_volume": 200000,
       "increase": 1000,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "GkNM4Xica1xTlFpYmlpcEp-SWJI4a_J5BgYGRvWXyssWpeYtCg2G8udMSUPmq_35aI_CX3beFYV_VEQcRf_NNSdQ5HefYkORz9ScjsLfdTADha-4ZCuEDwAZ9EIc"
-    },
-    {
-      "query": "jojo siwa",
-      "search_volume": 50000,
-      "increase": 700,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "444IP3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvUX88MXpeYtCg2G8JUPnLqGzOeb-60Ima--fYMylH_ukfNidQgbALKzJag"
-    },
-    {
-      "query": "body netflix series",
-      "search_volume": 2000,
-      "increase": 600,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "DvR_5Hica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRvUpoX6LUvMWhQZD-St7MlD4y7LkUfixRx8i81VLonmR-WpTDVejqD91QBvCBwDd4C7L"
-    },
-    {
-      "query": "super saiyan",
-      "search_volume": 10000,
-      "increase": 500,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "eo5nGHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRnXvV8sWpeYtCg2G8j92HYDwAdVFE2o"
-    },
-    {
-      "query": "martha stewart",
-      "search_volume": 2000,
-      "increase": 500,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "KJZa8nica1xTlFpYmlpcEp-SWJI4e_J5BgYGRvUHkfyLUvMWhQZD-S-dTqLwH7y-iMKPvzsNhf90uRIK_0jjExR-9KRnKPxbR-8h89WCrx5C5que7z2BzFfZtKwPwgcAVdRLrQ"
-    },
-    {
-      "query": "konstantin lifschitz",
-      "search_volume": 20000,
-      "increase": 400,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "aCjB5nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvW7V_csSkldFBoMANhlDW4"
-    },
-    {
-      "query": "matt rogers",
-      "search_volume": 5000,
-      "increase": 400,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "sCSuEHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvW7MrmLUvMWhQYDANCdDHA"
-    },
-    {
-      "query": "dustin hoffman",
-      "search_volume": 1000,
-      "increase": 400,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "hS0ikHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvUZBjMXpeYtCg2G8lcvuY3MV4uu10Lmq8xlKkTmq26QY0DhF637BOEDACo3KPM"
-    },
-    {
-      "query": "brad pitt",
-      "search_volume": 20000,
-      "increase": 300,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "MroWgnica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRvVlD-QXpeYtCg2G8rfOa0fhF_5qQeFXPCtC4b_aq4jCXyDricJ_duUXCn__01vIfLWCo3wofK7qxSh8NikWZL7Kb5liCB8AeEZNiQ"
-    },
-    {
-      "query": "prime video",
-      "search_volume": 20000,
-      "increase": 300,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "U0dW_3ica1xTlFpYmlpcEp-SWJI4f_J5BgYGRvWln8oWpeYtCg2G8NVuC-5C5qvu_OOOIp_DPx2Zrx6R8h5FXiBODkX-nAM_irxvtQwKX3T7ehT1bHznUPhhVZko6v9_2YAi_2UKDwr_9b5qFH41F5QPAPe9XPg"
-    },
-    {
-      "query": "awkwafina",
-      "search_volume": 10000,
-      "increase": 300,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "nRmKtHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRrXdgfWLUvMWhQZD-OpL119F4T_ceR2Zr3KzeDMyX7Vf-haEDwAulyXU"
-    },
-    {
-      "query": "pj gallagher",
-      "search_volume": 10000,
-      "increase": 300,
       "categories": [
         "entertainment"
       ],
       "news_token": "gfmokXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvU3D_0XpeYtCg0GANZ6DSY"
     },
     {
-      "query": "matt damon family home life",
+      "query": "john stamos",
+      "search_volume": 20000,
+      "increase": 1000,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "1TSLB3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvV__5oWpeYtCg2G8DWYXM2Q-eq3MsxR5StYkPnKz5TrkfmqqxYJQ_gAJKooUQ"
+    },
+    {
+      "query": "kelly osbourne",
       "search_volume": 10000,
-      "increase": 300,
+      "increase": 1000,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "MDpVrXica1xTlFpYmlpcEp-SWJI4b_J5BgYGRvW2F_GLUvMWhQZD-V_FfiHz1a5uikTma7BO6UXmy-fNuIPMV-rKzENRz_x7PwqfxeYhMl8ludIExb5sxUoU97xUXoYi___zGRT-_lAeFPX_3q-F8AFMllnz"
+    },
+    {
+      "query": "anthony ramos",
+      "search_volume": 10000,
+      "increase": 900,
+      "categories": [
+        "entertainment",
+        "hobbies_and_leisure"
+      ],
+      "news_token": "D2Oal3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvWVM00WpeYtCg0GANEiDIA"
+    },
+    {
+      "query": "jojo",
+      "search_volume": 20000,
+      "increase": 800,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "Nu64nXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvUX88MXpeYtCg2efO6R82J1KBssxzf3WxEyX_nAqWsQPgDClh_U"
+    },
+    {
+      "query": "queen latifah",
+      "search_volume": 20000,
+      "increase": 700,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "r1ZqAXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRg2mRMZFqXmLQoMhfPUveh-R-SrJlSbIfA3GZVdR1P-dMxWFf3w9LwpffZMSMl91hZ0qMl8tfP4jCB8AOQk56A"
+    },
+    {
+      "query": "jim caviezel",
+      "search_volume": 20000,
+      "increase": 500,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "M9O5xnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvW9nbaLUvMWhQZD-X97e5D5KjfttyHzlb9a_oTwAe6MH28"
+    },
+    {
+      "query": "chris pratt",
+      "search_volume": 5000,
+      "increase": 500,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "BC89IHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRjX_z1GLUvMWhQZD-BoMdgnIfHXBGaUofOYiQxT-s9Z7KPxfH2SR-WrHZ-oh81WO2x2H8AG9nTS0"
+    },
+    {
+      "query": "julianne hough",
+      "search_volume": 2000,
+      "increase": 500,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "jCHfTXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRtVnBn8WpeYtCg2G8NWT9vOg8L_ofUThH9gti8xXsP_ZgSIf0hoA4QMAf7IqRg"
+    },
+    {
+      "query": "brad pitt",
+      "search_volume": 20000,
+      "increase": 400,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "_EzdeHica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRvWt89oXpeYtCg2G8iueFaHw_6TtReG_2quIwn925RcKf__TWyj8ZQ_kUfhBopbIfDWu6sUofDYpFlT7XMRR5AuO8kH4AL67TRE"
+    },
+    {
+      "query": "martha stewart",
+      "search_volume": 5000,
+      "increase": 400,
+      "categories": [
+        "entertainment",
+        "hobbies_and_leisure"
+      ],
+      "news_token": "7UKGB3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRvV_79cuSs1bFBoM5T-I5EfmazBfW4Ei_1fAEIWv-bIchf-5Zgaqea8vIvPVgq8eQuarbFrWB-EDAGWWPfQ"
+    },
+    {
+      "query": "jack mcbrayer",
+      "search_volume": 2000,
+      "increase": 400,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "t0DWTnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRg3GZVcXpeYtCg2G8FWSK02Q-eprbwpA-AAPRBe-"
+    },
+    {
+      "query": "matt damon family home life",
+      "search_volume": 1000,
+      "increase": 400,
       "categories": [
         "entertainment"
       ],
       "news_token": "l-5RE3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvWQ7zcWpeYtCg0GANWRDS0"
     },
     {
-      "query": "chris pratt",
+      "query": "heather locklear",
+      "search_volume": 200,
+      "increase": 400,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "fkJ6_Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvW3yzQWpeYtCg0GANOaDMU"
+    },
+    {
+      "query": "november 1963",
+      "search_volume": 20000,
+      "increase": 300,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "5JPWo3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvV3vaKLUvMWhQZD-V1mzBA-AMQHEac"
+    },
+    {
+      "query": "super saiyan",
+      "search_volume": 10000,
+      "increase": 300,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "CD681nica1xTlFpYmlpcEp-SWJI4efJ5BgYGRnXvV8sWpeYtCg2G8DUYdlcg89U_dh2A8AEmMBjo"
+    },
+    {
+      "query": "soul train awards 2026",
+      "search_volume": 10000,
+      "increase": 300,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "fXQa1Xica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvW9YbsXpeYtCg2G8j_Ke6DwP02qQuYrrxath_AB3xEeRw"
+    },
+    {
+      "query": "wayne newton",
+      "search_volume": 2000,
+      "increase": 300,
+      "categories": [
+        "politics",
+        "entertainment"
+      ],
+      "news_token": "4_88uXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvVX2ayLUvMWhQYDANCyDGQ"
+    },
+    {
+      "query": "tina fey",
       "search_volume": 2000,
       "increase": 300,
       "categories": [
         "entertainment"
       ],
-      "news_token": "Ttl-q3ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRjX_z1GLUvMWhQZD-OqCM0pR-M9aP6DwF7GdQJVvWY7MV-ufcBuFf3ymHjJf5bjdcRR5P6sbKOa5n2xD4S-JPgDhAwBz-kiG"
+      "news_token": "9cMVM3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRvVmpZBFqXmLQoOh_JeP81D4C82fIvNV63iNUOTfhLci89UeFEgj81XWv-xE4ee0yCPzla8Kz4HwAambOuE"
     },
     {
       "query": "arnold schwarzenegger",
@@ -149,34 +197,16 @@
       "categories": [
         "entertainment"
       ],
-      "news_token": "iFQBgnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvVzb3cuSs1bFBoM5Z-_pAfhAwDhHROX"
+      "news_token": "VI9yUHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvWfR58tSs1bFBoM5Z97uxOFf_6SHgrf4Gg0hA8ANecgHw"
     },
     {
-      "query": "jonathan frakes",
-      "search_volume": 10000,
+      "query": "chrisean rock",
+      "search_volume": 2000,
       "increase": 200,
       "categories": [
         "entertainment"
       ],
-      "news_token": "wg8K9Xica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRnXzmXMXpeYtCg0GAM__DHc"
-    },
-    {
-      "query": "amazon prime video",
-      "search_volume": 10000,
-      "increase": 200,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "9DqnAXica1xTlFpYmlpcEp-SWJI4f_J5BgYGRvUN26YvSs1bFBoM5bPxnUPhL_1UhsxX4xQMQpGf55SOIp_k34Mi736yDUXet1oGRT4i5T0K__W-ahR-ad16FP0Pjlij8P3v_0HmK6_OmoDMV1U_WAXhAwDEuF3i"
-    },
-    {
-      "query": "prime",
-      "search_volume": 10000,
-      "increase": 200,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "hx1icnica1xTlFpYmlpcEp-SWJJ4h0Fm8nkGBgZGdTa-c4tS8xaFBkP5KlHzUPj3901H4b9jDEPhr3spjcJPWLUema-8TDwJRf7goUnIfNWdf9xR5M-2n0Hmq-Xwo9q_9FMZivz_LxtQ-AJxcijqI1Leo_DPOfCjqBfdjuJeNd9qGRT1m54koPC_TOFB4YdVZaLwq7mqkflK5Rf3ovhXj9MAha9-sAqZr1L44iCKeRu2ofr_9T6o-QBcCqqA"
+      "news_token": "wRGOBHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRg2m5cqLUvMWhQZD-OqvZnVA-AC66hIt"
     },
     {
       "query": "drummer",
@@ -185,7 +215,16 @@
       "categories": [
         "entertainment"
       ],
-      "news_token": "_Gsxonica1xTlFpYmlpcEp-SWJI4e_J5BgYGRvVb5kWLUvMWhQZD-QsC16Dwp0qdRuEfajiLwo9pckLhP__UgcJ__SgWhX9qsyAyX43N-TMK_1WiBjJf5Xv-TwgfAGJMSNk"
+      "news_token": "mljf83ica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRvUFgWsWpeYtCg2G8m-ZF6Hwp0qdRuH_Zl6Lwv-hfw2Ff6jhLAo_pskJhc_1Mg2Zr8bm_BmF_ypRA5mv8j3_JwqftwKqHgDDtU2A"
+    },
+    {
+      "query": "dustin hoffman",
+      "search_volume": 1000,
+      "increase": 200,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "ubwL4Xica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvUZBjMXpeYtCg2G8lcvuY3MV4uu10KR_5vEgcxXmctUiMxXLVr3CcIHAD6oKY4"
     },
     {
       "query": "the rookie north",
@@ -197,15 +236,40 @@
       "news_token": "7YuDwXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRnWWQwGLUvMWhQZD-YdiPyLzlRw0t0P4ABKsF98"
     },
     {
-      "query": "walmart pokemon black friday",
-      "search_volume": 500,
-      "increase": 200,
+      "query": "pedro pascal",
+      "search_volume": 5000,
+      "increase": 100,
       "categories": [
-        "shopping",
-        "games",
         "entertainment"
       ],
-      "news_token": "Ksmjsnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRjWbPv1FqXmLQoMhfPWyqRrIfLVLlaYo8nzrjSF8AJvBHII"
+      "news_token": "RC2wC3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvWq4KpFqXmLQoMhfA3GEiUUPuvOBch8dfZ_Iij8L-EWED4Ag_oiDA"
+    },
+    {
+      "query": "brandon armstrong",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "Uop3RHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRrXlmZyLUvMWhQZD-Oovj72F8AHGxxMI"
+    },
+    {
+      "query": "david boreanaz",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "-lSmfXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRrWYq6KLUvMWhQZD-CryjcHIfPX3qjEQPgADRhdD"
+    },
+    {
+      "query": "estafa",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "bACFtXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRvW1hjMWpRYvCg2G8oua45D5GqyTniDz1f5dU0PhP7V7jqK_8q0Tin5G9tso8s9Z3FDkWfoTIHwAycs6fw"
     },
     {
       "query": "naruto",
@@ -214,52 +278,25 @@
       "categories": [
         "entertainment"
       ],
-      "news_token": "QY7_u3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvU1aYyLUvMWhQZD-fNfy6Dwv4q1ovBj5kui8O85o8rPzJKH8AEZnyih"
+      "news_token": "Cqt94Hica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvU1aYyLUvMWhQZD-THzJVH4P-fNRuF_FWtF5qs8PWgG4QMAwbgj9A"
     },
     {
-      "query": "skyler gisondo",
+      "query": "peacock black friday deal",
       "search_volume": 5000,
       "increase": 100,
       "categories": [
         "entertainment"
       ],
-      "news_token": "lp41Lnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRnVlo7JFqXmLQoOh_HlVG5H5atH1Wsh81RWMe5H5KvMlPkL4AJzrItI"
+      "news_token": "X68LRHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRjWNP88XpeYtCg2G8o-KiCPz1cVqFqDwOT2ZUPjss2xR-L_FoHwA9EwnJw"
     },
     {
-      "query": "people",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "6I2g6nica1xTlFpYmlpcEp-SWJI4a_J5BgYGRrX_n88sSs1bFBoM5e8P5UHmq79UXobCfzE_HIV_Qv47Cr_FbT8K_9Wqfyj8D1d2o9jXUOiAwn-VqAHhAwDInEQq"
-    },
-    {
-      "query": "esther perel",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "LHuo1nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRtVP38MWpeYtCg0GANd9DUc"
-    },
-    {
-      "query": "november 1963",
+      "query": "mike flanagan netflix gothic thriller",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
         "entertainment"
       ],
-      "news_token": "GQu24Xica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvV3vaKLUvMWhQYDANJWDJo"
-    },
-    {
-      "query": "malin akerman",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "KYJ9EHica1xTlFpYmlpcEp-SWJJ4h0Fs8nkGBgZG9fNiexel5i0KDYbyxWt2o_Afq1xD4c-5OAWFXxP1BpmvrBTSiSK_pmIqCv9JaioK_-yMYmS-mv7jiyjyM0_XofCjv6xA4a-ULkXhPxXyQearLtwegMxX4d31GUX9sYfPUPhnnjag8J-1-KO6X30llH_uh82WPGQ5xbVLGCF8AFGei2o"
+      "news_token": "KrTDd3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvXXE-wXpeYtCg2G8t9suwbhAwDVAROG"
     },
     {
       "query": "tia mowry",
@@ -271,13 +308,13 @@
       "news_token": "tXCCKHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvWnut8XpeYtCg0GANUzDRM"
     },
     {
-      "query": "soul train awards",
+      "query": "malin akerman",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
         "entertainment"
       ],
-      "news_token": "s9_aAXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvW9YbsXpeYtCg2G8j9NqkLhf5T3QOYrrxath_AB6XEeRw"
+      "news_token": "hUMzhHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRg2GU06LUvMWhQZD-OriNbtR-OfF9qLwH6tcQ-HPuTgFwgcAu44kDQ"
     },
     {
       "query": "whitney leavitt",
@@ -289,22 +326,42 @@
       "news_token": "0pg60Hica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvWEVesXpeYtCg2G8r-s34zMV5U41g3hAwA1ixkU"
     },
     {
-      "query": "david boreanaz",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "STpY9Hica1xTlFpYmlpcEp-SWJI4afJ5BgYGRrWYq6KLUvMWhQZD-CryjcEQPgC9EhGJ"
-    },
-    {
-      "query": "amy poehler",
+      "query": "harry potter tv series",
       "search_volume": 1000,
       "increase": 100,
       "categories": [
         "entertainment"
       ],
-      "news_token": "7UhdHnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRvVmpZBFqXmLQoMhfNU6XiNkvvrLx3ko_KcrJyDzVda_7ESRfxPeiiKf0yKPzFe-KjwHwgcAKKk1jg"
+      "news_token": "IkHcuHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvXtiasXpeYtCg2G8l-waqPwf3cuR-Hnb8lB4f9LZUfma7Aw90H4AFgqKRE"
+    },
+    {
+      "query": "jeff koons",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "hobbies_and_leisure",
+        "shopping",
+        "entertainment"
+      ],
+      "news_token": "D6xUfHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRg1WVoZFqXmLQoMhfLWZ10JQ-EsbnkD4AOoCF3M"
+    },
+    {
+      "query": "jamie miller babydoll",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "WBtVhHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRrVtKY6LUvMWhQZD-MqH9pxD5qu7ywWiyOup3oTwAco0HWg"
+    },
+    {
+      "query": "the rolling stones foreign tongues, loose lips",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "y3TI3Xica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRnWzNV8XpeYtCg0GANL2DOE"
     },
     {
       "query": "channing tatum",
@@ -313,25 +370,80 @@
       "categories": [
         "entertainment"
       ],
-      "news_token": "WBSTg3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvVr354vSs1bFBoM5Z-ZwofMV9s06R4K_6CNHYr6qOfzkPmqKuv3QvgAxKorZQ"
+      "news_token": "QSi973ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRvVr354vSs1bFBoM5f-dW4HCvyuNyj8zhQ-Zr3bQxg6Fv2nSPRT1Uc_nQfgAs1Exow"
     },
     {
-      "query": "one piece live action season 3",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "B_2YIXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvUXgayLUvMWhQYDAM_QDEg"
-    },
-    {
-      "query": "jim caviezel",
+      "query": "ricky martin",
       "search_volume": 500,
       "increase": 100,
       "categories": [
         "entertainment"
       ],
-      "news_token": "S9kEu3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvW9nbaLUvMWhQYDANGVDI0"
+      "news_token": "F6Ox2Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvU3jD2LUosXhQYDANE5DIg"
+    },
+    {
+      "query": "foxone",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "uztfqXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvWog-mLUvMWhQYDANEADIw"
+    },
+    {
+      "query": "alexandra daddario",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "q-vhG3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvUTJxoXpeYtCg2G8ldes0bhnzy-F4X_mPsbMl81cqktivz-BcwQPgC2_SsT"
+    },
+    {
+      "query": "greta gerwig",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "m00kkHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvWNptmLUvMWhQZD-EqJ3NuQ-epSXDshfAADcBbp"
+    },
+    {
+      "query": "mariska hargitay",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "_jxztnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvWaxWsXpeYtCg2G8GWEHacg89XE1VHkVQXXpEL4AK2yHJs"
+    },
+    {
+      "query": "denzel washington",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "BJfo0Xica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRvXnu5UXpeYtCg2G8n9qrkfhG_lNROarBR9sR-ar3vq2GEXeQzwbRZ6xyAvCBwAw_S78"
+    },
+    {
+      "query": "violent night 2",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "Y4VkvHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRrXa418WpeYtCg0GANY8DUE"
+    },
+    {
+      "query": "duck hodges",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "entertainment",
+        "hobbies_and_leisure"
+      ],
+      "news_token": "pTge9nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvXfR7MWpeYtCg0GANbeDTQ"
     },
     {
       "query": "jimmy fallon",
@@ -340,120 +452,108 @@
       "categories": [
         "entertainment"
       ],
-      "news_token": "QGDnz3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvWF5k8XpeYtCg2G8l-v0UDhXyzlRuHXlN6D8AHfdR6E"
+      "news_token": "0cLnFHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvWF5k8XpeYtCg0GANKhDMc"
     },
     {
-      "query": "michael douglas",
+      "query": "gordon ramsay",
       "search_volume": 500,
       "increase": 100,
       "categories": [
         "entertainment"
       ],
-      "news_token": "UEgI2Xica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRvWrbHcXpeYtCg2G8JX7nlWi8Ofd_IDMV3_WGobMV3uwXBGZr-IVWI-i_-iRZ8h8xbesryB8ANz-N9Q"
+      "news_token": "ZwusLXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRnUrl6WLUvMWhQZD-U_PMKDwn6TOQuEvNNdD5qsYT46F8AHIIiMP"
     },
     {
-      "query": "duck hodges",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "4zLSu3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRrVnohsXpeYtCg0GANKIDLU"
-    },
-    {
-      "query": "kristen bell",
-      "search_volume": 500,
+      "query": "julianne hough broadway",
+      "search_volume": 200,
       "increase": 100,
       "categories": [
         "entertainment",
         "hobbies_and_leisure"
       ],
-      "news_token": "5b6EQHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRvX3zpKLUvMWhQZD-W-a96PwY7eIo_DvyrCh8Oc5WiHzlb56FSPzVVfbeUP4AOpcLl4"
+      "news_token": "-vo52nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvUveh8XpeYtCg0GANWYDR0"
     },
     {
-      "query": "thriller television series",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "Pc_FLnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRrVjSbcWpeYtCg2G8NUnviqE8AHWkRNB"
-    },
-    {
-      "query": "rocker coonhound",
-      "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "hobbies_and_leisure",
-        "pets_and_animals",
-        "entertainment"
-      ],
-      "news_token": "R6wwhnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRnVjbt1FqXmLQoMByFsLdQ"
-    },
-    {
-      "query": "cardi b",
+      "query": "ana de armas",
       "search_volume": 200,
       "increase": 100,
       "categories": [
         "entertainment"
       ],
-      "news_token": "KWZhQHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRvXX6jWLUvMWhQZD-GripQeQ-er2S3ag8I9630fhX284i8I_7_AHhS__4R6EDwA_yjFF"
+      "news_token": "P6lQynica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvU_6uKLUvMWhQYDAM-yDEQ"
     },
     {
-      "query": "barnes and nobles",
+      "query": "singer",
+      "search_volume": 100,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "2vsqvnica1xTlFpYmlpcEp-SWJI4a_J5BgYGRvXQJWyLUvMWhQZD-fY8ySj8foFDKPz9mqYo_GkFOSj8V1krUPiTljah8BOqtFH48w4_QearqUn-gvABtco_eA"
+    },
+    {
+      "query": "john wick",
+      "search_volume": 100,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "ldqad3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRrVbDvqLUvMWhQZD-Or23HNR-JtTrqDwj04oQeG_3RcI4QMAwNIkEQ"
+    },
+    {
+      "query": "guy fieri new look",
       "search_volume": 5000,
       "increase": 75,
       "categories": [
         "entertainment",
-        "shopping"
+        "beauty_and_fashion"
       ],
-      "news_token": "Fsmetnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvXHF28sSs1bFBoM4av9MNsG4QMA45ITww"
+      "news_token": "gGAy5Xica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvXHT50XpeYtCg0GANX1DRU"
     },
     {
       "query": "the hunting wives cast",
-      "search_volume": 2000,
+      "search_volume": 5000,
       "increase": 75,
       "categories": [
         "entertainment"
       ],
-      "news_token": "9FiKpnica1xTlFpYmlpcEp-SWJI4a_J5BgYGRnXxmt2LUvMWhQZD-efF9qLwd3c1IPOVlUI6kfmKa5cwoqg__usACv-J-koU_pmnKOapP2vxR-HXRL2B8AHFOUKB"
+      "news_token": "ybU6rXica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRnXxmt2LUvMWhQZD-efF9qLwd3c1oPD_r2BF5isrhXQi8xXXLmFE5qvN0GVB5mswnHJCMe_nMQcUeRZ-bRT9TxYcgfLP_bDZkgdhAwC570tn"
     },
     {
-      "query": "nicole scherzinger",
+      "query": "mark harmon",
       "search_volume": 2000,
       "increase": 75,
       "categories": [
         "entertainment"
       ],
-      "news_token": "x83qYXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvWHvccXpeYtCg0GANa_DT8"
+      "news_token": "_MWJRHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRg2GKOdFqXmLQoMhfPW7799B-AC7XRKs"
     },
     {
-      "query": "bill nye",
+      "query": "gayle king's son in law",
       "search_volume": 2000,
       "increase": 75,
       "categories": [
         "entertainment"
       ],
-      "news_token": "hXBfznica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvW7zH6LUvMWhQZD-Tdl3CB8AL5ZEb0"
+      "news_token": "OuA8uXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvWXyssWpeYtCg0GANLQDLw"
+    },
+    {
+      "query": "did rylee arnold break up with her boyfriend",
+      "search_volume": 500,
+      "increase": 75,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "oPGvUHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvVulf-LUvMWhQYDANH5DLg"
     },
     {
       "query": "ciara",
-      "search_volume": 1000,
+      "search_volume": 500,
       "increase": 75,
       "categories": [
         "entertainment"
       ],
-      "news_token": "W6UQs3ica1xTlFpYmlpcEp-SWJJ4h0Fk8nkGBgZG9XeZnotS8xaFBkP5C8z4UPgfHtSh8N-aZqDw3539iMJP8eNH4b9atQiF_2b7MxT-S4FwFH6sw24Uft4-dmS-mkCcHAp_p8lJFPUu14NR5PXPpaHwmTLmovB52tSQ-aovfQqR-cqOC-cg85X2lJdB-ACAa3rG"
-    },
-    {
-      "query": "seatgeek",
-      "search_volume": 1000,
-      "increase": 75,
-      "categories": [
-        "entertainment",
-        "shopping"
-      ],
-      "news_token": "7ZqdqHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvX8mO2LUvMWhQYDANDFDIw"
+      "news_token": "PM2sHnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvV3mZ6LUvMWhQZD-R8e1KHwF5jxQfgALvkYcA"
     },
     {
       "query": "simone biles",
@@ -462,16 +562,16 @@
       "categories": [
         "entertainment"
       ],
-      "news_token": "GbseBnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvVDdd8XpeYtCg2G8lvc9kP4ANgPExQ"
+      "news_token": "98cN6Hica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvVDdd8XpeYtCg2G8n-uf4XCb3Hbj8zXYCh2gfABFi4e8g"
     },
     {
-      "query": "the great british bake off",
-      "search_volume": 500,
+      "query": "new harry potter series",
+      "search_volume": 200,
       "increase": 75,
       "categories": [
         "entertainment"
       ],
-      "news_token": "iNNEPnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRnVH8dBFqXmLQoOh_OpVmSj8Jl4WFP5dqQgUvj8LG4QPAGutIKg"
+      "news_token": "4CC6f3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRvX8LTmLUvMWhQZD-Y6uTCj8353Lkfkqc-w7UfgyE68h81WzO98h89UsU_ehqE_eZQXhAwAD2zTC"
     },
     {
       "query": "jodie foster",
@@ -480,61 +580,16 @@
       "categories": [
         "entertainment"
       ],
-      "news_token": "QIz4vHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRnXNBWsXpeYtCg2G8h-Kr0Hhy1-TQeE__sMC4QMAxgUd9g"
+      "news_token": "zo-Y3Hica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRnXNBWsXpeYtCg2G8v-9_4vCfyi-BoUvf00GhS9iKA3hAwAT2COn"
     },
     {
-      "query": "presley gerber",
-      "search_volume": 200,
-      "increase": 75,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "z7t-rXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvVqruOLUvMWhQZD-amzLqHwbzvpIPOVghI5kfmKXXP6IHwAvsAi_Q"
-    },
-    {
-      "query": "melissa gilbert",
-      "search_volume": 200,
-      "increase": 75,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "w0HwX3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvWTacaLUvMWhQZD-XPLM5H5yiJWlyB8ABHMF5k"
-    },
-    {
-      "query": "natalie harp",
+      "query": "photos",
       "search_volume": 100,
       "increase": 75,
       "categories": [
         "entertainment"
       ],
-      "news_token": "TexIOHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRrUaLbdFqXmLQoMBzIkL9Q"
-    },
-    {
-      "query": "hbo max black friday deal",
-      "search_volume": 10000,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "DNCy1nica1xTlFpYmlpcEp-SWJI4d_J5BgYGRjWNP88XpeYtCg2G8NXFahag8A9unILCfxcrgcxXO5mYi8LfzyWMwj8lnIDC3z35Iwr_qIg4Cv9O9XEU_vfwOyj2b3qCYp76s_UCED4AwjlT4g"
-    },
-    {
-      "query": "black panther",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "oi6AD3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvWLk5gXpeYtCg2G8j3vuyPz1WydHFHkfX6fQuGrelog81V2z8yE8AELECiB"
-    },
-    {
-      "query": "tim robinson",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "BQbWm3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvX65v2LUvMWhQYDANLFDMs"
+      "news_token": "3r5O6Hica1xTlFpYmlpcEp-SWJI4a_J5BgYGRvXq7m-LUvMWhQZD-CrJlSbIfHWV179Q-Ktj56HwuaV4UfiL06xQ-P4_PiHz1RKmb0WR5_t4EYXPkw2VBwCKUECx"
     },
     {
       "query": "stephen nedoroscik",
@@ -546,16 +601,6 @@
       "news_token": "9RGrc3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvUXUhmLUvMWhQYDANDNDHQ"
     },
     {
-      "query": "guy fieri new look",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "entertainment",
-        "beauty_and_fashion"
-      ],
-      "news_token": "gGAy5Xica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvXHT50XpeYtCg0GANX1DRU"
-    },
-    {
       "query": "eduardo santamarina",
       "search_volume": 2000,
       "increase": 50,
@@ -565,31 +610,59 @@
       "news_token": "4dxZlnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvUTKwIXpRYvCg0GANOQDNA"
     },
     {
-      "query": "tulsa king episode 7",
+      "query": "new christmas movies 2026",
       "search_volume": 2000,
       "increase": 50,
       "categories": [
         "entertainment"
       ],
-      "news_token": "sbZAt3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvWHp20XpeYtCg0GANTpDPM"
+      "news_token": "gir0dXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRnU2vnOLUvMWhQZD-eteSqPw3zGGofD7l1ih8FWi5qHwE1atR-YrfU64CeEDALszLwg"
     },
     {
-      "query": "meta",
+      "query": "mockingjay part 2",
       "search_volume": 2000,
       "increase": 50,
       "categories": [
         "entertainment"
       ],
-      "news_token": "lzgNQXica1xTlFpYmlpcEp-SWJI4d_J5BgYGRvX7L0IWpeYtCg2G8NW2BvxH4X_ctAyF__VfKDJf_enppSj8d4xyKPzOPbtR9B96ZI3C39jOisLf0KqKov_Yx28o_HP2j1DUn-9Kh_ABxJFXXw"
+      "news_token": "nSXwBXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvWZzdcXpeYtCg2G8h-8NofwAdZSE0k"
     },
     {
-      "query": "rumer willis",
+      "query": "robin givens",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "beauty_and_fashion",
+        "entertainment"
+      ],
+      "news_token": "kKhSSnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvXbT8MWpeYtCg0GANYyDSA"
+    },
+    {
+      "query": "paw patrol",
       "search_volume": 1000,
       "increase": 50,
       "categories": [
         "entertainment"
       ],
-      "news_token": "aVWclHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRnUNTaFFqXmLQoMByCsLbQ"
+      "news_token": "O3jaiHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRtUTUdsWpeYtCg2G8FW8y14h89Wecygh89UvFGyF8AHb0R5r"
+    },
+    {
+      "query": "chris garza",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "Ejhktnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvW__DqLUvMWhQYDAM-ODEI"
+    },
+    {
+      "query": "kim matula",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "O3RRYXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvXdXQ2LUvMWhQYDANNgDM8"
     },
     {
       "query": "rhea durham",
@@ -601,6 +674,15 @@
       "news_token": "WLZwlnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvVXLJKLUvMWhQYDAM4GDBE"
     },
     {
+      "query": "rumer willis",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "aVWclHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRnUNTaFFqXmLQoMByCsLbQ"
+    },
+    {
       "query": "christmas movies on netflix",
       "search_volume": 1000,
       "increase": 50,
@@ -610,13 +692,51 @@
       "news_token": "C-lAM3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRnWt00aLUvMWhQZD-SpR8yB8ALsVEZc"
     },
     {
+      "query": "full house",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "6qJTu3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvVNT5YvSs1bFBoM5WfEVaHwlz9bjcxXdZxzDpmvdDdAA8IHABvhJOA"
+    },
+    {
+      "query": "universal studios orlando",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "entertainment",
+        "travel_and_transportation"
+      ],
+      "news_token": "xlK9PHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvXab2mLUvMWhQZD-Go_Tk9G5quvt36BIn8zsxnCBwAIhh-s"
+    },
+    {
+      "query": "the challenge",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "Trpr7Hica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvXXFs2LUvMWhQZD-cu8LiDzlQ9szIXwASkpGN4"
+    },
+    {
       "query": "rachel boston",
       "search_volume": 500,
       "increase": 50,
       "categories": [
         "entertainment"
       ],
-      "news_token": "rZ6tuXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvXNt5UXpeYtCg2G8t9euYrCf3-RH8IHAD-YGbQ"
+      "news_token": "yBXJZXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvXNt5UXpeYtCg2G8t9euQrhAwDU_xOb"
+    },
+    {
+      "query": "common",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "entertainment",
+        "hobbies_and_leisure"
+      ],
+      "news_token": "yIfmu3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRg2Gk22LUvMWhQZD-Gr3kzOQ-eordiaj8H-rxaLw_564g8L_JxiEwt8bthvF_JuL3FHk98xZBOEDABz_PSA"
     },
     {
       "query": "robert wagner",
@@ -625,62 +745,7 @@
       "categories": [
         "entertainment"
       ],
-      "news_token": "PPe5jnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvXDu9gXpeYtCg2G8jvU85D5ylbaryF8AA-1F4s"
-    },
-    {
-      "query": "kelly ripa",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "cjSr4Xica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvUi95-LUvMWhQZD-MoLl8ij8F9VtiLz1V4_3wLhAwDhTx9j"
-    },
-    {
-      "query": "robin givens",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "beauty_and_fashion",
-        "entertainment"
-      ],
-      "news_token": "kKhSSnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvXbT8MWpeYtCg0GANYyDSA"
-    },
-    {
-      "query": "is jeopardy on tonight",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "UBTUhXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvXdYbcWpeYtCg0GANQ2DPU"
-    },
-    {
-      "query": "nathan fillion",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "VPasqHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvW6WKtFqXmLQoOhfJZDASj8Q7EfIXwAA4EX2Q"
-    },
-    {
-      "query": "the pitt season 3",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "4_KWOHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRrWTibmLUvMWhQYDANIHDKA"
-    },
-    {
-      "query": "kaley cuoco",
-      "search_volume": 100,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "6VD143ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRnV_89mLUvMWhQZD-WvD9JH5ipfO1UD4AAjkGAc"
+      "news_token": "aKJUXHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvXDu9gXpeYtCg0GANHZDI4"
     }
   ]
 }

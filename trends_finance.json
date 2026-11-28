@@ -10,301 +10,195 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 31,
+      "keywords_count": 20,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-11-28 06:31:10"
+      "last_updated_hkt": "2026-11-28 21:30:57"
     }
   },
   "trending_seeds": [
     {
-      "query": "is the stock market open today",
-      "search_volume": 50000,
-      "increase": 600,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "CgXgX3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRrWrxpWLUvMWhQZD-Kr79zsi89Wfnl6KzFf7YbYNlS_HDuEDAAydJMM"
-    },
-    {
-      "query": "black friday sale deals",
-      "search_volume": 50000,
-      "increase": 500,
-      "categories": [
-        "other"
-      ],
-      "news_token": "NH2unXicVZRfSFNhGIePN3qj5IUkhBE6PSfaEmk0CIIJKsnIKDKCiNaioxQSmhs6xdlQuxArQQrqruUsyjJULEly_luosOVMoTUZuukUVJh_mOUm3Xix5_Lh-Z33fN_7vd9n7X4oV5nkaqP-rsFo8AllHW5BEBLEibR0m_zAdu3qIc-WDsaz1Bu8Df_r3BF4h1IBr_r7Cb7d5YSPXPeBffU_kD8e7ALvOOfAzcPF4MFwH-qdjIbiOXuvIYL8jaMDyE8U9MN7_V9Z36kB30rrBK8v_kO9zy058OPWA_hMPdanqHSPYr1G9X48Z9lbAqj3-wr7-a0jDB5etCA_8PgR2BLeAE_mf8D3HvNZsPZnMtjdWg52qLEeaemUDFZ11oAvRi9wnu68h3-XeBneqtuEN1l6eJ4jWI80E2L_V-77UW9Pg_OXRl4t8P91bcivvhXAsdN_kLc7MP-SLamE81B-E_61i_0bjY2Bl8t2ka_0nIdfOtiC3-jyghfmM8GbeZc4r1-09JGn4KbAm3jOmUxohZ9e04ENOxXsd08qOKRRY76PPTOhflHvEPLbKc_BQTmKfKy9kP9vU6I_OhXfn-6XVbw_fsyPONV3gv38jvsgLU_bkZ9Tm8El9RlYX7rrI98PlR4-moLzEPO2PMjXBl6A3bON4DNa3GexVJnI_Y1vs39m3q8GhYv5Xb6_ybn5nP_qGfihLJyX-MR7D_tbyTjs53-ssW8-"
-    },
-    {
-      "query": "united fidelity bank",
-      "search_volume": 2000,
-      "increase": 500,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "6dSUmXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvX3LecWpeYtCg0GANcmDUs"
-    },
-    {
-      "query": "peso mexicano",
-      "search_volume": 10000,
-      "increase": 200,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "XRXEzXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvVVC1YtSi1eFBoMANSxDQM"
-    },
-    {
-      "query": "tear gas",
-      "search_volume": 10000,
-      "increase": 200,
-      "categories": [
-        "health"
-      ],
-      "news_token": "G8uconica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRrUNrcaLUvMWhQZD-OrCK2ej8B3PLkHht4gvReE_cIxC5queZNRF5iu_Pr4Kma-2oa0PwgcACaE1Sw"
-    },
-    {
-      "query": "are banks open today",
-      "search_volume": 5000,
-      "increase": 200,
-      "categories": [
-        "hobbies_and_leisure"
-      ],
-      "news_token": "gl5rKnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRrWrJtcXpeYtCg2G8FXims4j89V-mG2D8AEvtRkM"
-    },
-    {
-      "query": "walmart pokemon black friday",
-      "search_volume": 500,
-      "increase": 200,
-      "categories": [
-        "shopping",
-        "games",
-        "entertainment"
-      ],
-      "news_token": "Ksmjsnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRjWbPv1FqXmLQoMhfPWyqRrIfLVLlaYo8nzrjSF8AJvBHII"
-    },
-    {
-      "query": "finish line",
+      "query": "retirement age",
       "search_volume": 20000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "weasaXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRnXmgsuLUvMWhQZD-aduv0PhHzbbA-EDACtTGSw"
-    },
-    {
-      "query": "trump accounts for kids",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "emy1unica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRrW7b7cuSs1bFBoM5Z_8n4PMV4xbchqZr9q6Qh-Zr1Lz7woyX53FfwsyX-niwsso-tk5CiB8ABYtNvE"
-    },
-    {
-      "query": "dow jones industrial average",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "KW0m1Xica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZG9aenly5KzVsUGgzhq-7f74jMV9_UtQNFPkS2GoXPeXMqinqfpzIo_KdnpqHwz7eKIvPVrhpXosgv7zyAYr4-byaK-t2n2FDkBc2qUPQ3M-1D4Z_aNAWFf_uXMYQPAJQ-ZMU"
-    },
-    {
-      "query": "gma deals and steals",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "shopping"
-      ],
-      "news_token": "UMVxmHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRrXeW5mLUvMWhQZD-OrHJk1H4W9ouYzCrz6zHJmvtj-UB0X-oysDCp8r6yCEDwBw2DAD"
-    },
-    {
-      "query": "black friday deals nintendo switch games",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "games",
-        "technology",
-        "shopping"
-      ],
-      "news_token": "iYYrAnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRrXv4XcWpeYtCg2G8u9UH0fhS33-icxXfT73EYr8URFxZL76Cb77ED4A2Vwrzw"
-    },
-    {
-      "query": "northwestern mutual magic number retirement",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "yYSeBnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRrW3rmsXpeYtCg0GANQrDOg"
-    },
-    {
-      "query": "ai bubble",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "h2RRD3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRvWA1JWLUvMWhQZD-VKeAsh8tTUFkSjyH6f_RpH3-7wQRX76hYMo_MWh-yF8AO8BME4"
-    },
-    {
-      "query": "supermarket",
-      "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "food_and_drink",
-        "hobbies_and_leisure",
-        "business_and_finance"
-      ],
-      "news_token": "mFbUf3ica1xTlFpYmlpcEp-SWJI4b_J5BgYGRvUbdzoWpeYtCg2G8muicpD5aqdOqaPI75aJQeEv9E1F4TNocaDw774_gsJ_cDUfxfwu8QwU-Wvne1HkF514hiJ_u7gM1bxlj1H4R55KQPgARnFa5w"
-    },
-    {
-      "query": "child care",
-      "search_volume": 200,
-      "increase": 100,
+      "increase": 1000,
       "categories": [
         "law_and_government",
         "business_and_finance"
       ],
-      "news_token": "ynojcXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRvV7V9gWpeYtCg2G8qezzEXh19zwRuE_EHmMwu9aEo7C37yABVX_PlcUPss8ZRT-qQM6ED4Atus6lg"
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
     },
     {
-      "query": "walmart black friday pokemon",
-      "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "shopping",
-        "games"
-      ],
-      "news_token": "Tz3e33ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvWyqRqLUvMWhQZD-Go2ffoo_EuVpsh8db71xhA-AJ9xHII"
-    },
-    {
-      "query": "sun",
-      "search_volume": 100,
-      "increase": 100,
-      "categories": [
-        "science",
-        "business_and_finance"
-      ],
-      "news_token": "kpaRX3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRvVnGzgXpeYtCg2G8nc6tqDwLz-7hMJfHPIchX9_5ScU_ivV2yj8qbbxED4Anywx4Q"
-    },
-    {
-      "query": "greg abel",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "kN_f83ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRnWJ-CuLUvMWhQYDAM6ZDFU"
-    },
-    {
-      "query": "stock market open today",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "IApM4nica1xTlFpYmlpcEp-SWJI4c_J5BgYGRnU-7YpFqXmLQoOh_KenlyLz1a4aV6LwN5eao_Bf8kWi8O--3Ypi3hu-iSj8ypYryHwVE7F5ED4AvsE7TA"
-    },
-    {
-      "query": "apple stock price",
-      "search_volume": 1000,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "M7-kUHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRrXTxSyLUvMWhQZD-OrLvnki89VuP9kB4QMAInMZOg"
-    },
-    {
-      "query": "best tv prices",
-      "search_volume": 1000,
-      "increase": 75,
-      "categories": [
-        "technology",
-        "shopping"
-      ],
-      "news_token": "SjB0tXica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZGtd2TPy5KzVsUGgzhq98MPIbCn7bgGwp_lU4OCv95bC4yX837ax4yX0WulRFFfS47qnn7fHtR-JueJKCYd1REHIWv8ec5Cn9DegwK_1LFHFR-pSmK-bsjgiB8AAljZXM"
-    },
-    {
-      "query": "best buy doorbusters",
-      "search_volume": 100,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "C4hSa3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvWCSzaLUvMWhQZD-TcDj0H4AMqmEsI"
-    },
-    {
-      "query": "costco",
-      "search_volume": 200000,
-      "increase": 50,
-      "categories": [
-        "shopping"
-      ],
-      "news_token": "ecKbX3ica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRjUF5QeLUvMWhQZD-Oq9neeQ-Wo_zLahyL-JOI3Cjw-wQ-Hf1bVE4b_-exWFf0NnKor594yCUOSfdy1A4T_Z3o_Cv78iA8IHAA9PT0E"
-    },
-    {
-      "query": "shop",
-      "search_volume": 20000,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "PSCkUHica1xTlFpYmlpcEp-SWJJ4h0Fy8nkGBgZGNYadKxal5i0KDYbw1b8UuaPwd6Uao_DfWBej8HurT6Hpb0Dhf1z3BIW_sLYVma92VEQchd97KxOFf6nSFEX_picJKPIqF9VR5Os-vkXh3_x6HIX_orEXhf_E8g0K_4C2Mgp_RQiK-WpLlyxCkf887RgaXw-Zr_rpexiK_rKl25H5KlLsUPcCAGktnZU"
-    },
-    {
-      "query": "hbo max black friday deal",
+      "query": "retirement",
       "search_volume": 10000,
-      "increase": 50,
+      "increase": 1000,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+    },
+    {
+      "query": "united fidelity bank",
+      "search_volume": 50000,
+      "increase": 900,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+    },
+    {
+      "query": "earth",
+      "search_volume": 1000,
+      "increase": 400,
+      "categories": [
+        "business_and_finance",
+        "science",
+        "technology"
+      ],
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+    },
+    {
+      "query": "small business saturday",
+      "search_volume": 20000,
+      "increase": 300,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+    },
+    {
+      "query": "peacock black friday deal",
+      "search_volume": 5000,
+      "increase": 100,
       "categories": [
         "entertainment"
       ],
-      "news_token": "DNCy1nica1xTlFpYmlpcEp-SWJI4d_J5BgYGRjWNP88XpeYtCg2G8NXFahag8A9unILCfxcrgcxXO5mYi8LfzyWMwj8lnIDC3z35Iwr_qIg4Cv9O9XEU_vfwOyj2b3qCYp76s_UCED4AwjlT4g"
+      "news_token": "X68LRHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRjWNP88XpeYtCg2G8o-KiCPz1cVqFqDwOT2ZUPjss2xR-L_FoHwA9EwnJw"
     },
     {
-      "query": "exchange",
+      "query": "dow jones industrial average",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+    },
+    {
+      "query": "christkindlmarket",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "258BJHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRnXRy7sWpeYtCg2G8FVfrN2CzFePyZuFwp9tzQrhAwDn9R4Q"
+    },
+    {
+      "query": "gta 6 graphics downgrade",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "games"
+      ],
+      "news_token": "w2G5sHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvWCvEmLUvMWhQZD-T_CD0H4AMorEtU"
+    },
+    {
+      "query": "jobs",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+    },
+    {
+      "query": "gma deals and steals",
+      "search_volume": 2000,
+      "increase": 75,
+      "categories": [
+        "other"
+      ],
+      "news_token": "akOxPHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvVvL1oWpeYtCg0GANh_DWw"
+    },
+    {
+      "query": "market correction",
+      "search_volume": 1000,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+    },
+    {
+      "query": "norse atlantic airways",
+      "search_volume": 500,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+    },
+    {
+      "query": "target hours today",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "hobbies_and_leisure"
+      ],
+      "news_token": "k-6TrXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRrUfcuyLUvMWhQbD-GbbkPnqv-1nQfgAF7gYcQ"
+    },
+    {
+      "query": "what time does target open today",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "shopping"
+      ],
+      "news_token": "E19Junica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvXf9rMWpeYtCg2G8NUavd5B-ADQoRLg"
+    },
+    {
+      "query": "world liberty financial",
       "search_volume": 2000,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "NfGRpnica1xTlFpYmlpcEp-SWJJ4h0F88nkGBgZGtVtXbyxKzVsUGgzlz2ddiMxXv6t7C4V_MX0vCn_L76mo6q8tRuFf_5GPwo-JqEHhX9l_H4V_5-QzVH7xCRT33eXbhyK_Tu0NCv-G41UU_qG6Dyj8Rq4EFH7qig0o_DNazCj2lc5wQZE_qV-CzFfdvVoJma8S18SGws9zPg3hAwAq0JI2"
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
     },
     {
-      "query": "att black friday deals",
+      "query": "cyber monday deals 2026",
       "search_volume": 2000,
       "increase": 50,
       "categories": [
-        "technology",
-        "shopping"
+        "other"
       ],
-      "news_token": "fLluIXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRjX7CzyLUvMWhQZD-OozM_ei8oNnovAnvmpA5qttSI9BkV9Z4gXhAwBAIimu"
+      "news_token": "P2Eb4Hica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZGtaMi4otS8xaFBkP5zKu4kfnqm54koMhvSI9B4d-pPo6i_vtHKxT-xeeqKOovVZoi81VdN-1Bkdf48xxF_12nWBT5Rq93KPIMQqWo9v-TR1H_w2wbCl_n5zoIHwAQ-WWU"
     },
     {
-      "query": "cheap flights",
+      "query": "when do amazon black friday deals end",
       "search_volume": 1000,
       "increase": 50,
       "categories": [
-        "business_and_finance"
+        "shopping"
       ],
-      "news_token": "H69653ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvX-xXGLUvMWhQYDANGuDJo"
+      "news_token": "zrKhgXica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZG9U1PEhal5i0KDYbyV13qReHvknFD4X__aIXMV9vQqooi_-bhLxR-nMgSFPWK8c-R-coF5w8h81WSNM-j8EuMfyPzlZa2PkZ1zz95FPOPioijyD_SSkWRv5K0CsIHAIsjZtM"
     },
     {
-      "query": "wlfi",
-      "search_volume": 200,
+      "query": "nvda stock performance peak decline",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "business_and_finance",
+        "technology"
+      ],
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+    },
+    {
+      "query": "suze orman",
+      "search_volume": 500,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "uA0pR3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvWHvVMXZSUuCg2G8r9qdKHwZ9_5h8J_PfcTCv9L-AEIHwA__Cau"
-    },
-    {
-      "query": "mstr stock",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "pbUn_3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvVphUmLUvMWhQZD-dGNG5H5aoWuDyB8ABeVGCk"
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
     }
   ]
 }
