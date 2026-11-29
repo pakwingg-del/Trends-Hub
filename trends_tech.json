@@ -10,188 +10,155 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 19,
+      "keywords_count": 15,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-11-28 21:30:59"
+      "last_updated_hkt": "2026-11-29 21:31:06"
     }
   },
   "trending_seeds": [
     {
-      "query": "ai cyberattack",
-      "search_volume": 10000,
-      "increase": 800,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
-    },
-    {
-      "query": "strait of hormuz",
-      "search_volume": 10000,
-      "increase": 700,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "7ELV-nica1xTlFpYmlpcEp-SWJI4e_J5BgYGRvVv55cvSs1bFBoM5Uec7kbhJ34-hsLfMscVma_B-PMdMl9tV2gWinq32xUo_KdZpSj6GeztUPQ_X38RhT9J8RqEDwD2IUjh"
-    },
-    {
-      "query": "ai encryption",
-      "search_volume": 2000,
+      "query": "sony playstation",
+      "search_volume": 5000,
       "increase": 500,
       "categories": [
-        "other"
+        "technology",
+        "games",
+        "shopping"
       ],
-      "news_token": "E76F7Hica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvWYBXqLUvMWhQZD-cV6Wch81S2xm1H4HD4VyHwVu826ED4AmZ4iDg"
+      "news_token": "OZ0b13ica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZG9Qnnji1KzVsUGgzha4ie4EHmqxa2OyLz1Z9U-iHzVZxXTUaRXzjpOYp5HMoiKPLNAqEo_I8u31HUizDPRearbQ1cjKK-06EAxX1_eFHco96YxYfCfyCM4j6VswKHIXwAx_Nhjg"
     },
     {
-      "query": "taiwan local elections",
-      "search_volume": 2000,
-      "increase": 500,
+      "query": "spain election",
+      "search_volume": 20000,
+      "increase": 300,
       "categories": [
         "politics"
       ],
-      "news_token": "vXfbM3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRnWHkOJFqXmLQoOhfIbIeSj8PyYLUPhvIrpQ-DKh81H4uY7myHy1z635ED4Arp4uPQ"
+      "news_token": "V_Es9Xica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZG1T2f-xel5i0KDYbyX0soI_PVHcUuoPC37uZE5mtIfzqAwpfcmozMV3vvX4YiL573HsW8kvtNKPzlui9Q9L-8sh1Fft7hhyh8jzkCKPzW62qo9nEyosjftDdGkWczioLwAb1maNo"
     },
     {
-      "query": "earth",
-      "search_volume": 1000,
-      "increase": 400,
+      "query": "apple iphone duo",
+      "search_volume": 2000,
+      "increase": 300,
       "categories": [
-        "business_and_finance",
-        "science",
         "technology"
       ],
-      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+      "news_token": "LsYcMnica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRg32v_aLUvMWhQZD-Gr2F3iQ-eoWU36h8K1ytFDU336yA5mv9KFgJgr_yuGPED4A7rwwpw"
     },
     {
-      "query": "super saiyan",
-      "search_volume": 10000,
-      "increase": 300,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "CD681nica1xTlFpYmlpcEp-SWJI4efJ5BgYGRnXvV8sWpeYtCg2G8DUYdlcg89U_dh2A8AEmMBjo"
-    },
-    {
-      "query": "soul train awards 2026",
-      "search_volume": 10000,
-      "increase": 300,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "fXQa1Xica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvW9YbsXpeYtCg2G8j_Ke6DwP02qQuYrrxath_AB3xEeRw"
-    },
-    {
-      "query": "ronald reagan washington national airport",
+      "query": "nvidia stock price prediction 2030",
       "search_volume": 2000,
+      "increase": 300,
+      "categories": [
+        "business_and_finance",
+        "technology"
+      ],
+      "news_token": "P4I0Lnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvX3FRGLUvMWhQYDANOMDMk"
+    },
+    {
+      "query": "brad paisley dog hoot passes",
+      "search_volume": 5000,
       "increase": 200,
       "categories": [
-        "other"
+        "entertainment"
       ],
-      "news_token": "aSfQQnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvV3_OcWpeYtCg2G8qMlwpD5nLOtF0L4ABMbF4s"
+      "news_token": "gxfr5Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg2OuUaLUvMWhQYDAMuVC-I"
     },
     {
-      "query": "naval support activity bahrain",
+      "query": "xbox game pass",
       "search_volume": 5000,
       "increase": 100,
       "categories": [
-        "other"
+        "games",
+        "technology"
       ],
-      "news_token": "jVpP43ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRjXRpuBFqXmLQoMBzAUL8w"
+      "news_token": "STw8wnica1xTlFpYmlpcEp-SWJI4a_J5BgYGRvWdHxoWpeYtCg2G8DUk0jYj89V3n89HkeerE0Xmq83YdRKZr9rtgqrfdCmKfpU5rF7IfGXZdc9Q-HU56hA-AKtyQB8"
     },
     {
-      "query": "lost sailor and dog pacific rescue",
+      "query": "allegiant air new routes 2027",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "travel_and_transportation",
+        "business_and_finance"
+      ],
+      "news_token": "ptzyTXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvW7Re6LUvMWhQYDANJDDKA"
+    },
+    {
+      "query": "spacex rocket launch today",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance",
+        "science"
+      ],
+      "news_token": "CurugHica1xTlFpYmlpcEp-SWJI4d_J5BgYGRrVw5_OLUvMWhQZD-Xvi3iLzVWXMUeSV1TTLUNQ3L9qIzFcyeqqEor-IuwlFPia_AZmvsuz0D2S-umbTFBT9JukMKOpjWTJR5C9v2wDhAwCeKFBZ"
+    },
+    {
+      "query": "nintendo switch cyber monday deals",
       "search_volume": 1000,
       "increase": 100,
+      "categories": [
+        "technology",
+        "games",
+        "shopping"
+      ],
+      "news_token": "xSr6HHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRrXv4XcWpeYtCg2G8NW_f7RC5qvdqT6Owj8qIg7hAwATbh8_"
+    },
+    {
+      "query": "appletv",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "4aWyFnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRjWNP88XpeYtCg2G8DWYXNuR-erWR0-j8E3ueqPw14nPROG7b52PYh7PVBsU-Uh-eQgfABKBM24"
+    },
+    {
+      "query": "train",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "other"
+      ],
+      "news_token": "Sp_NOXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRg2ZxasXpRUtCg2G8NXfbBdG4SeksaDwT7msQuFPvCiOwt-vnYfMV3uidQmZr2Lxfi6EDwARczVM"
+    },
+    {
+      "query": "usaid",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "law_and_government",
+        "politics"
+      ],
+      "news_token": "HO1993ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRvVZpR8XpeYtCg2G8u9bHUTma7Cy9KHwme7Uo6jfbXEMRV4iYgsKn9d8AjJfRZPpGTJflWulKIQPAHdYOLE"
+    },
+    {
+      "query": "buffalo airport",
+      "search_volume": 1000,
+      "increase": 50,
       "categories": [
         "law_and_government"
       ],
-      "news_token": "sXNWTnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRnX1zeyLUvMWhQZD-KpPqtkgfAC4ORGY"
+      "news_token": "pjCqd3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg2O5oBFqXmLQoMBy5cL5g"
     },
     {
-      "query": "saint mary's basketball",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "other"
-      ],
-      "news_token": "mycpynica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRrl886RFqXmLQoMhfPXzG-pQ-LGSRSj8rR6PIHwAtWQdqw"
-    },
-    {
-      "query": "anne applebaum",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "other"
-      ],
-      "news_token": "AAiQ_3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRrXe_pZFBTmLQoMhfHXbx40o_G3NTij8CXweyHyVE3z7kPmqNyVQzFM-eckAma_G5rwSRf_2rdsgfACplTsn"
-    },
-    {
-      "query": "pud outage map",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "other"
-      ],
-      "news_token": "lW58FHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvUPDD6LUvMWhQZD-Go6knHIfPU3fP4QPgD5thbF"
-    },
-    {
-      "query": "chatgpt",
-      "search_volume": 20000,
-      "increase": 75,
-      "categories": [
-        "other"
-      ],
-      "news_token": "NlRPdnica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRrXPQXcWpeYtCg2G8NW5sg4i81UPrS1Gkb_Pjso_ccUUhf_TNROF_zW_AoWfncOAwn91Vh-F_6m8CIW_w9YLhb-VtxvCBwD7gk0-"
-    },
-    {
-      "query": "the legend of zelda master collection",
-      "search_volume": 1000,
-      "increase": 75,
-      "categories": [
-        "games",
-        "technology"
-      ],
-      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
-    },
-    {
-      "query": "norse atlantic airways",
-      "search_volume": 500,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "SSyW2nica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvX-xXGLUvMWhQZD-foGf1D4PzVaIXwAGfAYLw"
-    },
-    {
-      "query": "zelda switch 2",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "games",
-        "technology"
-      ],
-      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
-    },
-    {
-      "query": "nvda stock performance peak decline",
+      "query": "el pais",
       "search_volume": 500,
       "increase": 50,
       "categories": [
-        "business_and_finance",
-        "technology"
+        "politics"
       ],
-      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+      "news_token": "8wq24Hica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRjUhn4hFqcWLQoMhfA22E3-Q-arSOtOR-Wold2-jyO_53I_MV49lkkMxT2bHQhT5XjNRCB8A32wzxg"
     },
     {
-      "query": "universal studios orlando",
-      "search_volume": 500,
+      "query": "jonathan haidt",
+      "search_volume": 200,
       "increase": 50,
       "categories": [
-        "entertainment",
-        "travel_and_transportation"
+        "other"
       ],
-      "news_token": "xlK9PHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvXab2mLUvMWhQZD-Go_Tk9G5quvt36BIn8zsxnCBwAIhh-s"
+      "news_token": "qMRuh3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRg2pONtFqXmLQoMhfBW12YHIfDX14xUQPgDuLBbI"
     }
   ]
 }
