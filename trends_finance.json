@@ -10,39 +10,21 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 19,
+      "keywords_count": 17,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-11-29 03:30:57"
+      "last_updated_hkt": "2026-11-29 06:31:04"
     }
   },
   "trending_seeds": [
     {
       "query": "retirement age",
-      "search_volume": 50000,
+      "search_volume": 100000,
       "increase": 1000,
       "categories": [
         "law_and_government",
         "business_and_finance"
       ],
       "news_token": "g_tB5Xica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRnXV4KmLUvMWhQZD-Gqh23OQ-eo6wToo_COiYch81bsMJhA-AIdVIZ8"
-    },
-    {
-      "query": "retirement",
-      "search_volume": 10000,
-      "increase": 1000,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "2x8ss3ica1xTlFpYmlpcEp-SWJJ4h0Fi8nkGBgZG9bs6_xal5i0KDYbyt_K-Q-arvXVdiyJ_bFIqMl-DWe4Tivy9WSdR-GUalij8c6uiUfg_i5-i8FWDp6LwdYJ1UNzzZ9JGFPngORUo8qHbc1D45cVnUdzLdTkMRf_vaz4o8ixHFqHoDwrSR1H__NNhFPkn8-8i85VZtykh81XbuyYi81Vu5ED9BwBu0pUA"
-    },
-    {
-      "query": "united fidelity bank",
-      "search_volume": 50000,
-      "increase": 800,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "6dSUmXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvX3LecWpeYtCg0GANcmDUs"
     },
     {
       "query": "earth",
@@ -62,7 +44,25 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "W2ie03ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRjWGnSsWpeYtCg2G8DXYTgij8re8QearP_4TjcI_obgIhb-UNwHCBwApjSk8"
+      "news_token": "qyAPPHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRjWGnSsWpeYtCg2G8NX_75qOwtfgW4jC760-hcI_obgIhb-UNwHCBwBS1ily"
+    },
+    {
+      "query": "united fidelity bank collapse",
+      "search_volume": 20000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "6dSUmXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvX3LecWpeYtCg0GANcmDUs"
+    },
+    {
+      "query": "boeing 787 dreamliner",
+      "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "WHcmenica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRvUrX54sSs1bFBoM5R_lN0Xl3_NC5mtwr5BCkf_dmYzC718ch8LXiVZC0c-mFg7hAwB0hTQk"
     },
     {
       "query": "market correction",
@@ -71,16 +71,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "V7xmYnica1xTlFpYmlpcEp-SWJI4a_J5BgYGRvVrthMWpeYtCg2G8v-HXkPhLw7dj8Lf2HYHhT8lRxGZrzKteC4yX9kj0xZFfZBBDDJf9c6qB8h8teNWUyF8AAuQQcA"
-    },
-    {
-      "query": "peacock black friday deal",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "X68LRHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRjWNP88XpeYtCg2G8o-KiCPz1cVqFqDwOT2ZUPjss2xR-L_FoHwA9EwnJw"
+      "news_token": "lft_zHica1xTlFpYmlpcEp-SWJI4e_J5BgYGRvVrthMWpeYtCg2G84-i8P-HXkPhOz9YjcJfHLofhb-x7Q4Kf0qOIjJfZVrxXGS-skemLYr6IIMYZL7qnVUPIHwAmjBIGw"
     },
     {
       "query": "christkindlmarket",
@@ -98,7 +89,16 @@
       "categories": [
         "games"
       ],
-      "news_token": "w2G5sHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvWCvEmLUvMWhQZD-T_CD0H4AMorEtU"
+      "news_token": "QV9XuXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvWCvEmLUvMWhQYDANBbDHo"
+    },
+    {
+      "query": "peacock black friday deal",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "3Ru6D3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRjWNP88XpeYtCg0GANSMDRQ"
     },
     {
       "query": "jobs",
@@ -125,7 +125,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "4E7A0Hica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvX-xXGLUvMWhQZD-T81WiF8AMpkEoo"
+      "news_token": "H69653ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvX-xXGLUvMWhQYDANGuDJo"
     },
     {
       "query": "target hours today",
@@ -146,31 +146,22 @@
       "news_token": "E19Junica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvXf9rMWpeYtCg2G8NUavd5B-ADQoRLg"
     },
     {
+      "query": "cryptography",
+      "search_volume": 10000,
+      "increase": 50,
+      "categories": [
+        "other"
+      ],
+      "news_token": "xqPymnica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRvWYBXqLUvMWhQZD-SH-9ch85Sk931HkmaJ3ovBnnpJB4SeblqHwO2_xo_Cv_0C1r1YpC5mvuiV2Mwqfw6cCma9it1kXwgcAvd1KWQ"
+    },
+    {
       "query": "world liberty financial",
       "search_volume": 5000,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "2HzMzHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvWHvVMXpeYtCg2G8v-kxaDwdz_4isxX-fpoHTJf1eW5PIp6kHlZiUA-AODYLJI"
-    },
-    {
-      "query": "cyber monday deals 2026",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "shopping"
-      ],
-      "news_token": "YUXkUnica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRvXvH60WpeYtCg2G8NXuVB9H4R8VEUfmqzN37UPh_1z_FkW9xp_nyHzVk4xdKPKp8qEo-i8-V0XhvxMwR1F_qdIUhb8hPQbCBwA9m019"
-    },
-    {
-      "query": "when do amazon black friday deals end",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "shopping"
-      ],
-      "news_token": "X8OsY3ica1xTlFpYmlpcEp-SWJI4f_J5BgYGRvVNTxIWpeYtCg2G8ldd6kXh75JxQ-F__2iFzFfb0KqKIv_m4S8UfpzIEhT1ivHPkfnKBecPIfNVkjTPo_BLjH8j85WWtj5Gdc8_eRTzj4qIo8g_0kqF8AH5E2Be"
+      "news_token": "tvU_4Hica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvWHvVMXpeYtCg2G8FW-PlqHzFd1eS4P4QMARXYZaw"
     },
     {
       "query": "nvda stock performance peak decline",
@@ -180,16 +171,7 @@
         "business_and_finance",
         "technology"
       ],
-      "news_token": "MFxvc3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRvX3FRGLUvMWhQZD-Gq7T7Eh89U32TGh8jkDUPhPs-6i8P97lqHwHy61QFV_ZhoKf3_UKxS-fIQ5hA8AvFRBig"
-    },
-    {
-      "query": "suze orman",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "w20cmXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvU32yUWpeYtCg2G8n_c3Y3CPyH_DoWvGjwVhf9gYjcK_9t3fggfALESK6E"
+      "news_token": "5AH6wnica1xTlFpYmlpcEp-SWJI4e_J5BgYGRvX3FRGLUvMWhQZD-Zs4A1D5dkwo_KdZd1H4_z3LUPgrQtRR-LvDopH5ar9e96HIP1xqgcLfH_UKhS8fYQ7hAwDefEcE"
     }
   ]
 }
