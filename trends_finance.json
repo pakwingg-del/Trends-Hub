@@ -10,67 +10,86 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 24,
+      "keywords_count": 41,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-11-30 06:31:04"
+      "last_updated_hkt": "2026-11-30 21:30:58"
     }
   },
   "trending_seeds": [
     {
-      "query": "aviation",
-      "search_volume": 100000,
+      "query": "social security benefits",
+      "search_volume": 50000,
       "increase": 1000,
-      "categories": [
-        "business_and_finance",
-        "entertainment"
-      ],
-      "news_token": "P_2aS3ica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZGDQXWZYtS8xaFBkP4qqceeyPzNYSrW1D4CudWIvPV-xfHIfPVZno1oKjnbzND4TN3KaDo74gzRpGXdWFGkX9UvA1FnvP1PxT5M4KrUfgcL4-gqBeN6kGRn1qmjyIvnqSKIs-swwDhAwB8xGnW"
-    },
-    {
-      "query": "social security retirement age",
-      "search_volume": 2000,
-      "increase": 800,
       "categories": [
         "law_and_government",
         "business_and_finance"
       ],
-      "news_token": "1m8gT3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRnXV4KmLUvMWhQZD-Gp_Jm1E5qv_fWKNzNcQZYpFkQ-eU4HMV11yczsyX2X5vUoUeY38-RA-AEd5NbQ"
+      "news_token": "YCEGa3ica1xTlFpYmlpcEp-SWJJ4h0Fi8nkGBgZGddXgqYtS8xaFBkP4ats_zkXmq__YPx9F_s-kjch81SU3tyPzleraxJH5KsvvVSLzNSxVPqHwLb7LoPIfXEFV3_kXVd6JF4Vv1fsShW_ua4Di_oelDCj8TbvqUdSbPQ1C8V8Sz3oUeb2KYlT7aoRRzJslEIXCP-25GdW9C5pR-QxyED4A-xqQiA"
     },
     {
-      "query": "costco december 2026 new products",
-      "search_volume": 5000,
+      "query": "rent",
+      "search_volume": 2000,
+      "increase": 1000,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "6PsQX3ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRrUdVdMXpeYtCg2G8DV0uZ4g89W5bu5AkdfmuI7CF81ehsLX612HzFfbl7UN1XxJcRTzI-c2oJr_XhlF_vmjrRA-ADFZRXY"
+    },
+    {
+      "query": "bill ackman",
+      "search_volume": 2000,
+      "increase": 700,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "UM2ClHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRg0lK4NFqXmLQoMhfPUTCXtR-LfuvUDmaxi_CEGRz-hsROF3f89C4TtJ3oTwARZmL9o"
+    },
+    {
+      "query": "swimming facility",
+      "search_volume": 200,
       "increase": 600,
       "categories": [
-        "food_and_drink"
+        "business_and_finance",
+        "hobbies_and_leisure",
+        "entertainment"
       ],
-      "news_token": "YBYNJ3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvXdi_wXpeYtCg2G8hPaciF8AMomElM"
+      "news_token": "lx6GAHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg2hV1mLUvMWhQYDAM_fDHE"
     },
     {
-      "query": "delta",
-      "search_volume": 100000,
-      "increase": 300,
+      "query": "delta pilots fatigue",
+      "search_volume": 2000,
+      "increase": 400,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "ybbdO3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRg3h6pZFqXmLQoMhfPWjO3Yh89X-Rici8zVkfE1Q1MfkxaLIM3xVQeFL8d5F4ctdLkfhSyYch_ABQdw46g"
-    },
-    {
-      "query": "2027",
-      "search_volume": 10000,
-      "increase": 300,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "qHtcMnica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRrUa6zOLUvMWhQZD-UuP8SLzNaQ_HUDmq__ckIQirzDnNwpfRHgjinqH3ftR-Gu421H4wYySKPqV9j5C5VtqovA5N2-B8AFNl0q4"
+      "news_token": "oT6jpHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRg3h6pZFqXmLQoMhfPWjO3Yh8zVkfE1Q-FK8d1H4xrpbUPhmf0qR-Wp_oxNR5CUTjqOZl4Jiv_mtAggfANUpPlQ"
     },
     {
       "query": "market",
+      "search_volume": 5000,
+      "increase": 300,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "i6MROnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvWnp5cuSs1bFBoM4WsYml5H5qu_aKxH4R9nXoDC370oHcIHABPaJNs"
+    },
+    {
+      "query": "tax break",
       "search_volume": 2000,
       "increase": 300,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "gXFxU3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRvWnp5cuSs1bFBoM4WuodWSi8FVPSaLwOdilkPlqD6RFkPnqB4LrUPgC9o8hfAC4Ei03"
+      "news_token": "sSRVdnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRvXYqe8XpeYtCg2G8DXsrCcj89XaXh9HkWfgaULhc02wR-arv3ifgsJfsi4bhT_PaTqEDwAdhDUN"
+    },
+    {
+      "query": "be stock",
+      "search_volume": 2000,
+      "increase": 300,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "DtLgvHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvX18zQWpeYtCg2G8FVu_QtD5qv-mcGLzFeLWKODzFd_enopCv_izakQPgCBaSt-"
     },
     {
       "query": "stock market 23 hours",
@@ -82,117 +101,208 @@
       "news_token": "ej3avnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvXmT88WpeYtCg0GANdyDWU"
     },
     {
-      "query": "nvidia stock price prediction 2030",
-      "search_volume": 2000,
-      "increase": 300,
+      "query": "cranston car dealership tire theft",
+      "search_volume": 5000,
+      "increase": 200,
       "categories": [
-        "business_and_finance",
-        "technology"
+        "autos_and_vehicles",
+        "law_and_government"
       ],
-      "news_token": "P4I0Lnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvX3FRGLUvMWhQYDANOMDMk"
+      "news_token": "BGMiznica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg1pbcNFqXmLQoMByKkLgg"
     },
     {
-      "query": "pershing square capital management",
-      "search_volume": 5000,
+      "query": "china new futuristic trimaran warship",
+      "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance",
+        "law_and_government"
+      ],
+      "news_token": "CCqSC3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRg2d0zqLUvMWhQZD-Oq6N34h8zVYgp6g8K0Sm1HUu_uoosjrT5RG4asv3Y7MV1lvdQWZr7bZQROFzx7vDOEDAMrcPbY"
+    },
+    {
+      "query": "container ship",
+      "search_volume": 500,
+      "increase": 200,
+      "categories": [
+        "business_and_finance",
+        "travel_and_transportation"
+      ],
+      "news_token": "qykS63ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRg0ru4xFqXmLQoMhfPXv4RuQ-Rp6O1eiyC949B2Zr3ZQhwNF_lHsYRT-ud9nUczTn_gBhW-8KxbCBwALNTzL"
+    },
+    {
+      "query": "lindblad expeditions",
+      "search_volume": 500,
       "increase": 200,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "MXil-nica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRvUTCXsXpeYtCg2G8p8xHEDmayhZGaDIn0hcisxXu_t2K4p89_csFL6T5E0UfkZnI4QPAGhSNgY"
+      "news_token": "Qix1rXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg0918-LUvMWhQYDAM9yDHE"
     },
     {
-      "query": "best cyber monday deals 2026",
-      "search_volume": 20000,
-      "increase": 100,
-      "categories": [
-        "shopping"
-      ],
-      "news_token": "fA0odHica1xTlFpYmlpcEp-SWJJ4h0F88nkGBgZG9e8frRal5i0KDYbyvXV_ovAnnDuGwn9UoovM11B54YzCZ-ANRFG_RnYDCn_TkwQUfvuG6ch8NZOFB1H4R0XEUdRffK6KYp9aZzqK-iuW_Ch8jT_PUfjMq7hR9PO97EeR_x5-B4V_qdIUxf5rzfko_I8FJSjqd0_-iMJPlQ-F8AGzGo0O"
-    },
-    {
-      "query": "ro khanna",
-      "search_volume": 10000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "pUz7A3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg05s3uLUvMWhQYDAM3XDD0"
-    },
-    {
-      "query": "walmart cyber monday deals",
-      "search_volume": 10000,
-      "increase": 100,
-      "categories": [
-        "shopping"
-      ],
-      "news_token": "TnmAnXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRrVLlaaLUvMWhQZD-OrfP1qh8Dc9SUDmq_7h9UNV_08ema92VEQchX83XRSFf-l5PIp5_75MgvABMVk9Og"
-    },
-    {
-      "query": "qantas flight return",
+      "query": "government shutdown",
       "search_volume": 5000,
       "increase": 100,
       "categories": [
-        "business_and_finance"
+        "politics",
+        "law_and_government"
       ],
-      "news_token": "26kx1nica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRg2-gxqLUvMWhQZD-SrzjqHwFc6tROarX_ongSIvMS8NlV8WjsxXXVJfA-EDAM9yLmc"
+      "news_token": "0xhfdXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRvVLzq2LUvMWhQZD-GorfZcg8zX0z-Wj8tUTkfkqrnP1kfnqJxJ3oZj3V88Fma_8hykaRf7S5LcQPgBo7jq3"
     },
     {
-      "query": "spacex launch today",
+      "query": "walmart cyber monday",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "shopping"
+      ],
+      "news_token": "ZOcZ2Xica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRrVLlaaLUvMWhQZD-OrfP1oh8zX4XvajyG97kYHCj2lagMxX_cPrh8xX2z35Iwr_qIg4Cn_b160ofO-veSjmP5gci2L-vy-TIHwAVARPxA"
+    },
+    {
+      "query": "post-quantum cryptography",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "dArOanica1xTlFpYmlpcEp-SWJI4a_J5BgYGRvWYBXqLUvMWhQZD-SdWN6HwQ63qkfkabNmayHzpCFdrZL5qePgjZL5SnkY3Ml95Ss93FPPMNlYg81XCP3dA-AC-6T8k"
+    },
+    {
+      "query": "house",
       "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "EcNHT3ica1xTlFpYmlpcEp-SWJI4d_J5BgYGRrXdp9gWpeYtCg2G8sXsWZD56gccZZD5GsxFe1H4dqGPUPkl8Sj6F6dZochbXbuHwjdP2Y_C1-GYjMK3SVmGzOe_IOqBIm_h2AbhAwCONU3t"
+    },
+    {
+      "query": "pershing square capital management",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "Ugw5PHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvUTCXsXpeYtCg2G8DWUrAwgfADI7hHG"
+    },
+    {
+      "query": "spacex acquisition of tesla premium",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "jK_IfHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRnXRrFeLUvMWhQZD-Q8faKHwFzt9Q-HPuLYAwgcA4YEfJQ"
+    },
+    {
+      "query": "gma deals and steals",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "akOxPHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvVvL1oWpeYtCg0GANh_DWw"
+    },
+    {
+      "query": "world liberty financial crypto pool dry",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "BJ5Uhnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvWHvVMXpeYtCg2G8DVsb0hD-ADRTxKI"
+    },
+    {
+      "query": "air travel",
+      "search_volume": 1000,
       "increase": 100,
       "categories": [
         "business_and_finance",
-        "science"
+        "travel_and_transportation"
       ],
-      "news_token": "siM46Xica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRrVw5_OLUvMWhQZD-Xvi3iLzldU0y5D5qjLmKOqVjJ4qoehvXrQRRX0RdxOK-pj8BmS-BqdeBTJfvedcNzJfZdnpHyjymk1TIHwApQFLDQ"
+      "news_token": "PARFUXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRg3TG2sXpeYtCg2G8FVPPfZG5muwsk5C5qsbOnGgyNsprEfhW-0oQlG_ynYOivlX8kshfAC-szOF"
     },
     {
-      "query": "allegiant air new routes 2027",
+      "query": "inspire brands",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "pasllnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg3LuIpFqXmLQoMBzUAMGg"
+    },
+    {
+      "query": "qantas boeing 787",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "y2ujG3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRg02tfBFqXmLQoOhfL6DGsh89Uv_JCB8AOlEFwI"
+    },
+    {
+      "query": "trump-xi summit",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "law_and_government",
+        "business_and_finance"
+      ],
+      "news_token": "l8DpZ3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRg2bZ0mLUvMWhQZD-Ko3JVqQ-ep392ZD-AAeNxib"
+    },
+    {
+      "query": "nifty 50",
+      "search_volume": 100,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "VzOafXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRrUFPMsWpeYtCg2G8NWbc1yQ-Rq2tkwo8p6NFSj8TyE8KOqNptyB8AHThye0"
+    },
+    {
+      "query": "loans",
+      "search_volume": 100,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "IlPslHica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZG9U0x2xal5i0KDYbyF5mcRuFP79mPzNewea6GwjfbpITC1-s9gaL_5sQDKPx_4Two6m1vsKPIR61JQuG_bzmHwo-3aUHRb9y0C0X-Ye9UFH7bTEYUvmPeYhR-60ZnFD6vK9T9AFfqb0g"
+    },
+    {
+      "query": "trump accounts for kids under 18",
+      "search_volume": 10000,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "XtcpDnica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRrWT_3MWpeYtCg2G8DW4Fh9G5qs_8d2DzFe7-3YrMl8xbslpZL4qO0cBMl_p4sLLKPKtK_RRzGfx34Ji_mZ7XRT3aM-PQjFPKzcZwgcARLRMZA"
+    },
+    {
+      "query": "49",
       "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "travel_and_transportation",
-        "business_and_finance"
-      ],
-      "news_token": "ptzyTXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvW7Re6LUvMWhQYDANJDDKA"
-    },
-    {
-      "query": "warren buffett bear market advice",
-      "search_volume": 1000,
-      "increase": 100,
+      "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "DvVHcXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRvVrtkcXpeYtCg2G8DWYzA8i89W3b5qIzFfbn9iMIr9tQSEK_9eU28h81c7Tcch8JfXfaijyXQIfUPS_r4iA8AETzEJ9"
+      "news_token": "G4xV3Xica1xTlFpYmlpcEp-SWJI4a_J5BgYGRvX12wUXpeYtCg2G8k3-XUTmayj9243CN_QzQuGbZOah8LU5dVH40i9XIvNVe3tRzFP_8OAAinoNjyMQPgBMvUBg"
     },
     {
-      "query": "jeff bezos",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "O3bXS3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRnUrPttFqXmLQoOh_BDWdGS-WnPEChR5872MKPL3LiihyH-L0kWRL4n6gMxXavXih_ABTv4yrg"
-    },
-    {
-      "query": "nintendo switch cyber monday deals",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "technology",
-        "games",
-        "shopping"
-      ],
-      "news_token": "6SYDtHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRrXv4XcWpeYtCg2G8NW_f7RC4d8MPIbMV9uQHoPCv1N9HIV_VEQcwgcAyJUrNQ"
-    },
-    {
-      "query": "gasoline",
+      "query": "pge power outage",
       "search_volume": 1000,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "5MlbWHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRvXpL4QXpeYtCg2G8DVkFssj89U3tjGjyKs2XkfhC14WRVHPod6Hwr9d8gaF_28GKwr_1S0UvurELxIQPgDmvj--"
+      "news_token": "bwMnqHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg35WttFqXmLQoMBy7EL5A"
+    },
+    {
+      "query": "pltr",
+      "search_volume": 500,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "kR7oEXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvU1x0sWpeYtCg2G8g_m2iPzNRS_J6HIP9GoQuH_F9BD5qv45t6A8AFXsCmd"
     },
     {
       "query": "airliner",
@@ -203,45 +313,91 @@
         "business_and_finance",
         "hobbies_and_leisure"
       ],
-      "news_token": "8X2unHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRg0F8fWLUvMWhQZD-cyJwch8dXcfVRR5yUurUeQf7_iDzFddUl-DzFdZZ1SEwrdXU4HwAYNJMwc"
+      "news_token": "eKzCaXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRg0F8fWLUvMWhQZD-WZ8f1H4-ud0kPnq7j6qKPzHO_4g81XWGRUh81WX1NegyNurqUD4AJ8PMyQ"
     },
     {
-      "query": "american bitcoin reserve",
-      "search_volume": 2000,
+      "query": "first citizens bank",
+      "search_volume": 5000,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "iOzRwnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRrUHNsyLUvMWhQYDAM7IDCg"
+      "news_token": "vpPf2nica1xTlFpYmlpcEp-SWJI4a_J5BgYGRvX3LecWpeYtCg2G8DW42ZNQ-NZ_DNH4U1H4VlVmyHz1J9snoPDvK5egqLf8xIQiv4a7HUXe_HY-hA8AYo9ACg"
+    },
+    {
+      "query": "ps5 cyber monday deals",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "technology",
+        "games",
+        "shopping"
+      ],
+      "news_token": "PkxgYXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRvUJ544tSs1bFBoM4att-7oVhZ9vUIPMVz_psBqZr_qH1w-Zr8H3sh9F_Yo0AwgfAHpmMDE"
+    },
+    {
+      "query": "cyber monday tv deals",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "technology",
+        "shopping"
+      ],
+      "news_token": "lMv63nica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRrXdkz8uSs1bFBoM5Xt_zUPhb0iPQeFf921A5qt__2iFwr__HIWvpvHnOYr8picJED4A4BA4Mg"
+    },
+    {
+      "query": "mstr stock",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "1HvdD3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRg2jxCWLUvMWhQZD-OrTCpOQ-RqWDyxR-CbSwch8tULXBxA-AKBbIl4"
     },
     {
       "query": "walmart pokemon cyber monday",
       "search_volume": 1000,
       "increase": 50,
       "categories": [
-        "games",
-        "entertainment"
+        "games"
       ],
-      "news_token": "EhZyHnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRg3VbUmLUvMWhQZD-GqXKk0hfADBNxIR"
+      "news_token": "W_tgHnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRg3VbUmLUvMWhQZD-GqXKk1R-DZ9-hA-AAujF1M"
     },
     {
-      "query": "target cyber monday deals",
+      "query": "forbes 30 under 30",
       "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "JKjiznica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRg3JBxcWpeYtCg2G8m19ZqDwrewsUPh68TsgfAC0CBzL"
+    },
+    {
+      "query": "qantas",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "M1mg0nica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRg2-gxqLUvMWhQZD-UaCjMh89XlVTSjyGrU8KPKX_kkg81WX1NdA-ACoZyeK"
+    },
+    {
+      "query": "fox news shopping deals today",
+      "search_volume": 200,
       "increase": 50,
       "categories": [
         "shopping"
       ],
-      "news_token": "pP_o33ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvV3AuaLUvMWhQZD-d8_WiHzNRQ8P0D4ABzOGE8"
+      "news_token": "Lwbb83ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRg3N9f8XpeYtCg2G8NW_f7RC5qsdFRGH8AEy3RiH"
     },
     {
-      "query": "eli lilly $34 billion spending",
-      "search_volume": 200,
+      "query": "micron",
+      "search_volume": 100,
       "increase": 50,
       "categories": [
-        "business_and_finance",
-        "health"
+        "business_and_finance"
       ],
-      "news_token": "apaN53ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg2-WWsXpeYtCg0GAM8QDGA"
+      "news_token": "QhExqnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRvVz9l8WpeYtCg2G8m-ZXUXmawgt8UKRn1uRjSJvVaWNwjf7LY6ifk5SIDJf7dfrPhT5yfMcIXwAvE87HQ"
     }
   ]
 }
