@@ -10,29 +10,76 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 34,
+      "keywords_count": 40,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-01 21:31:00"
+      "last_updated_hkt": "2026-12-02 00:30:59"
     }
   },
   "trending_seeds": [
     {
+      "query": "warren buffett",
+      "search_volume": 1000000,
+      "increase": 1000,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "lLg0-nica1xTlFpYmlpcEp-SWJJ4hyF68nkGBgZGjeQ3votS8xaFBiPxU1IR_GiRbmR59WcM01DUswVeROE7_T2CwreX4kXh63BMRuardcxoRzF_eTczMl81tI4VRX_IYxTz1HafYkPR7z0vDEV_l8AHFHmJ-CsofMfFVch8lcvH1qPwA_5PQDHPwOwMinuiTa-hmHeqIwZFnpUFJTzUay1NUORtvY-h-OfPRyeM-CgpQvCFKgVQ-GF72VH0709sRuHzK89H4Vcsu4_inxLZYhT5ULl9KPxipXwU9_8xlkHh75XwRHGv6IkaFL7lpxco6ufUdKHw3zz0R7Hv1AI_ZL7S4gVbUNy79CtKelXxvB2IIn9-JieK-a__uaGYf7uED8V9_od0Ucz7f3o5Cj8hkAfFfPOiPyjmlWgXQfnnjlxK-YZi9zXboyhmdUxtQDGr83QcTO-ZOVFeKHq3b5qIzFfwOy2OIi9z_ySKP2RvXEBxV8vhNSjqOx1Q022iSCQKX2bDIRT1HQLCKObFxKO4T9V4HyxdnZs7P8YVWU65Tg0W5-fuvNFCcYeGg0cbanoNRQlfDe65r1D4NgdQzFZvNFBA4WufNEDhe-YXocZvEkq4aHDlF6Cot14ojcJfw42afu5KosZpFecXFPNS7VDLn1ZOYxT5QMt5KHwXYZT8rnpqIkp-1BD4fhfCBwBY6w-P"
+    },
+    {
+      "query": "mo",
+      "search_volume": 50000,
+      "increase": 1000,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "v-CS5Xica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRo2UkG2LUvMWhQbD-RLIfPWqUxdQ-XmNKOoTryxD4TtsO4rCj1-wFcIHAPm7L9A"
+    },
+    {
+      "query": "scott boatwright",
+      "search_volume": 10000,
+      "increase": 1000,
+      "categories": [
+        "food_and_drink",
+        "business_and_finance"
+      ],
+      "news_token": "tyZZYnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg1n_8ZFqXmLQoMBzWEMHg"
+    },
+    {
+      "query": "巴菲特",
+      "search_volume": 10000,
+      "increase": 1000,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "hrXOO3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRg0jJ59FVRmLQoMhfPWCJ8uQ-RrJb3xR-DpfD0L4AL6FHl8"
+    },
+    {
+      "query": "surcharge",
+      "search_volume": 2000,
+      "increase": 1000,
+      "categories": [
+        "business_and_finance",
+        "travel_and_transportation"
+      ],
+      "news_token": "vhpxTHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvV3me8WpeYtCg2G8pcoiCLzNWLKDqPI_5nuD-EDAOBJHn4"
+    },
+    {
       "query": "new $2000 charitable tax deduction 2026",
       "search_volume": 20000,
-      "increase": 1000,
+      "increase": 900,
       "categories": [
         "business_and_finance"
       ],
       "news_token": "7UkKAHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvXYqe8XpeYtCg0GANNzDOs"
     },
     {
-      "query": "frente frío",
-      "search_volume": 20000,
-      "increase": 900,
+      "query": "warren buffett children",
+      "search_volume": 2000,
+      "increase": 800,
       "categories": [
-        "climate"
+        "business_and_finance"
       ],
-      "news_token": "2NcJSnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRg1G9o-LUosXhQZD-YEOJch89fo_ASj8lJyHKOpZDt5BkT_W-QOFf3rOBRT1EfoNqPyP-yF8AKgKPDQ"
+      "news_token": "yhY4-Xica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvXtmyYuSs1bFBoM4auVaBch8zWS3_hC-AAjlhhF"
     },
     {
       "query": "is apple pay down",
@@ -42,6 +89,16 @@
         "technology"
       ],
       "news_token": "FBXay3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvXHTxsXpeYtCg2G8NUE6-ogfADWOhKp"
+    },
+    {
+      "query": "uncrustables",
+      "search_volume": 10000,
+      "increase": 500,
+      "categories": [
+        "business_and_finance",
+        "food_and_drink"
+      ],
+      "news_token": "cZExMHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo1YVrtFqXmLQoOh_ASJXBR-jNMRFH7Y7jhkvtrvBTwQPgBw2iIy"
     },
     {
       "query": "pentagon details record $1.5 trillion budget request",
@@ -61,43 +118,52 @@
         "travel_and_transportation",
         "shopping"
       ],
-      "news_token": "HtMEvHica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZG9T0N9YtS8xaFBkP5NaylyHyNuNOrUfgxmsdR-NEnY1H5STYo_MSMJah8tVQUfgILqvoE5hYUfnzXE2S-6p7P_SjyQkJCKPxgdhEUvo4uCwpfy7MDxb8h-QUQPgDqxWNm"
+      "news_token": "zLvC_3ica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZG9T0N9YtS8xaFBkP4apnzDJH56jWspch8jbjTq1H4MZrHUfjRJ2NR-AksNij8sJkzUfjJ1-RR9Sehqo98E4LCT7xiiWo-cwuKexP-N6HI6-iyoMiH5BdA-ABKl2AY"
     },
     {
-      "query": "strait of hormuz",
+      "query": "elon musk net worth",
       "search_volume": 1000,
       "increase": 400,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "nSHiuHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRvU5FwsWpeYtCg2G8o38riLzNRh_vkPhK3GXoqi_krYPRV6t0xaFz2Bvh6I-uh5qHwAN2DN7"
+      "news_token": "pC1UqHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvVvaxMWpeYtCg2G8FUc3oVC-ADT0hLX"
     },
     {
       "query": "mrvl stock",
-      "search_volume": 5000,
+      "search_volume": 10000,
       "increase": 300,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "tkO283ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRvV-ncpFqXmLQoOh_Kenl6Lw-23PIvM1PJrdUOS5sg6iyMdE5aDwE0WuIPNVvNfMRuarHdv5HcW8l0p5KPp5FaDuAwCyz0Xo"
+      "news_token": "Sb5L4Hica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZG9X6dykWpeYtCg6H8p2emIfPVdp9iQ-ZrcLA3ociXq3Mg81W818xGkf__GdW8Yzu_o5iXMosfhZ9Yz4zinun5T1H4MzO3oai3vf4chS_EnozCDy3kRNF_p-QDhA8AiStjkQ"
     },
     {
-      "query": "dólar estadounidense",
-      "search_volume": 10000,
+      "query": "bill gates",
+      "search_volume": 1000,
+      "increase": 300,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "G3C0ynica1xTlFpYmlpcEp-SWJI4c_J5BgYGRrXbu6YvSs1bFBoM4Wskv_FF4cc9dEDha3_IRuFHarOh8JXFT6LwVWNfIfPV_R-rosiLnqiB8AGnIjnW"
+    },
+    {
+      "query": "qantas",
+      "search_volume": 1000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "kboDpnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRg2-gxqLUvMWhQZD-fEln5D56jrRSsh8tY77JSjqfU4-ROEbCTKi8BXOrUQxb_nXLBT52CPMED4ALrg5mg"
+    },
+    {
+      "query": "okta stock",
+      "search_volume": 2000,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "X2v9y3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvVVC1YtSi1eFBoM4WvofZwK4QMA06oTBw"
-    },
-    {
-      "query": "airline",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "other"
-      ],
-      "news_token": "W84WhHica1xTlFpYmlpcEp-SWJJ4h0F48nkGBgZGjciZUotS8xaFBkP5Fo4zUPi2192R-epue_6j8PeXfkbhv3L5jmqekwcKX7p_GQo_OuUpCp9J_gsKP85dDoUfUyaJwlc9pYvClzOPQeFLSZ1H4Zt-jEXhh828gsK3ru5C8U8UozeEDwBPa3DT"
+      "news_token": "5mmbSHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvUZu3MWpeYtCg2G8u2mPUHhJ9aoIfM1kpu6IHwA0z4d0g"
     },
     {
       "query": "huevo",
@@ -106,7 +172,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "PW5XdHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo3YB_2LUosXhQZD-TJ1X1H4CYmTUPkB3Ch8e4eDyHz1IxyVKPIhB4tR5KOCpqDIW89aB-EDAGeKOcc"
+      "news_token": "doCq3Hica1xTlFpYmlpcEp-SWJI4a_J5BgYGRo3YB_2LUosXhQZD-TJ1X5H56kc4KlHkU3xcUPj2DgdR-Ml7i1D0RwVNQZVv3YzCDzlYjMJPSJwE4QMAVZ4_-g"
     },
     {
       "query": "cbrs stock",
@@ -115,7 +181,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "6DCZeXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRg3_hGOLUvMWhQZD-QkhXij8mHIVZL7yZ5vJyHzVonvSED4Aptsixg"
+      "news_token": "56M01Xica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRg3_hGOLUvMWhQZD-THlKsh85c82k5H5qkX3pCF8ALdqHX0"
     },
     {
       "query": "hbo max black friday deal",
@@ -127,13 +193,22 @@
       "news_token": "X9hdaHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRjWNP88XpeYtCg2G8DV4ptog89U2pMegyJvKnEfmq7pu2oMiz8jMAeEDACW2J7U"
     },
     {
-      "query": "okta stock",
+      "query": "워렌 버핏",
       "search_volume": 1000,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "c-1ygXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvUZu3MWpeYtCg2G8o_erULh2017gsKf-jkQma_h0eyGIp9YowbhAwCMPyn9"
+      "news_token": "Im1z03ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo3kc6sWZecvCg0GANO6DO0"
+    },
+    {
+      "query": "crdo stock",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "bTuhbnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvWHO0sWpeYtCg2G8veG9yLzNRLrmVH5k95D-ADicx5e"
     },
     {
       "query": "insurer",
@@ -145,23 +220,13 @@
       "news_token": "lbrJbnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRg2V9LOLUvMWhQZD-fqqB1D4LO_ZkPnqLmXhKPI-fe9R-JrduSj8UJZWFL7frXUo5lWfnQThAwDxHTlP"
     },
     {
-      "query": "scott boatwright",
-      "search_volume": 500,
+      "query": "administración federal de aviación",
+      "search_volume": 1000,
       "increase": 100,
       "categories": [
-        "food_and_drink",
-        "business_and_finance"
+        "other"
       ],
-      "news_token": "tyZZYnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg1n_8ZFqXmLQoMBzWEMHg"
-    },
-    {
-      "query": "crdo stock",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "yOG8knica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvWHO0sWpeYtCg2G8DXi1u9D5qvdXBiOIs-rUAnhAwD1Hx45"
+      "news_token": "dMOkgXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg0X_UOLUosXhQYDAM5FDEU"
     },
     {
       "query": "wow forever world server is down",
@@ -173,31 +238,13 @@
       "news_token": "GaIM1nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRnX5JamLUvMWhQYDAM33DDI"
     },
     {
-      "query": "qantas",
-      "search_volume": 100,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "BK6PXnica1xTlFpYmlpcEp-SWJI4a_J5BgYGRg2-gxqLUvMWhQZD-bFHmFH48SWfkPlqHfdLUOTdFf-g8B2tvqDwjQQZUfgK51Yi89WXf81C4V_6JwHhAwAFTkAB"
-    },
-    {
       "query": "palantir stock",
       "search_volume": 100,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "_J7CVXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvU1x0sWpeYtCg2G8NXeKkQj8zV4nigi89XXz9NAkY_Iv4HCTwjxgvABQNko8A"
-    },
-    {
-      "query": "guyana",
-      "search_volume": 500,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "5D9xWXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRg2fvo-LUvMWhQZD-OptLleQ-Rr80w8g89VuREuhqH_x3hpFvZQPMwpfQ60EwgcAEUsuIg"
+      "news_token": "OsfpLXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvU1x0sWpeYtCg2G8NXeKkQj89XXz9NA5mvwPFFE4Ufk30BRfzDXHsIHAErjKV4"
     },
     {
       "query": "pennsylvania",
@@ -209,13 +256,22 @@
       "news_token": "nb6ztHica1xTlFpYmlpcEp-SWJI4b_J5BgYGRrXqmN-LUvMWhQZD-Bo--tXIfPVNyzegyLN_0kaRv6hfi8K3UP6Cot5JNBdFvq-gBZmv8vMoP4p6na9bUdT_PCqJwn-pvBqFv2blPBT-Uz0eCB8AcudYFg"
     },
     {
-      "query": "cboe volatility index",
-      "search_volume": 500,
+      "query": "loans",
+      "search_volume": 200,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "vpf4r3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvVHWt2LUvMWhQZD-Ze7ziPzVRzeXoHwATFJGV8"
+      "news_token": "eiJ9lHica1xTlFpYmlpcEp-SWJJ4h0Fi8nkGBgZGjdirnItS8xaFBkP46vsFEpH5Gp6b3qLw9SrOoKif3rMfRT7yTT-K_KaYbSj8jfJ5KOpjlj1A4ce_dELhJ6_2QdF_QokBRd7ktzIK3266AKr7vdxR-IEqLqj2lXag8OMSj6HYxy5vg8J_33IOhb9wrQkK3zFvMQq_daMzMl_VxmIPhA8A1JKO_w"
+    },
+    {
+      "query": "fpl",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "D94k53ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo24RxsWpeYtCg2G8NV_i1ki8zUCPOOQ-Wrz0hxR5MM-z0bmq_bPEofwATdVKRY"
     },
     {
       "query": "pharmaceutical",
@@ -224,7 +280,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "TQp8dXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo2I_BuLUvMWhQZD-OqnhR1R-Boa3ch8jUTrWSj8qKU_UfihastR9B9NDkbh77Gdj6I-bM5SCB8AO3o58g"
+      "news_token": "fwn2snica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo3EK7MXpeYtCg2G8iPybyDz1U8LO6Lwb2UYoPA1NLpR9Cdaz0Llq_1G4YeqLYfwAQDvM8o"
     },
     {
       "query": "christmas countdown",
@@ -233,16 +289,7 @@
       "categories": [
         "entertainment"
       ],
-      "news_token": "9sCVdXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRnXDoteLUvMWhQZD-BqRG1ei8GP4A1D4fptKkfnq07aaIPPV7i9_j6LecWcvhA8A-CMvtQ"
-    },
-    {
-      "query": "first citizens bank",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "w3qco3ica1xTlFpYmlpcEp-SWJJ4h0Fk8nkGBgZG9fct5xal5i0KDYbwNdyPrELhR77pR-arT-_Zj8LfFLMNhb9RPg9Ff9iu5Sh8vd4TKPyonAso-k8kKqDw421aUNT7HddE4ccse4Ci_mHvVBT-wrUmKPxFJqdR9Ae_WIVqvxIDinz0qnAUece8xRA-AIpOfIY"
+      "news_token": "sPZO9Hica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRnXDoteLUvMWhQZD-BqRG1ei8JMmTkDmq8_l8UOR99tUisKP4Q9A5qvdX_4ewgcA8V4vKQ"
     },
     {
       "query": "hood stock",
@@ -251,7 +298,16 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "TC-nUnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRg3bHu1FqXmLQoOhfPszvMh89RvhhyB8AP5XF50"
+      "news_token": "NpXPqXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRg3bHu1FqXmLQoOhfPszvMh89Rvhh1D4G1rLIXwAp2Edkw"
+    },
+    {
+      "query": "first citizens bank",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "UlNhKHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvX3LecWpeYtCg2G8DXcj6yC8AHalxNL"
     },
     {
       "query": "switch 2 cyber monday deals",
@@ -262,16 +318,16 @@
         "games",
         "shopping"
       ],
-      "news_token": "VV1aoHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRrXv4XcWpeYtCg2G8NW_f7RC5qvlG9Qg8zUMastQ1J_gu4_MV30-9xGq-r8zUfhR_7ah8CP5IyB8AFUZPJM"
+      "news_token": "4287bHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRrXv4XcWpeYtCg2G8NW_f7RC5qvlG9Qg8zUMastQ1J_gu4_MV30-9xGq-r8zUfiR_BEQPgCqbDY6"
     },
     {
-      "query": "magic johnson",
+      "query": "warren buffett inheritance",
       "search_volume": 200,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "kskigHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRnWXsvBFqXmLQoOhfPcTm1H4H5bfReEf-K-CzNcQrHNC4cv05EL4AFvFKY4"
+      "news_token": "1P0Ifnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRg0m84OLUvMWhQZD-clvfJH56jMVj0P4AAcFF7c"
     },
     {
       "query": "singapore airlines",
@@ -280,7 +336,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "hdyT8Xica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRg3Tj7GLUvMWhQZD-d7ey5D56p-EfVHkfec_h_ABvZgdzw"
+      "news_token": "LBQm5Xica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRg3Tj7GLUvMWhQZD-d7ey1D4KvOOofD9DLuR-eqfhH0hfAC8RiLZ"
     },
     {
       "query": "nc gas tax",
@@ -299,7 +355,7 @@
         "politics",
         "law_and_government"
       ],
-      "news_token": "m87a-Hica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvVLzq2LUvMWhQZD-GorfZdA-ADKlxKH"
+      "news_token": "9_04bHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvVLzq2LUvMWhQZD-ScSdyHz1Vb6LoHwASheGLQ"
     },
     {
       "query": "free dunkin coffee promo code today",
@@ -319,7 +375,7 @@
         "business_and_finance",
         "autos_and_vehicles"
       ],
-      "news_token": "QZIL5nica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZGVb1C4UWpeYtCgyF8DZPVc1H4CRLiyHz132r3UPjLvuSg8I-fiUDh9xWhmKfe6LQchc-h3odiX_RrFlS-SDeK-u7sZhT5kMMMyHy17Z-noqjfHNyOzFd-HnwAma_ya6oJMl_1gRwHhA8AlfluDQ"
+      "news_token": "oPZXkXica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZGVb1C4UWpeYtCgyF8DZPVc5H56r_V7qHIJ0iIo8gv-5KDwj9-JgKF31eEal6j03IUPod6H4r50SLdKPyQwwzIfLXtn6ei6N8c3I7MV34efACZr_JrqgkyX_WBHAeEDwDGH2K1"
     },
     {
       "query": "qatar airways",
