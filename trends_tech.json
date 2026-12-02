@@ -10,82 +10,131 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 36,
+      "keywords_count": 35,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-01 21:31:01"
+      "last_updated_hkt": "2026-12-02 21:31:04"
     }
   },
   "trending_seeds": [
     {
-      "query": "michael caine",
-      "search_volume": 1000000,
-      "increase": 1000,
+      "query": "google news",
+      "search_volume": 50000,
+      "increase": 900,
       "categories": [
-        "entertainment"
+        "jobs_and_education"
       ],
-      "news_token": "5H4b6Hica1xTlFpYmlpcEp-SWJJ4h0Fx8nkGBgZGjWiR7kWpeYtCg6F8215PZL76pp3TUOTDq6aj8CPCT6Dwwz5noOh3eH4Dma98_tZRZL6aiXU5Ml-VXZoZRf_HM7Yo8jULO6D8c_-X_pdHdct2BxQ-99xXKHybA64o_OBdKH5X2x_Kg2LX0q--KPzzMzmR-SqetwNRzAOFZVE-wu2nXFah-GVB4BoE34BhksXRhajuuTIPhe_UfBGFH3JUCjUuqlNQ3N_G9glF3n5jMIr9LRs1MNybkgrkAwA3HcXw"
+      "news_token": "133BDnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvW_fYyLUvMWhQZD-cfvPIbwAdE_E2Y"
     },
     {
-      "query": "fundraiser",
-      "search_volume": 1000,
-      "increase": 1000,
+      "query": "warren sapp",
+      "search_volume": 50000,
+      "increase": 700,
       "categories": [
-        "hobbies_and_leisure"
+        "law_and_government"
       ],
-      "news_token": "xvB4q3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo3YSQcWpeYtCg2G8NW-Hc5E4W958BiZr5Gg-xGVH7wThZ-oOgFV_qInCl_U7h-EDwC6MzYn"
+      "news_token": "mavxqHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1EkchFqXmLQoMBy38L2Q"
     },
     {
-      "query": "is apple pay down",
-      "search_volume": 10000,
-      "increase": 600,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "FBXay3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvXHTxsXpeYtCg2G8NUE6-ogfADWOhKp"
-    },
-    {
-      "query": "azerbaijan",
+      "query": "chipotle ceo",
       "search_volume": 5000,
       "increase": 600,
       "categories": [
-        "politics",
-        "law_and_government"
+        "business_and_finance",
+        "food_and_drink"
       ],
-      "news_token": "lgRLd3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRnXrzesWpeYtCg2G8kXK7JH5ql-nMSLz1U7d4YDwAbZEHYQ"
+      "news_token": "tyZZYnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg1n_8ZFqXmLQoMBzWEMHg"
     },
     {
-      "query": "pentagon details record $1.5 trillion budget request",
-      "search_volume": 1000,
-      "increase": 500,
+      "query": "crm stock",
+      "search_volume": 2000,
+      "increase": 600,
       "categories": [
-        "law_and_government",
+        "technology",
         "business_and_finance"
       ],
-      "news_token": "HMyWKnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRg0RZr9FqXmLQoOh_ACPcBS-uAKKvPrksDJkvtqO6vMQPgBAJSFu"
+      "news_token": "k89TM3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRrVjDCqLUvMWhQYDAMzlC_M"
     },
     {
-      "query": "strait of hormuz",
-      "search_volume": 1000,
-      "increase": 400,
+      "query": "fundraiser",
+      "search_volume": 200,
+      "increase": 600,
       "categories": [
-        "business_and_finance"
+        "entertainment"
       ],
-      "news_token": "nSHiuHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRvU5FwsWpeYtCg2G8o38riLzNRh_vkPhK3GXoqi_krYPRV6t0xaFz2Bvh6I-uh5qHwAN2DN7"
+      "news_token": "03gaQnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo2mM1cWpeYtCg2G8otZi1H4MUtiUfgtL8-g8FtPm6DwGewSUPipb7VQ-M0v2FHNM1gJ4QMAtiU6cw"
     },
     {
-      "query": "nintendo zelda ocarina of time",
-      "search_volume": 1000,
-      "increase": 300,
+      "query": "john wayne airport name change",
+      "search_volume": 20000,
+      "increase": 200,
       "categories": [
-        "games",
-        "technology"
+        "entertainment"
       ],
-      "news_token": "2DX2xHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvU1XiyLUvMWhQZD-Bp65x4i81VME1yQ-aofssRQ-IqfH0P4AKu9I0M"
+      "news_token": "ip9bcnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvUPgU8XpeYtCg2G8NWW7StD8A0YGXc9aYfwAUKAGcw"
     },
     {
-      "query": "kirby and the world beyond",
+      "query": "willow tait",
       "search_volume": 10000,
       "increase": 200,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "dRiTlXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvUVlQ8WpeYtCg0GANTNDQs"
+    },
+    {
+      "query": "elon musk spacex starmind project",
+      "search_volume": 5000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance",
+        "science",
+        "technology"
+      ],
+      "news_token": "NaP933ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvXKliuLUvMWhQZD-Bp6co0ofN6du1DlFxdA-AC7yx1K"
+    },
+    {
+      "query": "mustafa suleyman ai threshold comments",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "science",
+        "technology"
+      ],
+      "news_token": "BF11Anica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2AF4GLUvMWhQYDANFODJQ"
+    },
+    {
+      "query": "kenneth jouppi alaska airplane forfeiture",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "B5oSNHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRrW_kZ8XpeYtCg2G8DWsEq8h89UPhi9G5qvd5duHoj4huB2FX_LRGYUfpVKEwheN_IPMV13hfRjCBwAMVztr"
+    },
+    {
+      "query": "marvel maximum x men preview",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "hg_3enica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRvXHf6wWpeYtCg2G8DXCZjMj89UP7CxDkbc9FIfCd0y7gaL-2rfnKPxozvMQPgBEqjCH"
+    },
+    {
+      "query": "fujifilm x t6 camera",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "entertainment",
+        "hobbies_and_leisure",
+        "technology"
+      ],
+      "news_token": "BqDhbnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvUnvTMXpeYtCg2G8uc470Xma9Q2q0P4AC_SGGw"
+    },
+    {
+      "query": "kirby edition joy cons",
+      "search_volume": 2000,
+      "increase": 100,
       "categories": [
         "games",
         "technology"
@@ -93,249 +142,181 @@
       "news_token": "QSapEHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRjW_T3cXpeYtCg0GANVMDSY"
     },
     {
-      "query": "pc",
-      "search_volume": 10000,
-      "increase": 200,
-      "categories": [
-        "technology",
-        "shopping"
-      ],
-      "news_token": "O88j13ica1xTlFpYmlpcEp-SWJJ4h0Fs8nkGBgZG9eerfyxKzVsUGgzlmy4zR-Zr8L3sR-FzKIsg89U-p4SiyEt9tEDhG07gQOGrXDuEov9O9XEU-7czXELhT1pqhqJfRmwCijy_5AoU-eCXC1Dk_ya9RZG3YJRAkY9szUDhf_9ohaKe8_VsZL7KJ51TKPwvfsIo_KxbXyF8AEhlhcc"
-    },
-    {
-      "query": "muse charm",
-      "search_volume": 2000,
-      "increase": 200,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "d6f9e3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo0Y3iWLUvMWhQYDAM0nDBg"
-    },
-    {
-      "query": "is spotify wrapped out",
-      "search_volume": 20000,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "2BZVJ3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRrVLL7QXpeYtCg2G8DX8tTdA-ADODRJj"
-    },
-    {
-      "query": "airline",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "other"
-      ],
-      "news_token": "W84WhHica1xTlFpYmlpcEp-SWJJ4h0F48nkGBgZGjciZUotS8xaFBkP5Fo4zUPi2192R-epue_6j8PeXfkbhv3L5jmqekwcKX7p_GQo_OuUpCp9J_gsKP85dDoUfUyaJwlc9pYvClzOPQeFLSZ1H4Zt-jEXhh828gsK3ru5C8U8UozeEDwBPa3DT"
-    },
-    {
-      "query": "data breach",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "mcpTUnica1xTlFpYmlpcEp-SWJI4a_J5BgYGRg2tywWLUvMWhQZD-OpWbqwo_IZjOij8eywXkfka4XfzUPgRdv0o6l9ufIkiL3H_Dgo_8s12FL5DwhYIHwBAmkEu"
-    },
-    {
-      "query": "haiti",
+      "query": "aislinn derbez",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
         "entertainment"
       ],
-      "news_token": "Ggrolnica1xTlFpYmlpcEp-SWJI4e_J5BgYGRg0rXdlFqXmLQoOhfLM_X1H4oi1nUfheN_6i8OOY-JD5al3qTCjyYdfWI_OVj7g4IfNV32-yR-GnLGNEMe9cWgOEDwATNkT_"
+      "news_token": "iSC6_Hica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo2SswcXpRYvCg2G8qNb30H4ANVrEzA"
     },
     {
-      "query": "fire tv",
+      "query": "garcelle beauvais",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "H8Dgvnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1YyZhFqXmLQoMBy5gL3Q"
+    },
+    {
+      "query": "rapper lil durk",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "entertainment",
+        "law_and_government"
+      ],
+      "news_token": "IlUHdHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvVvGicWpeYtCg0GANRbDPA"
+    },
+    {
+      "query": "t-mobile data breach settlement",
       "search_volume": 500,
       "increase": 100,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "zLvwqHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRvXrfCaLUvMWhQZD-Bq26y4j89W_f7RC5qvtnvwRRb3l_Tko6v8LiKPwDzyPhPABTF0w2Q"
-    },
-    {
-      "query": "va",
-      "search_volume": 100,
-      "increase": 100,
-      "categories": [
-        "health",
-        "law_and_government",
-        "technology"
-      ],
-      "news_token": "g_xWJXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRo1I_uxFqXmLQoMhfPUDQbzIfA2TzEQUfsxSRxR-RJsRCt-_4S6KeXe2rUTmq96xvobMVxO6yIQi7_8OKg8AqBw_sg"
-    },
-    {
-      "query": "fitness",
-      "search_volume": 100,
-      "increase": 100,
-      "categories": [
-        "beauty_and_fashion",
-        "technology",
-        "shopping"
-      ],
-      "news_token": "W6h953ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo2Qx6sWpeYtCg2G8mNc3FD48SUrUfi62hIo_ETRThR-rPsNVL54Mar5S56g8t-pQPgA_mg4yg"
-    },
-    {
-      "query": "diddy adjusted jail release january 2028",
-      "search_volume": 10000,
-      "increase": 75,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "oesfH3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRg3TT8cWpeYtCg2G8u2lnJD5iqkJh5D5SvMrHiHzVb41n0Hmq_7TvwHhAwBLwyrA"
-    },
-    {
-      "query": "apple replay 2026",
-      "search_volume": 5000,
-      "increase": 75,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "4p1Y5nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg3tXtFFaUWLQoMBy5oL3Q"
-    },
-    {
-      "query": "voltron trailer",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "b0aUHnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg3lepVFqXmLQoMByzYL0Q"
-    },
-    {
-      "query": "dc studios executive leadership change",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "HFoRBXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvX-H2aLUvMWhQZD-Y96pJH5qisY90L4ACRnGEg"
-    },
-    {
-      "query": "tampa bay",
-      "search_volume": 1000,
-      "increase": 75,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "y72hV3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo0oD9NFqXmLQoMhfPUa23XIfI2YpeIo_OieGSj8sPICCB8AjowiSA"
-    },
-    {
-      "query": "railbird 2027",
-      "search_volume": 1000,
-      "increase": 75,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "2RKYx3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2I758XpeYtCg0GANZ8DU0"
-    },
-    {
-      "query": "universal studios orlando",
-      "search_volume": 500,
-      "increase": 75,
-      "categories": [
-        "travel_and_transportation",
-        "entertainment"
-      ],
-      "news_token": "RjPwoXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRg2hl2cWpeYtCg2G8b8qIvPVW6-rofDXW79AUW8-6xSK_NOseAgfAE9hKgs"
-    },
-    {
-      "query": "francia raisa",
-      "search_volume": 100,
-      "increase": 75,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "5MTVT3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg1JedVFqXmLQoMBx-MLaA"
-    },
-    {
-      "query": "renaissance",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "law_and_government",
-        "travel_and_transportation",
-        "entertainment"
-      ],
-      "news_token": "xTzKCnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo3Q0EuLUvMWhQZD-UbfNiLz1b3WzkDmqwYKMiPz1YRXakL4AMoHIl8"
-    },
-    {
-      "query": "world aids day 2026",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "health"
-      ],
-      "news_token": "nVxWWHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRrVHJtqLUvMWhQZD-Oq1fkLIfA2Rw3EofLuTYSj8sDn3UeVPXEbhx5ccQeH7_pNH5qvNOrYORT7KHWo_ABIDP8U"
-    },
-    {
-      "query": "t mobile data breach settlement",
-      "search_volume": 1000,
-      "increase": 50,
       "categories": [
         "technology"
       ],
       "news_token": "KjcInXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg2Xqc8WpeYtCg0GANJdDMo"
     },
     {
-      "query": "character.ai",
-      "search_volume": 1000,
-      "increase": 50,
+      "query": "meghan mccain",
+      "search_volume": 500,
+      "increase": 100,
       "categories": [
         "other"
       ],
-      "news_token": "cb92b3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRjWuO2yLUvMWhQZD-BrSwroofOU6K2S-atMJaWS-0sql8yF8AFLjIaA"
+      "news_token": "7z6jVXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvU3XkWLUvMWhQYDANK3DLI"
     },
     {
-      "query": "tacoma power outage",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "climate"
-      ],
-      "news_token": "ME-khHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg3lZL9FqXmLQoMBy3wL3w"
-    },
-    {
-      "query": "switch 2 cyber monday deals",
+      "query": "punish ii ethel cain",
       "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "0beaqnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo049xWLUvMWhQZD-RXP1CF8AMKaEig"
+    },
+    {
+      "query": "claire foy",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "entertainment",
+        "beauty_and_fashion"
+      ],
+      "news_token": "v6nk83ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo2QctNFqXmLQoOh_Bzdryj8IpZ2CB8AAucXLA"
+    },
+    {
+      "query": "collect and praise",
+      "search_volume": 5000,
+      "increase": 75,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "Rmesqnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvXf0zctSs1bFBoM4atcluRA5qv_SduLzNfIucYI4QMA7JwegA"
+    },
+    {
+      "query": "home assistant new integrations marketplace",
+      "search_volume": 2000,
+      "increase": 75,
+      "categories": [
+        "technology",
+        "hobbies_and_leisure"
+      ],
+      "news_token": "_gng43ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvX4u6cWpeYtCg0GANTCDRA"
+    },
+    {
+      "query": "emma ai",
+      "search_volume": 2000,
+      "increase": 75,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "D52rT3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvUDsyoXpeYtCg0GANPcDN0"
+    },
+    {
+      "query": "valve cancels steam next fest",
+      "search_volume": 2000,
+      "increase": 75,
+      "categories": [
+        "games"
+      ],
+      "news_token": "Er-AUnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg275YcWpeYtCg0GANG7DLI"
+    },
+    {
+      "query": "colossal biosciences dire wolf",
+      "search_volume": 1000,
+      "increase": 75,
+      "categories": [
+        "hobbies_and_leisure",
+        "pets_and_animals"
+      ],
+      "news_token": "JNXognica1xTlFpYmlpcEp-SWJI4d_J5BgYGRo0Az4JFqXmLQoMhfPWPdcoo_J9u_Cj81K5sZL5GAfs_FD6rtQsKvzX1AQq_eeI3FH7M2xwUfsOWRyj2terno8jHlaHyU2bbQ_gApv9RCg"
+    },
+    {
+      "query": "5g",
+      "search_volume": 500,
+      "increase": 75,
+      "categories": [
+        "technology",
+        "business_and_finance"
+      ],
+      "news_token": "urW3y3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo2KVQcXpeYtCg2G8sMFzyHz1e9-sEORL526GkU-__h8FPkY3iUo_OL9kij8yuy1KPz4hAkQPgD5jztH"
+    },
+    {
+      "query": "ua22 flight diversion dublin airport",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "other"
+      ],
+      "news_token": "GypJKHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo3wOOtFqXmLQoMBzKML-w"
+    },
+    {
+      "query": "the roku channel",
+      "search_volume": 2000,
       "increase": 50,
       "categories": [
         "technology",
-        "games",
-        "shopping"
+        "entertainment"
       ],
-      "news_token": "VV1aoHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRrXv4XcWpeYtCg2G8NW_f7RC5qvlG9Qg8zUMastQ1J_gu4_MV30-9xGq-r8zUfhR_7ah8CP5IyB8AFUZPJM"
+      "news_token": "9gQiGXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo2E7pWLCnIWhQZD-fEldyB8AMqzEqs"
     },
     {
-      "query": "saima afzal",
-      "search_volume": 500,
+      "query": "renaissance",
+      "search_volume": 2000,
       "increase": 50,
       "categories": [
-        "law_and_government"
+        "entertainment"
       ],
-      "news_token": "XGSV7nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg3Lhe2LUvMWhQYDAM_BDGw"
+      "news_token": "ZvdscHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo3qophFqXmLQoMhfPWqk8tR-J_fuyHzNUxlXVD4TQlMKPziSkUU_QWXylHkLU9OROHX6fhC-ABxyzmF"
     },
     {
-      "query": "grok build",
-      "search_volume": 200,
+      "query": "apple music wrapped 2026",
+      "search_volume": 2000,
       "increase": 50,
       "categories": [
-        "science",
+        "entertainment"
+      ],
+      "news_token": "tiM3Wnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRg3tXtFFqXmLQoMhfLVLL7SR-Rr-2hsgfAAFJhd7"
+    },
+    {
+      "query": "prem",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
         "technology"
       ],
-      "news_token": "NJXT93ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRnWnec2LUvMWhQYDAM_UDG0"
+      "news_token": "YQveO3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo2wuZWLUvMWhQZD-WUN8ij8mvxQZL56QhWq-ozf0Sjy6fsOI_PVcqu3o8j_rg5A5qs0VFlA-AByVzqr"
     },
     {
-      "query": "haitians",
-      "search_volume": 200,
+      "query": "iranian shahed drone kuwait base",
+      "search_volume": 1000,
       "increase": 50,
       "categories": [
         "law_and_government"
       ],
-      "news_token": "JmQsjnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRtXTfIGLUvMWhQZD-Bq6Wp4ofNGWs8h8tS51JhR5i28OKPzwqmQIHwC38CcC"
+      "news_token": "UmvS5Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvUZu7ctSs1bFBoMANUnDRM"
     },
     {
       "query": "singapore airlines",
@@ -344,17 +325,25 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "hdyT8Xica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRg3Tj7GLUvMWhQZD-d7ey5D56p-EfVHkfec_h_ABvZgdzw"
+      "news_token": "Lp9Hnnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRg3Tj7GLUvMWhQZD-Oqlc-qR-Rq1x0-i8FMFj6Dw_Qy7UfT3rT8F4QMAUI0p6w"
     },
     {
-      "query": "qatar airways",
-      "search_volume": 100,
+      "query": "turkish airlines",
+      "search_volume": 200,
       "increase": 50,
       "categories": [
-        "business_and_finance",
-        "travel_and_transportation"
+        "business_and_finance"
       ],
-      "news_token": "Oahnb3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRrWO-yWLUvMWhQZD-BoB-kEQPgDKIRIA"
+      "news_token": "EtsVh3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2Cv5WLUvMWhQYDANQuDPE"
+    },
+    {
+      "query": "braxton templeman update",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "other"
+      ],
+      "news_token": "pplD_nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvWW2mOLUvMWhQYDANLzDNE"
     }
   ]
 }
