@@ -10,118 +10,102 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 35,
+      "keywords_count": 29,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-02 21:31:04"
+      "last_updated_hkt": "2026-12-03 21:31:17"
     }
   },
   "trending_seeds": [
     {
-      "query": "google news",
-      "search_volume": 50000,
-      "increase": 900,
+      "query": "swiss glacier human remains unidentified",
+      "search_volume": 20000,
+      "increase": 1000,
       "categories": [
-        "jobs_and_education"
+        "other"
       ],
-      "news_token": "133BDnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvW_fYyLUvMWhQZD-cfvPIbwAdE_E2Y"
+      "news_token": "s8DN2Hica1xTlFpYmlpcEp-SWJI4e_J5BgYGRo1Q-8JFqXmLQoOR-GlFCP4cBTkUvpOrKQrftLsAma-eydGBwtfa-x-ZrzTZbBEyX41nDguKeV56tch81dK6DRA-ABbPQnw"
     },
     {
-      "query": "warren sapp",
-      "search_volume": 50000,
-      "increase": 700,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "mavxqHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1EkchFqXmLQoMBy38L2Q"
-    },
-    {
-      "query": "chipotle ceo",
-      "search_volume": 5000,
+      "query": "janai norman",
+      "search_volume": 10000,
       "increase": 600,
       "categories": [
-        "business_and_finance",
-        "food_and_drink"
+        "entertainment"
       ],
-      "news_token": "tyZZYnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg1n_8ZFqXmLQoMBzWEMHg"
+      "news_token": "9_pZW3ica1xTlFpYmlpcEp-SWJI4b_J5BgYGRo1m5rpFqXmLQoMhfNWEyVOR-erfXrQg8zUCbUpR-PXnFFH4JZ8yUPjL90Wi8FdsKkDh269fhcKfleOCYv-cTWdR5NvEJqLwrb2qUNQH8O6G8AHYBlfJ"
     },
     {
-      "query": "crm stock",
+      "query": "gaia dr4 milky way map",
+      "search_volume": 200,
+      "increase": 300,
+      "categories": [
+        "science",
+        "business_and_finance"
+      ],
+      "news_token": "HDq8hHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvVjnx4vSs1bFBoMANm4DaU"
+    },
+    {
+      "query": "amd",
       "search_volume": 2000,
-      "increase": 600,
+      "increase": 200,
       "categories": [
         "technology",
         "business_and_finance"
       ],
-      "news_token": "k89TM3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRrVjDCqLUvMWhQYDAMzlC_M"
+      "news_token": "3lTxHnica1xTlFpYmlpcEp-SWJI4e_J5BgYGRo3YN-2LUvMWhQZD-UvSOFH4fUEpKPx1tsdR-D7CvCj8qinrUPhZMWtQ-I2bPFH4izVaUPnP_FH4UWaRED4ARU5E-A"
     },
     {
-      "query": "fundraiser",
+      "query": "gamestop game informer vault auction",
+      "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "shopping",
+        "games",
+        "technology"
+      ],
+      "news_token": "6VBudXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo0Or_OLUvMWhQYDANHIDKw"
+    },
+    {
+      "query": "marvel iron man game trailer",
+      "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "entertainment",
+        "games"
+      ],
+      "news_token": "2GHW4Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvVjk3YsSs1bFBoMANWLDRo"
+    },
+    {
+      "query": "spectrum outage",
       "search_volume": 200,
-      "increase": 600,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "03gaQnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo2mM1cWpeYtCg2G8otZi1H4MUtiUfgtL8-g8FtPm6DwGewSUPipb7VQ-M0v2FHNM1gJ4QMAtiU6cw"
-    },
-    {
-      "query": "john wayne airport name change",
-      "search_volume": 20000,
       "increase": 200,
       "categories": [
-        "entertainment"
+        "other"
       ],
-      "news_token": "ip9bcnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvUPgU8XpeYtCg2G8NWW7StD8A0YGXc9aYfwAUKAGcw"
+      "news_token": "H0XJV3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo2uqrZFqXmLQoOh_Nq1mRA-AMjTEnM"
     },
     {
-      "query": "willow tait",
+      "query": "air force one",
       "search_volume": 10000,
-      "increase": 200,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "dRiTlXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvUVlQ8WpeYtCg0GANTNDQs"
-    },
-    {
-      "query": "elon musk spacex starmind project",
-      "search_volume": 5000,
-      "increase": 200,
-      "categories": [
-        "business_and_finance",
-        "science",
-        "technology"
-      ],
-      "news_token": "NaP933ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvXKliuLUvMWhQZD-Bp6co0ofN6du1DlFxdA-AC7yx1K"
-    },
-    {
-      "query": "mustafa suleyman ai threshold comments",
-      "search_volume": 5000,
       "increase": 100,
       "categories": [
-        "science",
-        "technology"
-      ],
-      "news_token": "BF11Anica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2AF4GLUvMWhQYDANFODJQ"
-    },
-    {
-      "query": "kenneth jouppi alaska airplane forfeiture",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
+        "politics",
         "law_and_government"
       ],
-      "news_token": "B5oSNHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRrW_kZ8XpeYtCg2G8DWsEq8h89UPhi9G5qvd5duHoj4huB2FX_LRGYUfpVKEwheN_IPMV13hfRjCBwAMVztr"
+      "news_token": "G51yw3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo3WoJRFqXmLQoOh_KIsDRR-28T3yHy1W3ucUPivu8JQ-K1RfyB8ADoTKj8"
     },
     {
-      "query": "marvel maximum x men preview",
-      "search_volume": 5000,
+      "query": "sony ps5 firmware update 14.40",
+      "search_volume": 2000,
       "increase": 100,
       "categories": [
-        "entertainment"
+        "games",
+        "technology"
       ],
-      "news_token": "hg_3enica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRvXHf6wWpeYtCg2G8DXCZjMj89UP7CxDkbc9FIfCd0y7gaL-2rfnKPxozvMQPgBEqjCH"
+      "news_token": "QaDtc3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo0psQqLUvMWhQZD-Gq2wduR-SqyDhUQPgD9WhbI"
     },
     {
-      "query": "fujifilm x t6 camera",
+      "query": "nikon z70",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
@@ -129,10 +113,10 @@
         "hobbies_and_leisure",
         "technology"
       ],
-      "news_token": "BqDhbnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvUnvTMXpeYtCg2G8uc470Xma9Q2q0P4AC_SGGw"
+      "news_token": "PxEnqXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo3khh2LUvMWhQZD-OrWH_khfADHYBIr"
     },
     {
-      "query": "kirby edition joy cons",
+      "query": "kirby game key card",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
@@ -142,27 +126,138 @@
       "news_token": "QSapEHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRjW_T3cXpeYtCg0GANVMDSY"
     },
     {
-      "query": "aislinn derbez",
+      "query": "nvidia $5000 investment projection 2027",
       "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "mSUgBHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvX3FRGLUvMWhQZD-Zs4A5D5Gp2Ku1Dk64yfQfgAw2Qdrg"
+    },
+    {
+      "query": "delta air lines it outage",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "E7D_13ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo3MNxcWpeYtCg2G8kMfo_DVzW8VQPgAP5kZTg"
+    },
+    {
+      "query": "bge power outage",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "roYvOnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRg1uXbNFqXmLQoMhfPUPDD4QPgCr0hD_"
+    },
+    {
+      "query": "craig silverstein percy jackson interview",
+      "search_volume": 500,
       "increase": 100,
       "categories": [
         "entertainment"
       ],
-      "news_token": "iSC6_Hica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo2SswcXpRYvCg2G8qNb30H4ANVrEzA"
+      "news_token": "90gD_3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo0VnzkXpeYtCg0GANLGDK8"
     },
     {
-      "query": "garcelle beauvais",
-      "search_volume": 2000,
+      "query": "riley gaines",
+      "search_volume": 500,
       "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "dVl3vXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1WhaBFqXmLQoMBzPIMAg"
+    },
+    {
+      "query": "craig ferguson",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "YtjRFXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo2mrTsWpeYtCg2G8tcc8YXwAdOsEwI"
+    },
+    {
+      "query": "what is the latest news on the strait of hormuz oil tanker attacks?",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "IhYk0Xica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRg21TttFqXmLQoOh_FJlZ2S--n2rgyjyStylKHzGn-9Q1NcsNkPhf115CUU9j5QshA8Am88zSA"
+    },
+    {
+      "query": "doodle",
+      "search_volume": 5000,
+      "increase": 75,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "fCj0VHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRg3vDtlFqXmLQoOhfI3aWAgfALW8EUg"
+    },
+    {
+      "query": "thời tiết ngày mai",
+      "search_volume": 500,
+      "increase": 75,
+      "categories": [
+        "climate"
+      ],
+      "news_token": "KwnMYnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRg3t0PWLyjIXhQZD-e1OV1H4hScvQfgAFoYYng"
+    },
+    {
+      "query": "cloud",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "business_and_finance",
+        "technology",
+        "science"
+      ],
+      "news_token": "HJQ8CHica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZG9Q_WLxal5i0KDYbwNRpOB6Pw4x46oPBzZ95E4S_tO4zCD5tbicxXv9dciCK_4oslCr9q8kcUfpvqbRR-s8g0FH5FhTIK34KRFdX97y-g8Is91VHc01YgjSKf4DAFRf5EsCMK_y7jLBT18-X4Uf1_DMoHAKEZf8k"
+    },
+    {
+      "query": "tesla shareholder meeting",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "EFccUnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRnXRrFeLUvMWhQZD-BprdZhQ-EmNJsh8FYd3oSjy8bsuQPgAnbki-Q"
+    },
+    {
+      "query": "salesforce",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "technology",
+        "business_and_finance"
+      ],
+      "news_token": "hMQJ-Hica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRrVjDCqLUvMWhQZD-OovjXuQ-Rrzls9C4c83qUbhR795icKfmc-GwvcoO4LMV5tnNwfCBwAY2zUK"
+    },
+    {
+      "query": "renaissance",
+      "search_volume": 500,
+      "increase": 50,
       "categories": [
         "entertainment"
       ],
-      "news_token": "H8Dgvnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1YyZhFqXmLQoMBy5gL3Q"
+      "news_token": "aiI65Hica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRo0lbJcWpeYtCg2G8leq9SHz1Z-v7kDhV51cjsIvuFSOwvdaOwOZrxooyAzhAwA7Ky9Q"
     },
     {
-      "query": "rapper lil durk",
-      "search_volume": 2000,
-      "increase": 100,
+      "query": "railbird 2027",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "2RKYx3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2I758XpeYtCg0GANZ8DU0"
+    },
+    {
+      "query": "is lil durk out of jail",
+      "search_volume": 200,
+      "increase": 50,
       "categories": [
         "entertainment",
         "law_and_government"
@@ -170,180 +265,31 @@
       "news_token": "IlUHdHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvVvGicWpeYtCg0GANRbDPA"
     },
     {
-      "query": "t-mobile data breach settlement",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "KjcInXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg2Xqc8WpeYtCg0GANJdDMo"
-    },
-    {
-      "query": "meghan mccain",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "other"
-      ],
-      "news_token": "7z6jVXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvU3XkWLUvMWhQYDANK3DLI"
-    },
-    {
-      "query": "punish ii ethel cain",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "0beaqnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo049xWLUvMWhQZD-RXP1CF8AMKaEig"
-    },
-    {
-      "query": "claire foy",
+      "query": "haiti salvadoran soldiers carrefour operation",
       "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "entertainment",
-        "beauty_and_fashion"
-      ],
-      "news_token": "v6nk83ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo2QctNFqXmLQoOh_Bzdryj8IpZ2CB8AAucXLA"
-    },
-    {
-      "query": "collect and praise",
-      "search_volume": 5000,
-      "increase": 75,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "Rmesqnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvXf0zctSs1bFBoM4atcluRA5qv_SduLzNfIucYI4QMA7JwegA"
-    },
-    {
-      "query": "home assistant new integrations marketplace",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
-        "technology",
-        "hobbies_and_leisure"
-      ],
-      "news_token": "_gng43ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvX4u6cWpeYtCg0GANTCDRA"
-    },
-    {
-      "query": "emma ai",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "D52rT3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvUDsyoXpeYtCg0GANPcDN0"
-    },
-    {
-      "query": "valve cancels steam next fest",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
-        "games"
-      ],
-      "news_token": "Er-AUnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg275YcWpeYtCg0GANG7DLI"
-    },
-    {
-      "query": "colossal biosciences dire wolf",
-      "search_volume": 1000,
-      "increase": 75,
-      "categories": [
-        "hobbies_and_leisure",
-        "pets_and_animals"
-      ],
-      "news_token": "JNXognica1xTlFpYmlpcEp-SWJI4d_J5BgYGRo0Az4JFqXmLQoMhfPWPdcoo_J9u_Cj81K5sZL5GAfs_FD6rtQsKvzX1AQq_eeI3FH7M2xwUfsOWRyj2terno8jHlaHyU2bbQ_gApv9RCg"
-    },
-    {
-      "query": "5g",
-      "search_volume": 500,
-      "increase": 75,
-      "categories": [
-        "technology",
-        "business_and_finance"
-      ],
-      "news_token": "urW3y3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo2KVQcXpeYtCg2G8sMFzyHz1e9-sEORL526GkU-__h8FPkY3iUo_OL9kij8yuy1KPz4hAkQPgD5jztH"
-    },
-    {
-      "query": "ua22 flight diversion dublin airport",
-      "search_volume": 200,
-      "increase": 75,
-      "categories": [
-        "other"
-      ],
-      "news_token": "GypJKHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo3wOOtFqXmLQoMBzKML-w"
-    },
-    {
-      "query": "the roku channel",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "technology",
-        "entertainment"
-      ],
-      "news_token": "9gQiGXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo2E7pWLCnIWhQZD-fEldyB8AMqzEqs"
-    },
-    {
-      "query": "renaissance",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "ZvdscHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo3qophFqXmLQoMhfPWqk8tR-J_fuyHzNUxlXVD4TQlMKPziSkUU_QWXylHkLU9OROHX6fhC-ABxyzmF"
-    },
-    {
-      "query": "apple music wrapped 2026",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "tiM3Wnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRg3tXtFFqXmLQoMhfLVLL7SR-Rr-2hsgfAAFJhd7"
-    },
-    {
-      "query": "prem",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "YQveO3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo2wuZWLUvMWhQZD-WUN8ij8mvxQZL56QhWq-ozf0Sjy6fsOI_PVcqu3o8j_rg5A5qs0VFlA-AByVzqr"
-    },
-    {
-      "query": "iranian shahed drone kuwait base",
-      "search_volume": 1000,
       "increase": 50,
       "categories": [
         "law_and_government"
       ],
-      "news_token": "UmvS5Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvUZu7ctSs1bFBoMANUnDRM"
+      "news_token": "irtZJXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg2zP18XpeYtCg0GANWADTI"
     },
     {
-      "query": "singapore airlines",
+      "query": "who is warren sapp",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "mavxqHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1EkchFqXmLQoMBy38L2Q"
+    },
+    {
+      "query": "ajit jain",
       "search_volume": 200,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "Lp9Hnnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRg3Tj7GLUvMWhQZD-Oqlc-qR-Rq1x0-i8FMFj6Dw_Qy7UfT3rT8F4QMAUI0p6w"
-    },
-    {
-      "query": "turkish airlines",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "EtsVh3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2Cv5WLUvMWhQYDANQuDPE"
-    },
-    {
-      "query": "braxton templeman update",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "other"
-      ],
-      "news_token": "pplD_nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvWW2mOLUvMWhQYDANLzDNE"
+      "news_token": "rZMaP3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo0Oz7xFqXmLQoMBzxkMSg"
     }
   ]
 }
