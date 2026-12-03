@@ -10,16 +10,16 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 27,
+      "keywords_count": 24,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-03 00:31:01"
+      "last_updated_hkt": "2026-12-03 03:31:01"
     }
   },
   "trending_seeds": [
     {
       "query": "america is running out of uncrustables",
       "search_volume": 20000,
-      "increase": 600,
+      "increase": 700,
       "categories": [
         "business_and_finance",
         "food_and_drink"
@@ -27,24 +27,14 @@
       "news_token": "pxyZ0Xica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1YVrtFqXmLQoMByiYLqw"
     },
     {
-      "query": "chipotle ceo",
-      "search_volume": 5000,
-      "increase": 600,
-      "categories": [
-        "business_and_finance",
-        "food_and_drink"
-      ],
-      "news_token": "tyZZYnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg1n_8ZFqXmLQoMBzWEMHg"
-    },
-    {
       "query": "crm stock",
       "search_volume": 10000,
-      "increase": 500,
+      "increase": 300,
       "categories": [
         "technology",
         "business_and_finance"
       ],
-      "news_token": "ugqoYXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRrVjDCqLUvMWhQZD-OovjXuQ-Wrz7OYg8zXajq9F4dcwuaGoL9GpQ-ar_pVqhfAByJQuRQ"
+      "news_token": "oWiNTnica1xTlFpYmlpcEp-SWJI4e_J5BgYGRrVjDCqLUvMWhQZD-OovjXuQ-WosTY-R-Rp2oZdQ5OfZzUGRbzu-FoXfXbYXVf7ZZhR-DZMbinklOnXIfNW_Uq0QPgCKm0Ya"
     },
     {
       "query": "snow stock",
@@ -64,29 +54,30 @@
         "science",
         "technology"
       ],
-      "news_token": "1GUunXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvXKliuLUvMWhQZD-Bq8O3eh8PXkGlH5iwsgfADG-x1K"
+      "news_token": "ZNO9F3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvXKliuLUvMWhQZD-Bq8O3eh8N3TdqDw9RYXQPgA1R0d4g"
     },
     {
-      "query": "venezuela",
-      "search_volume": 1000,
+      "query": "amd",
+      "search_volume": 2000,
       "increase": 200,
       "categories": [
+        "technology",
         "business_and_finance"
       ],
-      "news_token": "RUC8wHica1xTlFpYmlpcEp-SWJI4b_J5BgYGRo0OsbmLUosXhQZD-Go_f5Qg8zXahRYj89VZD0igyHPpfkfRv3j1TBT5lJwdKPz0lWko5h1oj0Dhb_3UgKK-I5kBhZ_QrISi_tu1bSj8K_c0IXwAs5ZY9g"
+      "news_token": "mOsytHica1xTlFpYmlpcEp-SWJI4e_J5BgYGRo28jkuLUvMWhQZD-WGlM1H4gVbCKHy7k0wofB9hXhR-1ZR1aPwTyHx1nfWo6qPMIpH5arsfs6Hw-Ti8IXwAqg5Cmw"
     },
     {
-      "query": "warren buffett giving pledge status",
+      "query": "berkshire hathaway warren buffett death",
       "search_volume": 20000,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "TCmswnica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZGjeQ3votS8xaFBkP5qeeXofBbYsqQ-Wol2kUo8s2TwlD4SlYGyHz1ZV9cUeTDPn1HkX96eikK_0TCXhS-k-RNFP21yftQ7Z_QjsLv3FMM5Z-bOz8G1e4sLW9U_rNpKH5zVcuG8AHyc2_o"
+      "news_token": "FSDf23ica1xTlFpYmlpcEp-SWJJ4h0Fk8nkGBgZGjeQ3votS8xaFBkP5LTFlKPyqST-R-Wol2kVQ_rkjl1K-oahtnhSGwleyMkDmqy_74orCf3p6KYr6sE_fUeSdJG-i8E8k7EVRHy3SjcJv97qMwq9Ql0Lhd7dcQ-HXJu9Ddf-EdhR-q0IQzK9z58dA3Q4AlhF8UQ"
     },
     {
       "query": "social security administration benefit chart",
-      "search_volume": 10000,
+      "search_volume": 5000,
       "increase": 100,
       "categories": [
         "business_and_finance",
@@ -95,17 +86,8 @@
       "news_token": "9S4taXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRnXV4KmLUvMWhQZD-Bo-jxRR-GIXM1H4EbcvofAd9Z5B-ACs5CM8"
     },
     {
-      "query": "kimberly powell nvidia leave",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "zKJEdnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvXs7COLUvMWhQZD-KqNm08i8zXKnk9A4WdpeUP4AObuHks"
-    },
-    {
       "query": "vix index 40 year historical drop",
-      "search_volume": 1000,
+      "search_volume": 2000,
       "increase": 100,
       "categories": [
         "business_and_finance"
@@ -113,14 +95,23 @@
       "news_token": "sONrAXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo2s2meLUvMWhQZD-CoOb68g81X_fOiC8AE42hne"
     },
     {
+      "query": "justin bieber",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "entertainment",
+        "business_and_finance"
+      ],
+      "news_token": "wf2TGnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo368_sXpeYtCg2G8oXn6qDwGVP8Ufitpy6h8BlWzUDhF23dgMIv8EeRV7v0QhuZr9KpPBnCBwCLbDqv"
+    },
+    {
       "query": "now stock",
       "search_volume": 500,
       "increase": 100,
       "categories": [
-        "technology",
         "business_and_finance"
       ],
-      "news_token": "Pozk73ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvWKZz2LUvMWhQZD-V1LdiDzNerd_yLz1WZZeEP4APNBHpg"
+      "news_token": "4L2NKHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo1697-LUvMWhQZD-OoVz3pQ-F1LdiDz1WZZeEP4AO7BHpg"
     },
     {
       "query": "mortgage loan rates today",
@@ -129,17 +120,16 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "8QXPdnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo38zXGLUvMWhQZD-Yw_jVH4sW_2IPPVLlWJI_PVN8VsQ-arMrF3oshP79mPqn_yAhTzzaXWQvgAoSc6qg"
+      "news_token": "9iHiB3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo38zXGLUvMWhQZD-Yw_jVH4sW_2IPPVLlWJI_PVN8VsQ-arMrF3oshP79mPqn_yAggfACGTNWE"
     },
     {
-      "query": "star",
-      "search_volume": 100,
-      "increase": 100,
+      "query": "jeff bezos amazon stock donations",
+      "search_volume": 2000,
+      "increase": 75,
       "categories": [
-        "science",
         "business_and_finance"
       ],
-      "news_token": "20czaXica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZG9WOfHi9KzVsUGgzhazD9OonCLxfqQuE3M59F5qvPqUlB4X9aNR1Vf-EFFH5jtg4Kv3VjKYr-R90sKPxT5jNQ1Bu7p6HwrbMFUPg168JQ-Ikqf1HtU5yMwq-2c4bwAe5PaMk"
+      "news_token": "2cHy8Xica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo0CjmeLUvMWhQZD-bbex5D56icb9iDz1ZojVkD4AMXlHh0"
     },
     {
       "query": "fiscal",
@@ -148,35 +138,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "VUiKbHica1xTlFpYmlpcEp-SWJJ4h0F48nkGBgZGjdxjpotS8xaFBkP46j-v-aPwlTQWIvM17KY7oPCt_s5FUb83fA4Kf8vRUBT1radOofBzZy5D4dc2qaDwA63ZUMw7ySqFwq84vRZFfbvVAxR-m9kNNPdPRXVP0FlkvupcF3lkvhrbvCAIHwDz7HP1"
-    },
-    {
-      "query": "amazon white collar job cuts",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "G1qlPXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo0EhymLUvMWhQZD-bV-Rsh8VdOvuch8JQPmBhT1Znz2ED4AizEhLA"
-    },
-    {
-      "query": "home assistant new integrations marketplace",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
-        "technology",
-        "hobbies_and_leisure"
-      ],
-      "news_token": "_gng43ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvX4u6cWpeYtCg0GANTCDRA"
-    },
-    {
-      "query": "space exploration technologies corp",
-      "search_volume": 1000,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "41IAFHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRnXRrFeLUvMWhQYDAM9wDHM"
+      "news_token": "trq-cHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRvV-ncpFqXmLQoOh_IrTa1H4J1mlkPka7VYPUOT3hs9Bkbeb7oDCt_o7F5mvOtdFHpmvxjYvCMIHAHKoOZY"
     },
     {
       "query": "the town",
@@ -199,6 +161,15 @@
       "news_token": "3jBDwXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2SvSWLUvMWhQYDANIvDLA"
     },
     {
+      "query": "tesla stock post spacex merger",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "yqsDvHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRnXRrFeLUvMWhQZD-CoO70KR-Rrxuy6g8I1556DwxXVdUPh5f5ah8M03sqDwkxpNUPlL8iF8AEOeOR8"
+    },
+    {
       "query": "working families tax cuts charitable deduction",
       "search_volume": 1000,
       "increase": 50,
@@ -215,7 +186,17 @@
         "business_and_finance",
         "autos_and_vehicles"
       ],
-      "news_token": "fq1iU3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo38hoeLUvMWhQZD-OrLhSOR-Rqt73eh8Otnv0Hhh-1lR9H_LrMLhZ8YtxOF78q5H8IHAHYONas"
+      "news_token": "J3Yilnica1xTlFpYmlpcEp-SWJI4a_J5BgYGRo38hoeLUvMWhQZD-OrLhSOR-Rqt73eh8MP2sqPw9WRfoOh_l9mFwk-M24nCd-Xcj8Kf_kIYma82L8AdwgcAjMFAMg"
+    },
+    {
+      "query": "government shutdown 2026",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "politics",
+        "law_and_government"
+      ],
+      "news_token": "a-q1E3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvVLzq2LUvMWhQZD-Bqp7_ghfADJPBJR"
     },
     {
       "query": "cahill gordon",
@@ -234,7 +215,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "lYfJRXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRg2xi5mLUvMWhQZD-R5lzch8te0f56LI65ULQPgAwRgddQ"
+      "news_token": "v-Lkjnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRg2xi5mLUvMWhQZD-R5lzch8te0f56LIF-9bCeEDAMnsHpo"
     },
     {
       "query": "directors mortgage",
@@ -245,15 +226,6 @@
         "law_and_government"
       ],
       "news_token": "tGcJvnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvWY-VKLUvMWhQYDAM3nDB8"
-    },
-    {
-      "query": "jeff bezos amazon stock donations",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "2cHy8Xica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo0CjmeLUvMWhQZD-bbex5D56icb9iDz1ZojVkD4AMXlHh0"
     },
     {
       "query": "singapore airlines",
