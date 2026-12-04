@@ -10,9 +10,9 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 42,
+      "keywords_count": 43,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-04 03:31:00"
+      "last_updated_hkt": "2026-12-04 06:31:00"
     }
   },
   "trending_seeds": [
@@ -23,16 +23,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "eAykXXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2ube6LUvMWhQYDANGCDJI"
-    },
-    {
-      "query": "bitcoin price",
-      "search_volume": 200000,
-      "increase": 300,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "es-JOXica1xTlFpYmlpcEp-SWJJ4h8Fh8nkGBgZGjcnxCxel5i0KDYbyFZ7vQearxyzQQ5Gf0G-Gwo-_cAOFb9kxA4Wvd24aCt_-82UU8w8E16HIL41DVZ_E24ei_tstZ1T3vlRE4W_hWofCX5cdgcxXmz7rI4p8_TkWFPOnF_xD4dtq_kfmK994kocin5oXisJ_cUgQhf-wdyqKfdxfTqK4J8lYAEU-aroUCn95bSoKf75MEor-VZ7nUeQ3xXmi-v_BTxR-lpY3iv6G4O8o8pUhsij8uZcmo_CVAx-i-G9qaQeKeU3mbCjqF0ndQ1H_ymUuivzqObNQ-H1qU5D5qjd8K1DM_-OEav8rFiUUefafhch8lTzn0yjqjzmh2rcq4wAKf3MRJ6r_Pgei8EsEbqPYt_N3Nmp8vEOxX836aCOK-ZP_oIZn8htfFPP3bluDwv_LdwSFr7tvPWp8-_ai-meiMgrfRDoYxT2XD0HzHwBtR36h"
+      "news_token": "rve1JHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo2ube6LUvMWhQZD-clvfCF8AMkUEnk"
     },
     {
       "query": "vix",
@@ -44,6 +35,15 @@
       "news_token": "xvBpRnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo2s2meLUvMWhQZD-Kp_PnQh8zWyJlxB5qs4vIXyAQrbH_c"
     },
     {
+      "query": "crwd stock",
+      "search_volume": 1000,
+      "increase": 300,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "nQfvLXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRg03Q41FqXmLQoOh_CDrU8h89RtZqijyDe8voPDb6tlR-LMb3VH48_oeo_CnVRtB-ADJnTR0"
+    },
+    {
       "query": "senator banks",
       "search_volume": 1000,
       "increase": 300,
@@ -51,15 +51,6 @@
         "business_and_finance"
       ],
       "news_token": "_WDHQXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2eS5MXpeYtCg0GANSIDPw"
-    },
-    {
-      "query": "crwd stock",
-      "search_volume": 1000,
-      "increase": 300,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "rLE9LXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRg03Q41FqXmLQoOh_CDrU8h89RtZqijysxvdUfgN7y-g8Nvq2VH48_oeQ_gApncu5g"
     },
     {
       "query": "gaia dr4 milky way map",
@@ -78,7 +69,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "vqS9inica1xTlFpYmlpcEp-SWJI4d_J5BgYGRo3kN76LUvMWhQZD-esXHkLhz-RRQOEvdWtF4buwLEPhTw-sR-arXXqhjSIfNg-VP_P6RRT-go1mKHzPY6eR-epGnzhR5Bs-SEP4AC3jUiI"
+      "news_token": "HqcSynica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo3kN76LUvMWhQZD-esXHkLhz-RRQOEvdWuF8AHVXh3P"
     },
     {
       "query": "cspan",
@@ -91,13 +82,22 @@
       "news_token": "ktmzeXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo21CgmLUvMWhQZD-Vla3hA-ALrPEWI"
     },
     {
-      "query": "post quantum cryptography",
-      "search_volume": 20000,
+      "query": "bitcoin price today",
+      "search_volume": 50000,
       "increase": 100,
       "categories": [
-        "other"
+        "business_and_finance"
       ],
-      "news_token": "jw7id3ica1xTlFpYmlpcEp-SWJJ4h8Fw8nkGBgZG9ZgFeotS8xaFBkP4GpPjF6LwW10dUPgzCwJQ-PafLyPz1ad-DkSR3xhti8LXOzcNhS8xXxOZrzyl5zuK_Byn-Sj8rWYCKPykRX3IfLXj5dYo7rlY2o3MV-Ewuoqi_ilnK4r6fR-8UdT_fbkbRf5AcB2K_UvjUPwjHeGKYr_G4vifKPzcsvMo_E2-vSjumZVzHYXfoi-KzFcqWn4ERf_6tPtQ_rmD_5IkUNzqNK8ZRW1VDQcKf7VUBwp_lpkZiv6Xxj0o_K3mD1DUL6oKR-HPfemEwq-W10bRf-KKKYp8uiRq2M-49hZFPojTF4W_vDYVhW-5pRaFn2aC6p5EtSwUfr-rIArfbGMFhA8AjbUhXg"
+      "news_token": "_aZcB3ica1xTlFpYmlpcEp-SWJJ4h8F08nkGBgZGjcnxCxel5i0KDYbyFZ7vQeHvNNJF5qvHLNBDkZ_Qb4bCt-yYgapfiQGFb__5Mgpf79w0FPMPBNehyC-NQ5HXSOLtQ1H_7ZYzqvtfKqLwt3CtQ-Gvy45A5qtNn_URRb7-HAuK-dML_qHwbTX_I_OVbzzJQ5FPzQtF4b84JIjCf9g7FcU-7i8nUdyTZCyAIr-8NhWFP18mCUX9Ks_zKPKb4jxR_fvgJwo_S8sbRX9D8HcU-coQWRT-3EuTUfjKgQ9R_DO1tAPFvCZzNhT1i6Tuoah_5TIXRX5b-H0Ufsvxlyj8DTU2KHzZzFZU__r2ovB3OCui2seihMxXyXM-jaJ-cxEnWnplRNFfInAbRX7yH9TwSH7jC-EDACw5Oaw"
+    },
+    {
+      "query": "ethereum price",
+      "search_volume": 10000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "MjM0Lnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRg2F53sWpeYtCg2G8tdcrUfmq79ymYsi35bzH4U_OX4hCn_qrRwUfuv1RSj8LXsmoZhfsewxhA8AiMI-Tw"
     },
     {
       "query": "mstr stock",
@@ -106,7 +106,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "6csOyXica1xTlFpYmlpcEp-SWJI4b_J5BgYGRg0T6eBFqXmLQoMhfPXeBd-R-RqB-Yoo_M1FnCjqezraUeSnf89B4aftjkbhW3bMQNE_9XMgivzk-IUo8huCS5H5aoWuD1DUL13DhsIvuQF1DwAUDle3"
+      "news_token": "E0uSLHica1xTlFpYmlpcEp-SWJI4b_J5BgYGRg0T6eBFqXmLQoMhfPXeBd-R-RqB-Yoo_M1FnCjqezraUfiPAx6gqE_bHY3Ct-yYgaJ-6udAFPmla9hQ5DcEl6LIT45fiMxXK3RFta_kBtQ9ABVUV88"
     },
     {
       "query": "xrp",
@@ -115,16 +115,16 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "mMmvl3ica1xTlFpYmlpcEp-SWJI4d_J5BgYGRg2l_0KLUvMWhQZD-OrbfzxE5msULLyLwl-w_iwyX-1_aBkyn--R1wZkvurKbz4o-ifHL0Sx74X_fxT5thxU_hI7PhT1iZrXUeQV2GQhfAAPYlQZ"
+      "news_token": "7Zdu0Hica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRg2l_0KLUvMWhQZD-Oov_P8j8zXaclD5C9afReFPjl-Iwt_x9wAKf4kdHzKf75HXBhT7tv94iMxXu5LIgyKfqHkdma_qHTIfwgcAodtO3A"
     },
     {
-      "query": "ethereum price",
-      "search_volume": 5000,
+      "query": "cryptography",
+      "search_volume": 10000,
       "increase": 100,
       "categories": [
-        "business_and_finance"
+        "other"
       ],
-      "news_token": "PJc0J3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRg2F53sWpeYtCg2G8NVfucxF5mtMjl-Iwm_L-Y_Cn3orB4Xfen0RhA8AjPMrbA"
+      "news_token": "_TMRiXica1xTlFpYmlpcEp-SWJJ4h8Fu8nkGBgZG9ZgFeotS8xaFBkP4GpPjF6Lwgzh9Ufh656ah8JfXpiLz1ad-DkSRX592H5mvPKXnO4q8_efLUP65g_-SJFDkNtTYoPDbxFai8GcWBKDwA9WiUNyywuUpCj9OFNVtMfwNKPzZeltR3b63GIW_KW4XMl_tz6pvKPLzHPRR-KuD36Lw60QuofCD_Tei8LfP1UHhp5-fgsJfUeSEwrf624rCT3vpjcLffGAzCn_hL0cUvsR8TRT-HKf5KOF1sbQbxb_Hy62R-SocRldR5J9yorhHfd8HFPeo_H25G5mvGjVnJor-G8_7UdyzNA41rSXx9iHzpSNcUdyjNivnOgq_RV8Uma9UtPwIinkbo21R3Os0rxlFvqqGAzU-pTpQ-LPMzFD0vzTuQeFvNX-Aon5RVTgKf-5L1PisltdG0X_iiilqepBEDd8Z11DTl-WWWggfAHcrb-Y"
     },
     {
       "query": "ionq stock",
@@ -133,7 +133,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "KP7ahXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRvWF3LGLUvMWhQZD-BoLBURQ-Nlpu1D4EvM1UfgLZmgj81U5E0VR-H4pVch8dd5kVwgfAD3aMQw"
+      "news_token": "OWGbEnica1xTlFpYmlpcEp-SWJI4e_J5BgYGRvWF3LGLUvMWhQZD-BrzF59C4S8UEEHhS8zXROarauh-Q5G37utHkfdLqULmq_Mmu6LIx6bJo-jPTtuFIs-ZKArhAwCIZkIV"
     },
     {
       "query": "ibm stock",
@@ -142,7 +142,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "Q1kQCnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRg2J-ZqLUvMWhQZD-a4vc1D4k3WrkPlq4f-LIXwAplMdZw"
+      "news_token": "XB1CkHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRg2J-ZqLUvMWhQZD-a4vc5D56ieCHVHkJ-tWIfPVwv8XQ_gApSsjDQ"
     },
     {
       "query": "panw stock",
@@ -160,7 +160,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "Nx43zXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo2cX8sWpeYtCg2G8pPf-EL4ANUPEv4"
+      "news_token": "FtvxAnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo2cX8sWpeYtCg2G8pPf-CL4Bgy_NSPfQ_gAO78ZvA"
     },
     {
       "query": "nvidia $5000 investment projection 2027",
@@ -169,7 +169,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "T5hKVHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvX3FRGLUvMWhQZD-Zs4A5D5Gp2Ku1D43rM0IHwAv6kdJQ"
+      "news_token": "zXCCTXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRvX3FRGLUvMWhQZD-Zs4A5D5Gt6zNCB8ABZOF3Y"
     },
     {
       "query": "dow jones industrial average",
@@ -178,7 +178,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "l_PmbHica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRo0k3r5FqXmLQoOh_HU5hsh89Q3Bpch8tdVfZFHUb_LtReEv3s6Ewk8yXIPCb1r6EcX8p6eXopi_-xQbinqB73dR1Ps8lYHwATBATQk"
+      "news_token": "655CyXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo0k3r5FqXmLQoOh_HU5hij8Tb69KPwkwzXIfPUNwaUo8k1LP6LIPz29FJmvtvsUG4QPAPIhNZc"
     },
     {
       "query": "nyc subway line suspensions thursday",
@@ -188,7 +188,17 @@
         "business_and_finance",
         "travel_and_transportation"
       ],
-      "news_token": "DbQ5Mnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo2lqxQXpeYtCg2G8uMvfEfhN5zeDuEDACsDGTk"
+      "news_token": "OF0SwHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo2lqxQXpeYtCg2G8jfUFKLwa2SEIHwAFOMXWA"
+    },
+    {
+      "query": "singapore",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "travel_and_transportation",
+        "business_and_finance"
+      ],
+      "news_token": "NMw7_Xica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRvW06VMXpeYtCg2G8DU6v_ig8OeqKaDwd8wvROHvNOJF4W_MeoDCLww0hPAB_J8uuA"
     },
     {
       "query": "coin stock",
@@ -197,17 +207,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "46MgYXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvXeBd8XpeYtCg2G8DUmxy9E5qvHLNBD4T8OeICi3kQ6GIVv__kyhA8Abx8qGg"
-    },
-    {
-      "query": "brazil",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance",
-        "law_and_government"
-      ],
-      "news_token": "a3U73Hica1xTlFpYmlpcEp-SWJI4a_J5BgYGRo1NZ5kXpeYtCg2G8NXflkUg8zW2pjCi8LecMUPhL6poQ-HPvCGDYp7U-mko8kI-x1Dk8yadQuHP6n8B4QMAj9NBQg"
+      "news_token": "NWz48nica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvXeBd8XpeYtCg2G8DU2F3Ei89VjFuihyJtIB6PwJ8cvhPAB0Koi5g"
     },
     {
       "query": "比特币",
@@ -216,36 +216,34 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "7n9hl3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo36D_yLqjIWhQZD-OrO13KR-RpLveai8Lm_T0Thb9woj8Jf57IMwgcAVx0qFw"
+      "news_token": "JAb1oXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo36D_yLqjIWhQZD-OrO13JR-LssniPzNbi_T4TwAdl9HpY"
     },
     {
-      "query": "skylrk wired headphones",
-      "search_volume": 200,
-      "increase": 100,
+      "query": "cloudflare stock",
+      "search_volume": 5000,
+      "increase": 75,
       "categories": [
-        "business_and_finance",
-        "entertainment"
+        "other"
       ],
-      "news_token": "ZDLMrnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo368_sXpeYtCg0GANUvDRg"
+      "news_token": "_3a78Hica1xTlFpYmlpcEp-SWJI4a_J5BgYGRvWpnwMXpeYtCg2G8mMW6CHzNZapHEXhr0-7j8xXDQ9_hCJf5eOIws8tO4_C31zEiWq-Koq82v_P0yB8AKwBQcY"
     },
     {
-      "query": "eth price",
+      "query": "openai",
       "search_volume": 2000,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "JZVgrnica1xTlFpYmlpcEp-SWJJ4h0Fs8nkGBgZGjdbrixal5i0KDYby11ytR-EXmrOg8C231KKqfxmNwld4vgeFPzl-IQpf79w0FP7UWzko_AXrzyLz1Q8v-YYi76B7AYXvUrkbRX2-yjoU-Y77p1HkX7nMRZFff14QRX6acgSKfLWSKAp_0aqfKPy2nP8o-iuWPYbwAQ8CijU"
+      "news_token": "wLTb7nica1xTlFpYmlpcEp-SWJI4a_J5BgYGRg3ZzNZFqXmLQoMhfPWYBXrIfI0wMQ4U_syCABT--jodFP1bzR-g8J3mNSPz1TQOlKPojylXQeGnS0LdAwBuTD2O"
     },
     {
-      "query": "delta air lines route cuts",
-      "search_volume": 500,
+      "query": "eth",
+      "search_volume": 1000,
       "increase": 75,
       "categories": [
-        "travel_and_transportation",
         "business_and_finance"
       ],
-      "news_token": "U3zCd3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo3VqeqLUvMWhQZD-Opp06ei8A-GL0bmayxRa4PwAcEHHb4"
+      "news_token": "iL1khXica1xTlFpYmlpcEp-SWJI4f_J5BgYGRo3W64sWpeYtCg2G8tdcrUfhKzzfg8xXf-UyF0V-w81DKPz15wVR1E9TjkCRn9_1B4VfaM6CwrfcUovCd6ncjcKfHL8QhV-tJIpiX77KOhR5nRlVED4ApPpeEA"
     },
     {
       "query": "attack submarine",
@@ -255,7 +253,17 @@
         "business_and_finance",
         "law_and_government"
       ],
-      "news_token": "4xJ8h3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvVyufZFqXmLQoOh_Gz9t8h8jaWuLSjy91heo8iLfu6D8AG_QCOo"
+      "news_token": "sSefa3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvVyufZFqXmLQoOh_Gz9t8h8jaWuLSjy91heo8jXnBCE8AG-HCNn"
+    },
+    {
+      "query": "delta air lines route cuts",
+      "search_volume": 500,
+      "increase": 75,
+      "categories": [
+        "travel_and_transportation",
+        "business_and_finance"
+      ],
+      "news_token": "p6JrrHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo3VqeqLUvMWhQZD-OoHwxcj8zWWqLVB-AATdBfi"
     },
     {
       "query": "seguridad social",
@@ -273,7 +281,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "U0cpm3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo36C1aLUvMWhQZD-Oo3slSR-Rr2Z3hR-LY92hA-ALrcHOc"
+      "news_token": "HxszWXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvUbWaqLUvMWhQZD-BrrmRNQ-PUXrFD49md4Ufi2PdoQPgCrxiJE"
     },
     {
       "query": "gld stock",
@@ -296,15 +304,6 @@
       "news_token": "HJQ8CHica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZG9Q_WLxal5i0KDYbwNRpOB6Pw4x46oPBzZ95E4S_tO4zCD5tbicxXv9dciCK_4oslCr9q8kcUfpvqbRR-s8g0FH5FhTIK34KRFdX97y-g8Is91VHc01YgjSKf4DAFRf5EsCMK_y7jLBT18-X4Uf1_DMoHAKEZf8k"
     },
     {
-      "query": "housing market",
-      "search_volume": 200,
-      "increase": 75,
-      "categories": [
-        "other"
-      ],
-      "news_token": "fjtAenica1xTlFpYmlpcEp-SWJI4e_J5BgYGRg3Gn8aLUvMWhQZD-YGW81D49pKo8tE9l1H4Jo9_ofDnL7ZC4TfP3YPCX7luMQp_XrQWCt-9pRuZr94bmQjhAwBEakW1"
-    },
-    {
       "query": "john curtis capital gains bill",
       "search_volume": 2000,
       "increase": 50,
@@ -314,6 +313,15 @@
       "news_token": "TwnVu3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRg2joxqLUvMWhQZD-Oq7LbZA-AC_WhIb"
     },
     {
+      "query": "minimax m4",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "NTOc9Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1pSgqLUvMWhQYDAMw9C-M"
+    },
+    {
       "query": "young warren buffett",
       "search_volume": 1000,
       "increase": 50,
@@ -321,15 +329,6 @@
         "business_and_finance"
       ],
       "news_token": "NCH4p3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo2GXKFFqXmLQoOh_OQ3vhA-ALx_EfE"
-    },
-    {
-      "query": "minimax m4",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "NTOc9Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1pSgqLUvMWhQYDAMw9C-M"
     },
     {
       "query": "verily",
@@ -394,6 +393,16 @@
         "entertainment"
       ],
       "news_token": "h-VOw3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvWZQZ6LUvMWhQYDAM7tDD4"
+    },
+    {
+      "query": "skylrk headphones",
+      "search_volume": 100,
+      "increase": 50,
+      "categories": [
+        "business_and_finance",
+        "entertainment"
+      ],
+      "news_token": "ZDLMrnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo368_sXpeYtCg0GANUvDRg"
     },
     {
       "query": "石油",
