@@ -10,250 +10,142 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 25,
+      "keywords_count": 14,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-04 21:31:00"
+      "last_updated_hkt": "2026-12-05 21:31:00"
     }
   },
   "trending_seeds": [
     {
-      "query": "maine vaccine laws",
-      "search_volume": 100000,
+      "query": "nvidia cofounder curtis priem sold shares",
+      "search_volume": 20000,
       "increase": 1000,
       "categories": [
-        "health",
-        "law_and_government"
+        "business_and_finance"
       ],
-      "news_token": "PADc2Xica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZG9adCOotS8xaFBkP4GscYHqHwF_nXI_PVdy9KR-GXafxFUT_1DhMKX_LQMWS-2t_Izyj8JJ71KOp7WMpQ-AdcZVHsA7k3rQghX7wsDpmvtkYpCUX-6HkLFP5S1yoU_h75Zch89UnpfRA-AJmubqg"
+      "news_token": "PKPqSnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo31Z78uSs1bFBoMANhJDXw"
     },
     {
-      "query": "jaime pressly",
-      "search_volume": 10000,
+      "query": "grand theft auto",
+      "search_volume": 5000,
       "increase": 1000,
-      "categories": [
-        "entertainment",
-        "law_and_government"
-      ],
-      "news_token": "f8LR_Hica1xTlFpYmlpcEp-SWJI4f_J5BgYGRo2Te2UXpeYtCg2G8jcrr0Dhr8-0Q-EfPb8YVX2xNgr_nPhOFL6LkjwKf5HUTxT-2SlBqOZfEEFVn3oNhd8WehyFf-xWHwr_Yt0iFP4hxSwIHwC0mV9D"
-    },
-    {
-      "query": "boyd baire",
-      "search_volume": 20000,
-      "increase": 900,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "FxXsrXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo0znU8XpeYtCg2G8o-wXkLh9_aLofBP_fZG4Z_WnQDhAwATNiTW"
-    },
-    {
-      "query": "doordash data breach",
-      "search_volume": 20000,
-      "increase": 700,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "OmjInnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo316W6LUvMWhQYDANBQDGc"
-    },
-    {
-      "query": "llbean exiting japanese retail market",
-      "search_volume": 20000,
-      "increase": 700,
-      "categories": [
-        "business_and_finance",
-        "shopping"
-      ],
-      "news_token": "ACYHCnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRg31zsxFqXmLQoOh_CWqc1H45xezQPgAB-YXlg"
-    },
-    {
-      "query": "gwyneth paltrow",
-      "search_volume": 2000,
-      "increase": 700,
-      "categories": [
-        "entertainment",
-        "science",
-        "technology"
-      ],
-      "news_token": "67nK03ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRo1Fx7IWpeYtCg2G8o8-PYbCv9BvjMJfZDIZhX_YwAiFX2P_H4W_2kwJhV__YgsyXz3UciYyX-140mUIHwAd5EII"
-    },
-    {
-      "query": "rocket launch today",
-      "search_volume": 2000,
-      "increase": 500,
-      "categories": [
-        "business_and_finance",
-        "science"
-      ],
-      "news_token": "NbGkFHica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZGDfONLItS8xaFBkP46rsfVKDwN5YVIvM1YniXoPDPxP1B5qsWcTeh6H9_bzOK-gvnn6PwRf9Jo6h391FF5quFO59HUT9beAEKfyMPGwpf__5EFH7LcVT7l4RkIvOVjJ4qodhX6cKP4h8ZcxT71Zcti0BRvyfuLYQPAGiTgBs"
-    },
-    {
-      "query": "clay aiken",
-      "search_volume": 2000,
-      "increase": 400,
-      "categories": [
-        "health",
-        "entertainment"
-      ],
-      "news_token": "GE0Mp3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRnWZv0mLUvMWhQYDANCPDIU"
-    },
-    {
-      "query": "portland trail blazers",
-      "search_volume": 10000,
-      "increase": 300,
-      "categories": [
-        "other"
-      ],
-      "news_token": "jCWUl3ica1xTlFpYmlpcEp-SWJI4d_J5BgYGRo3zjQcXpeYtCg2G8vuCl6PwT8_YiMxX_-r6CkX-oudVFPlnrTdR-IvThZD5aksnXUeR75sTjML_lGuDYv72Dw4o8i9ZwpH5MoXH3kH4ADIUVhE"
-    },
-    {
-      "query": "resident evil requiem dlc",
-      "search_volume": 2000,
-      "increase": 200,
       "categories": [
         "games",
         "technology"
       ],
-      "news_token": "YEJyknica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo0VorMXpeYtCg0GAM_UDGM"
+      "news_token": "-NP3nHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo1Jz7kWpeYtCg2G8NU_W31D5mtk9CSg8NtPZ6HwXxnNQeGfWSiKwq-ZdhbF_BcTV0H4AImLNwg"
     },
     {
-      "query": "millennium prize problems status update",
-      "search_volume": 2000,
-      "increase": 200,
+      "query": "ella langley new short haircut",
+      "search_volume": 50000,
+      "increase": 800,
       "categories": [
+        "entertainment"
+      ],
+      "news_token": "GD0gc3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg23mV8WpeYtCg0GANLxDN4"
+    },
+    {
+      "query": "nvidia stock price prediction 2026",
+      "search_volume": 10000,
+      "increase": 700,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "gcmUS3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvX3FRGLUvMWhQZD-Zs4A5D5Glla3ih8n5xcZL6qoFkVhA8AprkhwQ"
+    },
+    {
+      "query": "xbox cloud gaming",
+      "search_volume": 5000,
+      "increase": 700,
+      "categories": [
+        "technology",
         "science"
       ],
-      "news_token": "DFYf-3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRg3dLrFFqXmLQoOh_H3_klD4nek1ED4ADOYX-A"
+      "news_token": "qs50jXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo139UsXpeYtCg2G8h-7hCHz1bczXELmq_xK10fmq3Hnh6DItzHNR9G_80MDMl_VUlYHRT_X7VQIHwC14jnk"
     },
     {
-      "query": "open ai",
-      "search_volume": 10000,
+      "query": "epicgames",
+      "search_volume": 5000,
+      "increase": 300,
+      "categories": [
+        "games",
+        "technology"
+      ],
+      "news_token": "JElghHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo2q97cWpeYtCg2G8uO7ylD4rxR9Ufj3Uu-h8N_ZzEPhr0nbgMxXXxwyGUX-5q2ZED4AuAM3kg"
+    },
+    {
+      "query": "russia ukraine war",
+      "search_volume": 2000,
+      "increase": 300,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "jZmsuXica1xTlFpYmlpcEp-SWJI4d_J5BgYGRo0uT8tFqXmLQoOh_BppbhR-H3cGCn__8pso_O5Li1H4RzqFUfjKwbwo_JQdUSj8nbWyKPySm_dQ-FkHS5H5ar8XXEHh77NbCeEDAGuKUgQ"
+    },
+    {
+      "query": "is playstation network down",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "technology",
+        "shopping"
+      ],
+      "news_token": "NonW5nica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo1ZIicXpeYtCg2G8NUjJtxC5qse21-IzNe4uD8AwgcA3-8e9w"
+    },
+    {
+      "query": "social security 3.6 percent raise",
+      "search_volume": 1000,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "HwmYX3ica1xTlFpYmlpcEp-SWJJ4h0F28nkGBgZGjQP7XyxKzVsUGgzlZx3Yh8Kf1_cYhW8iHYzCnxy_EJmv_opFCUU-PrEKhb87ugeFv3NnDAq_a9EtFH5F_w4U87-tTUCR7xdYgCIflY9ivpprRgcKf9vtHyj61bezIfNV256Josifc0hG4V94IY1iX1sBCl_jkuw5FPnOW_wofKd5zSj85NBKFPdpHChHMa_KYykK_6LlHxR-5qJPED4A4bexKA"
+      "news_token": "rmvKVnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRg2PsuZFqXmLQoOh_A01e5H5ats_zkXmK9W1iUP4ANuTHm4"
     },
     {
-      "query": "jie cai liang",
-      "search_volume": 5000,
-      "increase": 100,
+      "query": "palworld 1.1 update",
+      "search_volume": 1000,
+      "increase": 75,
       "categories": [
-        "law_and_government"
+        "games"
       ],
-      "news_token": "qAkK4Xica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvVTLqsWpeYtCg2G8DWW2PxA5qsnGD9Akbe1EUPhV_dB1QMA4z8jyA"
+      "news_token": "bewbU3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvWbgd6LUvMWhQYDANEzDH8"
     },
     {
-      "query": "apple tv espionage thriller safe houses",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "TNMBjHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo01698vSs1bFBoM4av_URdH5mscD_VF4Z9Z7AbhAwDsEh6N"
-    },
-    {
-      "query": "tesla autopilot hardware",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "autos_and_vehicles"
-      ],
-      "news_token": "llfDkXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo31mYyLUvMWhQYDAM59DCQ"
-    },
-    {
-      "query": "delta air lines route cuts",
+      "query": "steam free games",
       "search_volume": 500,
       "increase": 75,
       "categories": [
-        "travel_and_transportation",
-        "business_and_finance"
+        "games"
       ],
-      "news_token": "CUf_bHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo3VqeqLUvMWhQZD-Opp06ei8A-GL4bwARKdGCM"
+      "news_token": "EcnW9nica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRo29xZMXpeYtCg2G8ndkmSPz1f-eCECRfyj-CIX_eEUDCn8dy20UvlWiJIQPAGMFMCM"
     },
     {
-      "query": "haiti",
+      "query": "discord checkpoint",
       "search_volume": 100,
       "increase": 75,
       "categories": [
-        "law_and_government"
+        "technology"
       ],
-      "news_token": "7VWba3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRg2zP18XpeYtCg2G8uftqUPhW-nKIvPV15-ZgSJ_vGAfMl_5iIsTirzFNwdkvur7TfYofM83mch8tXNpDRA-AAKnQhU"
+      "news_token": "rs5JA3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1Ow9-LUvMWhQYDANI9DMA"
     },
     {
-      "query": "vrushakarma",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "t928u3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRrWajkOLUvMWhQZD-Br5AstQ-MXvNkP4ACAlGJ4"
-    },
-    {
-      "query": "elon musk spacex google computing deal",
+      "query": "ajay puri",
       "search_volume": 1000,
       "increase": 50,
       "categories": [
         "business_and_finance",
-        "science",
         "technology"
       ],
-      "news_token": "C-wAf3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRrV9WdsWpeYtCg2G8NWd5jUj8zWSluSj8CM3d6DwF8zwhvAB6b8kAQ"
+      "news_token": "lBvYOHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvVnRzIXpeYtCg2G8DWOXzgP4QMA3IYTzg"
     },
     {
-      "query": "qwen 4",
+      "query": "jo bachay hain sang samait lo",
       "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "technology",
-        "business_and_finance"
-      ],
-      "news_token": "Ylkjz3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvXvuyYuqspYFBoM4WtseTcBhd8xlwmFb_lxE4QPABHyH54"
-    },
-    {
-      "query": "john curtis capital gains bill",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "4UX-CXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg2joxqLUvMWhQYDAM4JDCo"
-    },
-    {
-      "query": "google play store",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "wayVkXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRg2fB98WpeYtCg2G8hm0_qLwOy9Wo_Bn7QtE5qv_txZF5isV591H4V_a7QLhAwBJWzBn"
-    },
-    {
-      "query": "braxton berrios",
-      "search_volume": 200,
       "increase": 50,
       "categories": [
         "entertainment"
       ],
-      "news_token": "NPbgwnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1zYmmLUvMWhQYDAM-_DFU"
-    },
-    {
-      "query": "kimberly powell nvidia",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "YOhOjnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRvXs7COLUvMWhQZD-BpZWt4o_GQOXmS-auPmkxA-AKEGHNY"
-    },
-    {
-      "query": "why is the air quality bad today",
-      "search_volume": 100,
-      "increase": 50,
-      "categories": [
-        "business_and_finance",
-        "science",
-        "climate"
-      ],
-      "news_token": "eFXimnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo2zex8tSs1bFBoM5dccvwjhAwDhiRPW"
+      "news_token": "g55VZnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo2thxUXpeYtCg2G8h8nXUXhb5xdhMJ_ZeiCzFebargawgcABpkkdg"
     }
   ]
 }
