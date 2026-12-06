@@ -10,142 +10,226 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 14,
+      "keywords_count": 23,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-05 21:31:00"
+      "last_updated_hkt": "2026-12-06 21:30:58"
     }
   },
   "trending_seeds": [
     {
-      "query": "nvidia cofounder curtis priem sold shares",
-      "search_volume": 20000,
-      "increase": 1000,
+      "query": "skylrk headphones",
+      "search_volume": 50000,
+      "increase": 900,
       "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "PKPqSnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo31Z78uSs1bFBoMANhJDXw"
-    },
-    {
-      "query": "grand theft auto",
-      "search_volume": 5000,
-      "increase": 1000,
-      "categories": [
-        "games",
         "technology"
       ],
-      "news_token": "-NP3nHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo1Jz7kWpeYtCg2G8NU_W31D5mtk9CSg8NtPZ6HwXxnNQeGfWSiKwq-ZdhbF_BcTV0H4AImLNwg"
+      "news_token": "ZDLMrnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo368_sXpeYtCg0GANUvDRg"
     },
     {
-      "query": "ella langley new short haircut",
-      "search_volume": 50000,
-      "increase": 800,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "GD0gc3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg23mV8WpeYtCg0GANLxDN4"
-    },
-    {
-      "query": "nvidia stock price prediction 2026",
+      "query": "ella langley new haircut style",
       "search_volume": 10000,
       "increase": 700,
       "categories": [
+        "entertainment",
+        "beauty_and_fashion"
+      ],
+      "news_token": "Fxv1kHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRg23mV8WpeYtCg2G8HmfqZZB-ADNtxKP"
+    },
+    {
+      "query": "elizabeth warren nvidia senate hearing",
+      "search_volume": 20000,
+      "increase": 500,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "P-DWxnica1xTlFpYmlpcEp-SWJI4f_J5BgYGRo1vfA2LUvMWhQZD-GqRLKYo_KBr05H5GisbrJD5muwfklHkf3JZIPPVOx2WochnaXmj8DcdKEfhh5XOROEbJb9H4Vu9aEXh38ibjcL_16aD4n4xexYIHwA1d1uc"
+    },
+    {
+      "query": "goldman sachs nvidia stock rating",
+      "search_volume": 10000,
+      "increase": 500,
+      "categories": [
         "business_and_finance"
       ],
-      "news_token": "gcmUS3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvX3FRGLUvMWhQZD-Zs4A5D5Glla3ih8n5xcZL6qoFkVhA8AprkhwQ"
+      "news_token": "8TXHRXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvX3FRGLUvMWhQZD-BrpB6dC-ADPUhLR"
     },
     {
-      "query": "xbox cloud gaming",
-      "search_volume": 5000,
-      "increase": 700,
-      "categories": [
-        "technology",
-        "science"
-      ],
-      "news_token": "qs50jXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo139UsXpeYtCg2G8h-7hCHz1bczXELmq_xK10fmq3Hnh6DItzHNR9G_80MDMl_VUlYHRT_X7VQIHwC14jnk"
-    },
-    {
-      "query": "epicgames",
+      "query": "new cyberpunk game 2027 launch",
       "search_volume": 5000,
       "increase": 300,
+      "categories": [
+        "games"
+      ],
+      "news_token": "ZIHvJ3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvUvNoaLUvMWhQYDANDIDGs"
+    },
+    {
+      "query": "ukraine attacks russian naval base",
+      "search_volume": 5000,
+      "increase": 200,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "rcI7oHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo20Nd8WpeYtCg2G8FXnaLxC5qvr3viFzNdo9lyAzFc7f4gJRT6H5w-K_GtFbxT5ymAhCB8Al4c1bQ"
+    },
+    {
+      "query": "sergey brin google ai return",
+      "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance",
+        "science"
+      ],
+      "news_token": "WrFFA3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2QirxFqXmLQoMBzr0MRQ"
+    },
+    {
+      "query": "agencia central de inteligencia",
+      "search_volume": 1000,
+      "increase": 200,
+      "categories": [
+        "politics",
+        "law_and_government"
+      ],
+      "news_token": "WsyGoHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1vkUsWpRYvCg0GANUFDQM"
+    },
+    {
+      "query": "hail storm oklahoma city",
+      "search_volume": 20000,
+      "increase": 100,
+      "categories": [
+        "climate"
+      ],
+      "news_token": "7nzXa3ica1xTlFpYmlpcEp-SWJJ4h0F68nkGBgZGjY9vJRel5i0KDYbwNZnfFiDz1WfM-4HCr1m0A5mv8eOOOYp-xo_fUORflfCi8L_x_UPhv7kTjML_XOyFwq_P70Xhn0tdjuIe_3PcKPLyV2-i8FnPd6GoL1vLjMIvv3cERf2LK1Go6jX-osifZVyPwp-TIICifvHLZSjy7_bMROG_5YlE4V8LcUDRf06RB0X-O5s1hA8A2MWn-g"
+    },
+    {
+      "query": "marshals off the rails",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "ota0onica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRg3J158XpeYtCg2G8v_nLkbh2ylxoMp_fY_M12TrnQfhAwAJbiS6"
+    },
+    {
+      "query": "spanish fishermen rescue trapped dolphin",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "hobbies_and_leisure",
+        "pets_and_animals"
+      ],
+      "news_token": "PxPQsXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo03kiKLUvMWhQYDAM6nDCQ"
+    },
+    {
+      "query": "todd blanche",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "KszOOHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo2w0pmLUvMWhQZD-JrMSrrIfNW2Z6LIfLVbS5kgfACVThyg"
+    },
+    {
+      "query": "craig conover",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "j0Da13ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo3zi_wWpeYtCg0GANOADMo"
+    },
+    {
+      "query": "apple tv",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "auPHGHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRk3m15cWpeYtCg2G8DXWrDuPwg-bY4XCn2L6EZUvexSF77V1EQr_mNhTZL4ma-g7FPmXgQ9R5JkjgyF8AAVvQWo"
+    },
+    {
+      "query": "ukrainian soldier oleksandr pylypets",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "8Cg17nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo3bbGcXpeYtCg0GANKFDLk"
+    },
+    {
+      "query": "fitness",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "beauty_and_fashion",
+        "shopping",
+        "technology"
+      ],
+      "news_token": "SP3i0nica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRo1zPXaLUvMWhQZD-SU3fVD4F_zfofC_buNG5muyXt-HIr868A8K_1_bXQgfAGKWMbU"
+    },
+    {
+      "query": "appletv",
+      "search_volume": 500,
+      "increase": 100,
       "categories": [
         "games",
         "technology"
       ],
-      "news_token": "JElghHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo2q97cWpeYtCg2G8uO7ylD4rxR9Ufj3Uu-h8N_ZzEPhr0nbgMxXXxwyGUX-5q2ZED4AuAM3kg"
+      "news_token": "3hvS7Hica1xTlFpYmlpcEp-SWJI4a_J5BgYGRo2XgQ8XpeYtCg2G8vdN3IPCj8qdisxXf5_DiCL_cYUYCv9lUg8Kf3qQPIr-1xKSKPLzY9JQ5CP5oeoBAelAGw"
     },
     {
-      "query": "russia ukraine war",
-      "search_volume": 2000,
-      "increase": 300,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "jZmsuXica1xTlFpYmlpcEp-SWJI4d_J5BgYGRo0uT8tFqXmLQoOh_BppbhR-H3cGCn__8pso_O5Li1H4RzqFUfjKwbwo_JQdUSj8nbWyKPySm_dQ-FkHS5H5ar8XXEHh77NbCeEDAGuKUgQ"
-    },
-    {
-      "query": "is playstation network down",
-      "search_volume": 2000,
+      "query": "ultra",
+      "search_volume": 200,
       "increase": 100,
       "categories": [
-        "technology",
-        "shopping"
+        "technology"
       ],
-      "news_token": "NonW5nica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo1ZIicXpeYtCg2G8NUjJtxC5qse21-IzNe4uD8AwgcA3-8e9w"
+      "news_token": "dxZ6KXica1xTlFpYmlpcEp-SWJI4b_J5BgYGRvX2y4mLUvMWhQZD-GoNX9ch8zWmhl9F4X9K1UDmq2u_WYYi__5fMAr_zwdUeZ3TOij62823IfM1GeLuoahP0M1A4SevMUdxr_LkWyh8OcMTED4AFGRZNA"
     },
     {
-      "query": "social security 3.6 percent raise",
-      "search_volume": 1000,
+      "query": "tesla stock price",
+      "search_volume": 100,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "rmvKVnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRg2PsuZFqXmLQoOh_A01e5H5ats_zkXmK9W1iUP4ANuTHm4"
+      "news_token": "8nGJSnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRnXRrFeLUvMWhQZD-BqpCYuQ-ao3fCtQ5ON3XYDwAcU_Hj4"
     },
     {
-      "query": "palworld 1.1 update",
+      "query": "hailey bieber jingle ball outfit",
+      "search_volume": 2000,
+      "increase": 75,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "_imcbHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo3P62wWpeYtCg2G8n_W7EDhv-R_C-EDAD0KGZA"
+    },
+    {
+      "query": "what did meghan mccain say about savannah guthrie",
       "search_volume": 1000,
       "increase": 75,
       "categories": [
-        "games"
+        "entertainment"
       ],
-      "news_token": "bewbU3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvWbgd6LUvMWhQYDANEzDH8"
+      "news_token": "7z6jVXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvU3XkWLUvMWhQYDANK3DLI"
     },
     {
-      "query": "steam free games",
+      "query": "kyiv air defense f-16 fighters",
       "search_volume": 500,
-      "increase": 75,
-      "categories": [
-        "games"
-      ],
-      "news_token": "EcnW9nica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRo29xZMXpeYtCg2G8ndkmSPz1f-eCECRfyj-CIX_eEUDCn8dy20UvlWiJIQPAGMFMCM"
-    },
-    {
-      "query": "discord checkpoint",
-      "search_volume": 100,
-      "increase": 75,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "rs5JA3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1Ow9-LUvMWhQYDANI9DMA"
-    },
-    {
-      "query": "ajay puri",
-      "search_volume": 1000,
       "increase": 50,
       "categories": [
-        "business_and_finance",
-        "technology"
+        "law_and_government",
+        "business_and_finance"
       ],
-      "news_token": "lBvYOHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRvVnRzIXpeYtCg2G8DWOXzgP4QMA3IYTzg"
+      "news_token": "L-wG13ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo15r_YvSs1bFBoM5VstWY7CP_psIgo_ZUcUCj9H-hKEDwAp9iUO"
     },
     {
       "query": "jo bachay hain sang samait lo",
-      "search_volume": 1000,
+      "search_volume": 500,
       "increase": 50,
       "categories": [
         "entertainment"
       ],
-      "news_token": "g55VZnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo2thxUXpeYtCg2G8h8nXUXhb5xdhMJ_ZeiCzFebargawgcABpkkdg"
+      "news_token": "pfANIHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo2thxUXpeYtCg2G8ndw9aLwN84uQuarTTVcDeEDAM3WHgE"
     }
   ]
 }
