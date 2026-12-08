@@ -10,196 +10,204 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 26,
+      "keywords_count": 24,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-07 21:31:04"
+      "last_updated_hkt": "2026-12-08 21:31:04"
     }
   },
   "trending_seeds": [
     {
-      "query": "data breach",
-      "search_volume": 50000,
-      "increase": 1000,
+      "query": "cyberpunk update",
+      "search_volume": 10000,
+      "increase": 800,
       "categories": [
-        "technology"
+        "games"
       ],
-      "news_token": "nJJra3ica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRo316W6LUvMWhQZD-JoccYeR-Rpu91NQ5DXLTVH5676i8MWb1qPwlRKMUMyLvyCDwl_T4Yiqfq8mivwBl1IU_r0XPyB8AFhMSvQ"
+      "news_token": "lvzNznica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo1Jkv6LUvMWhQZD-JrSgduQ-epfbAxR-LXfHJD5Gj0LPCB8AJyHIto"
     },
     {
-      "query": "nvidia stocks",
-      "search_volume": 2000,
-      "increase": 1000,
+      "query": "gta vi update version 1.0.3.1",
+      "search_volume": 20000,
+      "increase": 600,
       "categories": [
-        "other"
+        "games"
       ],
-      "news_token": "t2YqHnica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRo2y5xMWpeYtCg2G8vuCUpD5mvLXmVDkeXfuQuGLiJag8I9fOI_C71SEqgcA52su3g"
+      "news_token": "MS75iXica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRvWCvEmLUvMWhQZD-Gq2wduR-Ro9v9RQ-O-u30DhFy_XQOG31a1C5mt6qHqhyFdorEeRl3kyGUX-OVsIirxLeysyX5VdmhnCBwBf3kqA"
     },
     {
-      "query": "nvidia stock market",
+      "query": "aircraft carrier",
       "search_volume": 2000,
       "increase": 600,
       "categories": [
-        "business_and_finance"
+        "law_and_government"
       ],
-      "news_token": "GSuwo3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRg1zk1OLUvMWhQZD-JrSX62R-RqXApxQ-McvnEdRL3-dCZmv_r4iAsIHACraKYQ"
+      "news_token": "ydd8CHica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZGTfXvzItS8xaFBkP4GreDwlH4qe_4Ufg8UrIofNG5zsh8TbPTDCjymxbuR-arX1z3D4V_ybkVRb2e7H8UeXcfVRR5gbkrUPiWcZEo9svkN6PIM_58h8xXc1imi2I-j897FPWPlz-B8AGkNmy9"
     },
     {
-      "query": "sony playstation",
+      "query": "donald trump ukraine",
+      "search_volume": 20000,
+      "increase": 200,
+      "categories": [
+        "politics",
+        "law_and_government"
+      ],
+      "news_token": "wpCJenica1xTlFpYmlpcEp-SWJJ4h0Fh8nkGBgZGTbWD4YtS8xaFBkP4GtOmuCDzNUX5DiHz1WothVH45RFzUPiXDK4j89WnnZ2JKs_zAUX-knMriv2p7_hR1K_0XYLMV30VsBRFfYAHqvtzpC8h81WOvClAsS__-GEU9VZLlqPw22-i-FdTuPw7Cl-C9zcKX_07M4r5ZRp_Uczbe2A-in-S9S6gyDd766DwWzzzUMz7t2QPiv59ditR5P_yC6LIXyv8hMxXepXphqI-UxPqPwCkIsGH"
+    },
+    {
+      "query": "usaid files",
       "search_volume": 10000,
-      "increase": 400,
+      "increase": 200,
       "categories": [
-        "games",
-        "technology"
+        "law_and_government"
       ],
-      "news_token": "HhO_iXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo3ft74uSs1bFBoM5U96zoXM15TWROFrnEycgyKvEu2FIn_goB6EDwBrwyld"
+      "news_token": "igj7rHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRvVZpR8XpeYtCg2G8DWlukSQ-RoP59mhyPPUTUeR369zAEXeIdwaRd7yVCkK36RuNzJffbfFMQgfAGqcOhU"
     },
     {
-      "query": "new cyberpunk game 2027 launch",
-      "search_volume": 2000,
-      "increase": 300,
-      "categories": [
-        "games"
-      ],
-      "news_token": "ZIHvJ3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvUvNoaLUvMWhQYDANDIDGs"
-    },
-    {
-      "query": "exchange zero day",
+      "query": "kate middleton dark hair style",
       "search_volume": 5000,
-      "increase": 200,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "pSh_XXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRk1-m2mLUvMWhQYDAMuSC-0"
-    },
-    {
-      "query": "playstation portal model release news",
-      "search_volume": 2000,
-      "increase": 200,
-      "categories": [
-        "technology",
-        "games"
-      ],
-      "news_token": "ZF-ArHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2TiXMWpeYtCg0GANNkDNE"
-    },
-    {
-      "query": "wired headphones skylrk",
-      "search_volume": 2000,
-      "increase": 200,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "ZDLMrnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo368_sXpeYtCg0GANUvDRg"
-    },
-    {
-      "query": "mickernst louissaint",
-      "search_volume": 2000,
-      "increase": 200,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "JUn-B3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo3Pz_oWpRUtCg0GANi5DXc"
-    },
-    {
-      "query": "bahrain",
-      "search_volume": 2000,
-      "increase": 200,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "zMIzq3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRk35urmLUvMWhQZD-GpeOqbIfE2hOSuQ-Rp_xItR5OW0nqPwVcOCUPgSSXtR9B9_9R2Fv-JIPor9ok3BED4AqsM_EA"
-    },
-    {
-      "query": "jane elliott against the world",
-      "search_volume": 500,
       "increase": 200,
       "categories": [
         "entertainment"
       ],
-      "news_token": "95swX3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRg3p1qRFqXmLQoMhfE35wNMQPgC4UhGU"
+      "news_token": "G6r-x3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRk3NfV6LUvMWhQZD-RKP9ZH5GsKPz6PIc4Z8hvABrqodXw"
     },
     {
-      "query": "gta 6 release impact on steam",
-      "search_volume": 5000,
+      "query": "arc raiders update",
+      "search_volume": 1000,
+      "increase": 200,
+      "categories": [
+        "games"
+      ],
+      "news_token": "IJqaTXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRrVTC5cvSs1bFBoM4at-cGRH5qtIHjNA4Se9W4nMV_tXMxeZrzF3uS6EDwBjmCpN"
+    },
+    {
+      "query": "neuralese",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "science",
+        "technology"
+      ],
+      "news_token": "5SAOQXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRk37gr2LUvMWhQYDAM_zDHg"
+    },
+    {
+      "query": "nano banana 3",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "VWiLZHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRk3jyLeLUvMWhQZD-aaOHMh8jbbQpyjyHqcaUPhymih8jcovb1DktVZ2osgrJxsh81WbJgZD-AAtQTlI"
+    },
+    {
+      "query": "apple 250 million siri settlement",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "HQ6D8nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2rv3MWpeYtCg0GANdQDUc"
+    },
+    {
+      "query": "ea iron man game ai disclosure",
+      "search_volume": 2000,
       "increase": 100,
       "categories": [
         "games"
       ],
-      "news_token": "FA5_vHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRnW_aYGLUvMWhQZD-BoFFS0o_K77WhA-AA1NF9Q"
+      "news_token": "nn4RGXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRk1VK7tFqXmLQoMhfPVjk3Yg8zXuPIiC8AEJbRhk"
     },
     {
-      "query": "fidium",
+      "query": "aircraft pilot",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "7v5F73ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRo2Te4MXpeYtCg2G8DWV9RYi8zU6Q1NR5L12uqDwfa5IofDVZq1A4fMu-oHCF2d5gGJ-z6s_KPKiaheQ-Sq7F76D8AFRzUZc"
+    },
+    {
+      "query": "happywan",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "4AdIG3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRk3N3v2LUvMWhQYDANAjDIE"
+    },
+    {
+      "query": "megaspeed",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "DFOH_3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRg23FNlFqXmLQoOh_Cwtbyj_3O-9vuUocmGlM5H5amKLOJD56k15h1D4bXVXUdQfSz6BIi-RMBfCBwDmDzoJ"
+    },
+    {
+      "query": "nvidia stock 2030 price prediction",
       "search_volume": 200,
       "increase": 100,
       "categories": [
         "business_and_finance",
         "technology"
       ],
-      "news_token": "AJii03ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRk35_0aLUvMWhQZD-OrP4wwhfADDFhIc"
+      "news_token": "laz2JHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRk21cxKLUvMWhQZD-BolmazIfPVNnAEQPgD2hhaa"
     },
     {
-      "query": "rge outage",
-      "search_volume": 100,
-      "increase": 100,
-      "categories": [
-        "climate"
-      ],
-      "news_token": "URdA3Xica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo3lObMWpeYtCg0GANJ8DLg"
-    },
-    {
-      "query": "airlive.net",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
-        "other"
-      ],
-      "news_token": "WHs-bXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRk3WL9MXpeYtCg2G8jVCLyPzNf57G6Lw_x0NR-GXCTeg8H09U1DMY-LSRJE_dy8Rhf_nQxYKX7i6BcIHAEISP9M"
-    },
-    {
-      "query": "states raising minimum wage 2027",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
-        "law_and_government",
-        "business_and_finance"
-      ],
-      "news_token": "gAo4X3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvWDIisWpeYtCg2G8DWl13Mj8zXsVvxG4S_74YuinkPjLjJfjfXQZAgfACbPKQY"
-    },
-    {
-      "query": "galileo broadway review",
-      "search_volume": 500,
+      "query": "what happened to cindy crawford's son",
+      "search_volume": 10000,
       "increase": 75,
       "categories": [
         "entertainment"
       ],
-      "news_token": "yZIdUnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo0i1v5FqXmLQoMBzRoMEQ"
+      "news_token": "6CwtSXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRk21--8XpeYtCg2G8NUsvkQi85WCEjmR-erVXMeR-TLam04i8xV6uiIgfAA0SCj7"
     },
     {
-      "query": "cbs news",
+      "query": "anime pixel legends codes",
       "search_volume": 1000,
-      "increase": 50,
+      "increase": 75,
       "categories": [
-        "business_and_finance",
-        "technology"
+        "games",
+        "entertainment"
       ],
-      "news_token": "9bO7gHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRk0x18-LUvMWhQZD-fIrtZD5Gj_umKPwr27oRearn3JZBeEDAM8YJE0"
+      "news_token": "tMOW_Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg2jo96LUvMWhQYDAM7-DE0"
     },
     {
-      "query": "steam free games december 7",
+      "query": "edwin dorsey kalshi nvidia profits",
       "search_volume": 1000,
-      "increase": 50,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "atzG7Xica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo3ZwtsXpeYtCg0GANATDHA"
+    },
+    {
+      "query": "gta 6 playstation 5 neural rendering",
+      "search_volume": 500,
+      "increase": 75,
       "categories": [
         "games"
       ],
-      "news_token": "jh4iL3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo0dWeaLUvMWhQYDANBQDGQ"
+      "news_token": "g1IlfXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg1FOaVFqXmLQoMByA4LbA"
     },
     {
-      "query": "tesla fsd 15.0.3 release notes",
+      "query": "nvidia chips china",
       "search_volume": 500,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "cS7avHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo31mcyLUvMWhQZD-Jpirp-R-RrTqhVQ-Fla3qjqm46iyAtuUkLhh5XOROarzA52h_ABd6Uyag"
+    },
+    {
+      "query": "nvidia portfolio spacex largest holding",
+      "search_volume": 1000,
       "increase": 50,
       "categories": [
-        "autos_and_vehicles"
+        "business_and_finance"
       ],
-      "news_token": "oEQJv3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg33o8GLUvMWhQYDAM_zDGo"
+      "news_token": "VEXVJ3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2misJFqXmLQoMB0HAMdg"
     },
     {
       "query": "renaissance",
@@ -208,52 +216,25 @@
       "categories": [
         "entertainment"
       ],
-      "news_token": "0crOoHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo1z53gXpeYtCg2G8DWF10gg89X9z3Ej8zWWpE1B5bNdQlHvtXYGhA8AEFEo0g"
+      "news_token": "tvos9Xica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvW2JJNFqXmLQoMhfE0vk-vIfI0lbJdQ5KUUUNSre62dAeEDAJYkIiE"
     },
     {
-      "query": "saint west",
+      "query": "turkish airlines",
       "search_volume": 500,
       "increase": 50,
       "categories": [
-        "entertainment"
+        "other"
       ],
-      "news_token": "jLLS2Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo3HYk8XpeYtCg0GANP1DOk"
+      "news_token": "TzP30Xica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRk1x1teLUvMWhQZD-dInZqLwnS-tQOHbMRxA4TtNY4fwAaqRIlk"
     },
     {
-      "query": "fortnite infinite ai skins backlash",
+      "query": "the hacker news",
       "search_volume": 200,
       "increase": 50,
       "categories": [
-        "games"
+        "technology"
       ],
-      "news_token": "Nq_I4nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg3X7_yLUvMWhQYDAM-VDFY"
-    },
-    {
-      "query": "google search",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "jobs_and_education"
-      ],
-      "news_token": "-ScD2Xica1xTlFpYmlpcEp-SWJI4b_J5BgYGRvW_fYyLUvMWhQZD-BrSrROQ-erRU-qQ-ZpsX7JQ5C82VaDIa8yLR-W_bkIxP63oNIr-GddqUNRL2-1F5qv9s9RC5ivXqb1A5qtmyTejqC_p_QHhAwBMUVd1"
-    },
-    {
-      "query": "elon musk bill gates usaid feud",
-      "search_volume": 100,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "0Hn1fnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo39OgcWpeYtCg0GANJeDLY"
-    },
-    {
-      "query": "jo bachay hain sang samait lo",
-      "search_volume": 100,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "St4dMnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2thxUXpeYtCg0GANJjDKQ"
+      "news_token": "8zSYwHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRk3xpvWLUvMWhQZD-dpR0Sh8rWk2yHyNNJNwFHnz7vMo8mv57FDk3dO8UPj8NtNQ-PJBkSh8g-7FED4ALVQ8VQ"
     }
   ]
 }
