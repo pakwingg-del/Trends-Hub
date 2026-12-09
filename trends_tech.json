@@ -10,204 +10,202 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 24,
+      "keywords_count": 22,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-08 21:31:04"
+      "last_updated_hkt": "2026-12-09 21:31:14"
     }
   },
   "trending_seeds": [
     {
-      "query": "cyberpunk update",
-      "search_volume": 10000,
-      "increase": 800,
-      "categories": [
-        "games"
-      ],
-      "news_token": "lvzNznica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo1Jkv6LUvMWhQZD-JrSgduQ-epfbAxR-LXfHJD5Gj0LPCB8AJyHIto"
-    },
-    {
-      "query": "gta vi update version 1.0.3.1",
-      "search_volume": 20000,
+      "query": "hailey bieber",
+      "search_volume": 1000,
       "increase": 600,
       "categories": [
-        "games"
+        "entertainment",
+        "beauty_and_fashion"
       ],
-      "news_token": "MS75iXica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRvWCvEmLUvMWhQZD-Gq2wduR-Ro9v9RQ-O-u30DhFy_XQOG31a1C5mt6qHqhyFdorEeRl3kyGUX-OVsIirxLeysyX5VdmhnCBwBf3kqA"
+      "news_token": "fGDhY3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRs3C24cWpeYtCg2G8rOVTVH4li3xyHyNl_xvUeR9r7kh81VfWnUi89UOrpyBol94rg6EDwAiIzTc"
     },
     {
-      "query": "aircraft carrier",
+      "query": "playstation games",
       "search_volume": 2000,
-      "increase": 600,
+      "increase": 300,
       "categories": [
-        "law_and_government"
+        "games",
+        "technology"
       ],
-      "news_token": "ydd8CHica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZGTfXvzItS8xaFBkP4GreDwlH4qe_4Ufg8UrIofNG5zsh8TbPTDCjymxbuR-arX1z3D4V_ybkVRb2e7H8UeXcfVRR5gbkrUPiWcZEo9svkN6PIM_58h8xXc1imi2I-j897FPWPlz-B8AGkNmy9"
+      "news_token": "sEQOjHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRk3n7yaLUvMWhQZD-cZVe1D4es5LIXwAEUMXkQ"
     },
     {
-      "query": "donald trump ukraine",
-      "search_volume": 20000,
+      "query": "musk confirms gates shorting tesla",
+      "search_volume": 5000,
       "increase": 200,
       "categories": [
-        "politics",
-        "law_and_government"
+        "business_and_finance"
       ],
-      "news_token": "wpCJenica1xTlFpYmlpcEp-SWJJ4h0Fh8nkGBgZGTbWD4YtS8xaFBkP4GtOmuCDzNUX5DiHz1WothVH45RFzUPiXDK4j89WnnZ2JKs_zAUX-knMriv2p7_hR1K_0XYLMV30VsBRFfYAHqvtzpC8h81WOvClAsS__-GEU9VZLlqPw22-i-FdTuPw7Cl-C9zcKX_07M4r5ZRp_Uczbe2A-in-S9S6gyDd766DwWzzzUMz7t2QPiv59ditR5P_yC6LIXyv8hMxXepXphqI-UxPqPwCkIsGH"
+      "news_token": "guFPOnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo39OgcWpeYtCg2G8NW3mj9A5mvaF-xF4WtPjUThR350R-ZrJL_xReEvXWWCzFfdvQrFPrWvE6UgfADTjjvR"
     },
     {
-      "query": "usaid files",
-      "search_volume": 10000,
-      "increase": 200,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "igj7rHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRvVZpR8XpeYtCg2G8DWlukSQ-RoP59mhyPPUTUeR369zAEXeIdwaRd7yVCkK36RuNzJffbfFMQgfAGqcOhU"
-    },
-    {
-      "query": "kate middleton dark hair style",
+      "query": "sonic 4 trailer",
       "search_volume": 5000,
       "increase": 200,
       "categories": [
         "entertainment"
       ],
-      "news_token": "G6r-x3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRk3NfV6LUvMWhQZD-RKP9ZH5GsKPz6PIc4Z8hvABrqodXw"
+      "news_token": "jt3DgXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg2VcrtFqXmLQoMBy7UL5A"
     },
     {
-      "query": "arc raiders update",
+      "query": "microsoft ai",
       "search_volume": 1000,
       "increase": 200,
-      "categories": [
-        "games"
-      ],
-      "news_token": "IJqaTXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRrVTC5cvSs1bFBoM4at-cGRH5qtIHjNA4Se9W4nMV_tXMxeZrzF3uS6EDwBjmCpN"
-    },
-    {
-      "query": "neuralese",
-      "search_volume": 2000,
-      "increase": 100,
       "categories": [
         "science",
         "technology"
       ],
-      "news_token": "5SAOQXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRk37gr2LUvMWhQYDAM_zDHg"
+      "news_token": "GYTJAnica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRk37gr2LUvMWhQZD-BoBLwKR-Zqe3UtR-DmbS5D5qtPPzkXmq__VsEHmq63vewPhAwAZNjBW"
     },
     {
-      "query": "nano banana 3",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "VWiLZHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRk3jyLeLUvMWhQZD-aaOHMh8jbbQpyjyHqcaUPhymih8jcovb1DktVZ2osgrJxsh81WbJgZD-AAtQTlI"
-    },
-    {
-      "query": "apple 250 million siri settlement",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "HQ6D8nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2rv3MWpeYtCg0GANdQDUc"
-    },
-    {
-      "query": "ea iron man game ai disclosure",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "games"
-      ],
-      "news_token": "nn4RGXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRk1VK7tFqXmLQoMhfPVjk3Yg8zXuPIiC8AEJbRhk"
-    },
-    {
-      "query": "aircraft pilot",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "other"
-      ],
-      "news_token": "7v5F73ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRo2Te4MXpeYtCg2G8DWV9RYi8zU6Q1NR5L12uqDwfa5IofDVZq1A4fMu-oHCF2d5gGJ-z6s_KPKiaheQ-Sq7F76D8AFRzUZc"
-    },
-    {
-      "query": "happywan",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "other"
-      ],
-      "news_token": "4AdIG3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRk3N3v2LUvMWhQYDANAjDIE"
-    },
-    {
-      "query": "megaspeed",
+      "query": "playstation plus december lineup",
       "search_volume": 500,
-      "increase": 100,
+      "increase": 200,
       "categories": [
+        "games",
         "technology"
       ],
-      "news_token": "DFOH_3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRg23FNlFqXmLQoOh_Cwtbyj_3O-9vuUocmGlM5H5amKLOJD56k15h1D4bXVXUdQfSz6BIi-RMBfCBwDmDzoJ"
+      "news_token": "0fMyc3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRk0956WLUvMWhQZD-GpbAxdD-AC-LBIU"
     },
     {
-      "query": "nvidia stock 2030 price prediction",
-      "search_volume": 200,
-      "increase": 100,
+      "query": "airline",
+      "search_volume": 500,
+      "increase": 200,
       "categories": [
         "business_and_finance",
-        "technology"
+        "travel_and_transportation"
       ],
-      "news_token": "laz2JHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRk21cxKLUvMWhQZD-BolmazIfPVNnAEQPgD2hhaa"
+      "news_token": "i5ZgUXica1xTlFpYmlpcEp-SWJI4f_J5BgYGRo13CTMXpeYtCg2G8DXVm5ci8zXiSz6hyCvrLUTmq_8_YYYin7pMA4Uf-9EYxTzJ1z9Q5JntpqPwvZ5tROGHeosi89V2pwki81X_TohCMf_M9lko7ksW-gbhAwBW7l3O"
     },
     {
-      "query": "what happened to cindy crawford's son",
-      "search_volume": 10000,
-      "increase": 75,
+      "query": "jim vandehei",
+      "search_volume": 200,
+      "increase": 200,
       "categories": [
-        "entertainment"
+        "business_and_finance",
+        "technology",
+        "science"
       ],
-      "news_token": "6CwtSXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRk21--8XpeYtCg2G8NUsvkQi85WCEjmR-erVXMeR-TLam04i8xV6uiIgfAA0SCj7"
+      "news_token": "vS1NJnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs304sJFqXmLQoMBz18MVw"
+    },
+    {
+      "query": "nemesiis",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "technology",
+        "science"
+      ],
+      "news_token": "1XYwF3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRk1_zV-LUvMWhQYDAM_2DH4"
+    },
+    {
+      "query": "nvidia 10q",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "XKXHrXica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZGjeMXzi9KzVsUGgzha2Y5_Ebma2RpeaPya5-hqJe_zoQiPzl-IYp8UeAcZL7qnw9dyHy1xbMPo-h3S5FF4R_774linvY9ZhS-_bwwFPVlDYGo8oWvUPiq7u4o_Lg9Rij8wshLKPy0n79Q-El_r6O4f_cpNggfACK0gfk"
+    },
+    {
+      "query": "app store down",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "qHevVnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRk3lOw6LUvMWhQZD-UFvriLz1Rz_Z6HwBevqIHwA0dgd8w"
+    },
+    {
+      "query": "haití",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "NxU7wnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo2fPUqLUosXhQZD-Joan1VR-L4pi1D4hu21KHy_fftR-Nl_PkH4ADiCKjg"
+    },
+    {
+      "query": "principal financial 401k system outage",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "LMODb3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1zaayLUvMWhQYDAM-YDEQ"
+    },
+    {
+      "query": "delta air lines route cancellations",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "travel_and_transportation",
+        "business_and_finance"
+      ],
+      "news_token": "8b_Ce3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo3VqeqLUvMWhQZD-UfPTYPwAcZWErY"
     },
     {
       "query": "anime pixel legends codes",
       "search_volume": 1000,
-      "increase": 75,
+      "increase": 100,
       "categories": [
         "games",
         "entertainment"
       ],
-      "news_token": "tMOW_Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg2jo96LUvMWhQYDAM7-DE0"
+      "news_token": "0opmk3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRg2jo96LUvMWhQZD-JpOkU0o_EwLMWS-RkmmDop81pGTKPKhYbUo8tI8vyB8AH7mLTA"
     },
     {
-      "query": "edwin dorsey kalshi nvidia profits",
-      "search_volume": 1000,
-      "increase": 75,
+      "query": "rain",
+      "search_volume": 100,
+      "increase": 100,
       "categories": [
-        "business_and_finance"
+        "climate"
       ],
-      "news_token": "atzG7Xica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo3ZwtsXpeYtCg0GANATDHA"
+      "news_token": "tWunxHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRk095_-LUvMWhQZD-OqvTFOQ-Zp6wszIfI3f0z-h8D9tTkVRr9Q9A8IHACnjKY4"
     },
     {
-      "query": "gta 6 playstation 5 neural rendering",
+      "query": "tell me about kate middleton's new haircut and surprise hospital visit in london",
       "search_volume": 500,
       "increase": 75,
       "categories": [
-        "games"
+        "entertainment"
       ],
-      "news_token": "g1IlfXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRg1FOaVFqXmLQoMByA4LbA"
+      "news_token": "QxGXw3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRk3NfV6LUvMWhQYDAM54DD0"
     },
     {
-      "query": "nvidia chips china",
-      "search_volume": 500,
-      "increase": 75,
+      "query": "american airlines drops routes",
+      "search_volume": 2000,
+      "increase": 50,
       "categories": [
+        "travel_and_transportation",
         "business_and_finance"
       ],
-      "news_token": "cS7avHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo31mcyLUvMWhQZD-Jpirp-R-RrTqhVQ-Fla3qjqm46iyAtuUkLhh5XOROarzA52h_ABd6Uyag"
+      "news_token": "6xGZqnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRk315qWLUvMWhQYDAM8LDFs"
     },
     {
-      "query": "nvidia portfolio spacex largest holding",
+      "query": "bosch series new lead trailer",
       "search_volume": 1000,
       "increase": 50,
       "categories": [
-        "business_and_finance"
+        "entertainment"
       ],
-      "news_token": "VEXVJ3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2misJFqXmLQoMB0HAMdg"
+      "news_token": "xAYrcHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo26YtFFqXmLQoMBzaAMEQ"
+    },
+    {
+      "query": "nano banana",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "rn3U8Xica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRk3jyLeLUvMWhQYDANAfDIU"
     },
     {
       "query": "renaissance",
@@ -216,25 +214,16 @@
       "categories": [
         "entertainment"
       ],
-      "news_token": "tvos9Xica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRvW2JJNFqXmLQoMhfE0vk-vIfI0lbJdQ5KUUUNSre62dAeEDAJYkIiE"
+      "news_token": "4RV1i3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRk0pBZNFqXmLQoOh_EyFDSj8tJ9TUfgFoXUo_OCUHyj8PItiFH7uehYUftKfcyj82BkdED4ACCk52w"
     },
     {
-      "query": "turkish airlines",
+      "query": "godzilla x kong supernova trailer release date",
       "search_volume": 500,
       "increase": 50,
       "categories": [
-        "other"
+        "entertainment"
       ],
-      "news_token": "TzP30Xica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRk1x1teLUvMWhQZD-dInZqLwnS-tQOHbMRxA4TtNY4fwAaqRIlk"
-    },
-    {
-      "query": "the hacker news",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "8zSYwHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRk3xpvWLUvMWhQZD-dpR0Sh8rWk2yHyNNJNwFHnz7vMo8mv57FDk3dO8UPj8NtNQ-PJBkSh8g-7FED4ALVQ8VQ"
+      "news_token": "HBo9MHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo35socWpeYtCg0GANDUDIk"
     }
   ]
 }
