@@ -10,32 +10,12 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 37,
+      "keywords_count": 42,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-09 00:31:08"
+      "last_updated_hkt": "2026-12-09 03:31:03"
     }
   },
   "trending_seeds": [
-    {
-      "query": "social security checks",
-      "search_volume": 10000,
-      "increase": 700,
-      "categories": [
-        "business_and_finance",
-        "law_and_government"
-      ],
-      "news_token": "OSrZhnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRrXtH-cuSs1bFBoM4Ws6nb6Kwret7ETma_xV-YjCF8rbj8L3KGuG8AGdnip6"
-    },
-    {
-      "query": "bankruptcy",
-      "search_volume": 20000,
-      "increase": 500,
-      "categories": [
-        "business_and_finance",
-        "food_and_drink"
-      ],
-      "news_token": "ax9-Snica1xTlFpYmlpcEp-SWJI4d_J5BgYGRk2_tuRFqXmLQoOhfKcN-5H5Grfjf6LIewtyoPA1Xlei8AOmCyDz1feGrUaRd9uojmL-iw4U-zTtz75DkZ_4_zSKvL6_FArff1U8hA8AFDdR6Q"
-    },
     {
       "query": "vevo",
       "search_volume": 10000,
@@ -47,13 +27,42 @@
       "news_token": "AV20Anica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRk0P94OLUvMWhQZD-BrPT75F4Zc__4bM12S7EYXC1xC_gcL3-dqLov_zsz4UeX_hqRA-AMABNtk"
     },
     {
+      "query": "amd",
+      "search_volume": 5000,
+      "increase": 500,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "7n78Fnica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZGzQBruUWpeYtCg6F8P351FL5crh4yX6Nlex6KfKDkUhR55SvFKPyMdxIo6n05clH4mpf5UfghaitR-CYTo1D41tcfoPCdhOtQ-CxfPJD5arsfs6G458D-FxA-ABqAX1o"
+    },
+    {
+      "query": "trump government shutdown",
+      "search_volume": 2000,
+      "increase": 400,
+      "categories": [
+        "politics",
+        "law_and_government"
+      ],
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+    },
+    {
+      "query": "congress government shutdown",
+      "search_volume": 10000,
+      "increase": 300,
+      "categories": [
+        "politics",
+        "law_and_government"
+      ],
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+    },
+    {
       "query": "riley green las vegas show",
       "search_volume": 10000,
       "increase": 300,
       "categories": [
         "entertainment"
       ],
-      "news_token": "UeZUJnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRk1VzW-LUvMWhQYDAM5gDFA"
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
     },
     {
       "query": "parenting",
@@ -62,7 +71,26 @@
       "categories": [
         "jobs_and_education"
       ],
-      "news_token": "ZuIt4nica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRk3lsG2LUvMWhQZD-Q5vWFH48tKHkPkatj0HUOQD1msh89VftqagyLPYJUP4AJmYLVY"
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+    },
+    {
+      "query": "ea co-founder defends buyout",
+      "search_volume": 1000,
+      "increase": 300,
+      "categories": [
+        "business_and_finance",
+        "games"
+      ],
+      "news_token": "_nrfjXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRk2_796LUvMWhQZD-Br7p5lA-ADJoxJw"
+    },
+    {
+      "query": "nvidia portfolio spacex largest holding",
+      "search_volume": 5000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "VEXVJ3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2misJFqXmLQoMB0HAMdg"
     },
     {
       "query": "nasa nancy grace roman space telescope",
@@ -81,43 +109,35 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "ty05W3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo2M87GLUvMWhQZD-Vm1z1D4k-MXIvM15a8zQfgA13Id2Q"
+      "news_token": "A5ohHXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo2s2meLUvMWhQZD-RnnY5H5mvLXmVDkJ8cvhPAB0WId2Q"
     },
     {
-      "query": "usaid",
-      "search_volume": 2000,
+      "query": "irs tax warning 2027 filing",
+      "search_volume": 1000,
       "increase": 200,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "JuIGDHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRo39OgcWpeYtCg2G8DUDHzcj89VnlX5E5mvwmk9AUe8Qbo0ib1K3G0X_botjED4AC88u-w"
+      "news_token": "A0nB1nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1j4l2LUvMWhQYDANB7DHI"
     },
     {
-      "query": "robert downey jr",
-      "search_volume": 2000,
+      "query": "airline",
+      "search_volume": 500,
       "increase": 200,
       "categories": [
-        "entertainment"
+        "travel_and_transportation",
+        "business_and_finance"
       ],
-      "news_token": "VK1ZBHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRg3psFeLUvMWhQZD-JqWLZXIfI2jNqEo_J8LZqCoV3OMhfABv7QjFQ"
+      "news_token": "21Oqt3ica1xTlFpYmlpcEp-SWJI4f_J5BgYGRk315qWLUvMWhQZD-V7PNiLz1f-fMEORV9ZbiMJ3C5BC4avNWoHCF7T5icIPfNKMwg9NtkPma1jtKEKRF9K_j8IPtldDUT9t_TtkvtruNEEU99_uaIHwAVlBW94"
     },
     {
-      "query": "nvidia portfolio spacex largest holding",
+      "query": "cloudflare stock",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "VEXVJ3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2misJFqXmLQoMB0HAMdg"
-    },
-    {
-      "query": "lulu stock",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "EEnWxXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRvU9gbsWpeYtCg2G8DX9olhR-P5W85H5Gv5uH1D4F9kno-qPuIzC59ObgcL3eaYI4QMAvzAzSA"
+      "news_token": "ic-cI3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRo3NRZyLUvMWhQZD-Tt3xiDzNYPeXEXmq0_9HIgir2OXhcJXL_6Nyi-ThfABHP8u2w"
     },
     {
       "query": "david ellison movie budget discipline",
@@ -127,25 +147,35 @@
         "business_and_finance",
         "entertainment"
       ],
-      "news_token": "7-09JHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo2XZ_YsSs1bFBoM5a_1VkLma_ocPgXhAwA5UhkG"
+      "news_token": "b58wSnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo2XZ_YsSs1bFBoM5a_1VoLwAdtTEuE"
     },
     {
-      "query": "scott kupor opm federal employee disclosure",
+      "query": "lulu stock",
       "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "GQs3anica1xTlFpYmlpcEp-SWJI4afJ5BgYGRk15tvZFqXmLQoMhfI32GfIQPgCxXRFB"
-    },
-    {
-      "query": "cloudflare stock",
-      "search_volume": 1000,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "3AfOPXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRk31MtlFqXmLQoMhfI2dO2OQ-Zo6dlko8puLOJH56lM_B6KoVy_-jSIfs0APwgcAm-Ut8A"
+      "news_token": "mZjQfXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvU9gbsWpeYtCg0GANM3DNE"
+    },
+    {
+      "query": "delta air lines route cancellations",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "travel_and_transportation",
+        "business_and_finance"
+      ],
+      "news_token": "omYfaHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo3VqeqLUvMWhQZD-UfPTUPmazr-O4jCV3o0FcIHAOD2Huc"
+    },
+    {
+      "query": "app store down",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
     },
     {
       "query": "megaspeed",
@@ -154,7 +184,7 @@
       "categories": [
         "technology"
       ],
-      "news_token": "GC0-rnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRg23FNlFqXmLQoOh_Cwtbyj_3O-9vuUocmGlM5H5amKLOJD56m11V1H4TXmHUNQfSz4B4QMAc8A0qg"
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
     },
     {
       "query": "nvidia stock 2030 price prediction",
@@ -172,7 +202,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "0DxQUHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo3stF2LUvMWhQZD-JpByqtQ-N59F5H5GhOXrEGR19n7DMIHANTBJD4"
+      "news_token": "Su5KjHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRs0gp_mLUvMWhQbD-I4ZKHzvvovIfI2JS9agyOvsfYYin522C8IHAB7CKZk"
     },
     {
       "query": "costco stock",
@@ -193,13 +223,22 @@
       "news_token": "Tw--83ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo303J5FqXmLQoOh_KyDzsh89QO1Hch8TY9N7Mh81cd1TSj8_fsdUcy7HFuHYt767YIQPgAqsjVs"
     },
     {
+      "query": "precio del dolar en mexico",
+      "search_volume": 100,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "ccc3_Hica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo3TZvsXpRYvCg2G8ks2GUD4AMyrEnY"
+    },
+    {
       "query": "retirement earnings test changes 2027",
       "search_volume": 100,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "Sjjfb3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRg2PsuZFqXmLQoMhfE1HKU1kvvp-7UwUeYNbZ5H5ats_zkWR1-rcAOEDAPeSKRk"
+      "news_token": "uZ2RyXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRvX92pmLUvMWhQZD-BoeZc3IfE1HKU0UvsGtsyh8rc4NyHy17R_nQvgA94IpGQ"
     },
     {
       "query": "iren stock",
@@ -227,7 +266,7 @@
         "food_and_drink",
         "business_and_finance"
       ],
-      "news_token": "ZY-hH3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRk3rle2LUvMWhQZD-aqblyDzNTqVFqLIB2pIo_DVNCRR-MaHniLz1U-5rILwAZfALZE"
+      "news_token": "ibCoZnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRk3rle2LUvMWhQZD-BopKz-g8DuVFiLzNY0PPUXmq59yWYUiryVpBeEDAFpJKUc"
     },
     {
       "query": "elon musk spacex stock sale",
@@ -236,7 +275,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "qvRAKHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRnXRrFeLUvMWhQZD-JqGPo3IfI2kRhMU_huWryj8l38mo_DvPFgN4QMAKeYqxA"
+      "news_token": "2ZdYknica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRnXRrFeLUvMWhQZD-JqGPo3IfI2kRhMU_ss_k1H4dx6shvABwP0klA"
     },
     {
       "query": "crwv",
@@ -254,7 +293,16 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "dBqVtHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRo2eC78WpeYtCg2G8heXbUDhH1v5GoXf4XUema_pfzsbRX4Foz4yX-2W0AMIHwCvpzEf"
+      "news_token": "l94yynica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRo2eC78WpeYtCg2G8heXbUDmawZvyEPh-9_ORlHf4XUehb-CUR-Zr3ZL6AGEDwBtwzA3"
+    },
+    {
+      "query": "grok xrp price prediction",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "ZBfJ_Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs2g3zmLUvMWhQYDANK_DMU"
     },
     {
       "query": "elderly care",
@@ -263,16 +311,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "0C7wXHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRk0rnhWLUvMWhQZD-a7pj5H5GslSeSjytrucUOT_iF1CkVfZehaZr75o7kcIHwCt1i8r"
-    },
-    {
-      "query": "dolar a peso",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "r8XBFnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2STQaLUosXhQYDANAPDGY"
+      "news_token": "CZGNuHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRk0rnhWLUvMWhQZD-a7pj5H5GslSeSj8P2KXUNSrbD2LzFdfNPcjhA8ACI4ppg"
     },
     {
       "query": "turkish airlines",
@@ -281,7 +320,7 @@
       "categories": [
         "other"
       ],
-      "news_token": "TzP30Xica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRk1x1teLUvMWhQZD-dInZqLwnS-tQOHbMRxA4TtNY4fwAaqRIlk"
+      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
     },
     {
       "query": "snps stock",
@@ -290,7 +329,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "ycOTP3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRg2jdbWLUvMWhQZD-ROX_EPma_pFsaLyl1mj8qdKQfgAxyMiow"
+      "news_token": "eohoTnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRg2jdbWLUvMWhQZD-ROX_EPmawZvyEPh-y2zRuVPlYLwAeVfI2c"
     },
     {
       "query": "price of gold today",
@@ -302,13 +341,22 @@
       "news_token": "pMfTwnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRk33w82LUvMWhQYDANE9DJk"
     },
     {
+      "query": "dolar a peso",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "r8XBFnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2STQaLUosXhQYDANAPDGY"
+    },
+    {
       "query": "slide",
       "search_volume": 200,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "1ZP9Anica1xTlFpYmlpcEp-SWJI4e_J5BgYGRk3560yLUvMWhQZD-BpuKbLIfHXRrFco8hWr5iLzNfWYclDk0xN1UOTt54WhyLdIH0Hht2dUoPCPXziPwv9WA-UDAHZ8RRY"
+      "news_token": "YRPZMXica1xTlFpYmlpcEp-SWJI4e_J5BgYGRk3560yLUvMWhQZD-XpMOch8jYpVc1H4uTz1KHy3FFkUfov0ERR-lfd9FP7xC-dR7JPL1UORL1V2RuaruWZ0QPgAdT1DQg"
     },
     {
       "query": "walmart stock",
@@ -317,7 +365,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "F0-dSHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRvVNXbMWpeYtCg2G8DUDfr9B4XuYGaPw_QQVkfkau-6HovDrua8j89U3vDZFkb_S-w6FvzAiGJmv5nCqH8IHAJsfQT4"
+      "news_token": "KxUl93ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRvVNXbMWpeYtCg2G8DUDfr9B5mvsuh-KIu8nqIjC9zAzRuF7R6DwNeq5r6PIB9v1oMhf6X2Hwl8YEQzhAwBpxD_N"
     },
     {
       "query": "nbis",
@@ -326,7 +374,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "pnZRGnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo3pM3YtSs1bFBoM5TfZKKLwiz3Vkfnqcy72QPgAvUodjw"
+      "news_token": "9dpB3Xica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo1iT_VFqXmLQoOh_OkzdiHz1edc7EGRb7JRhPABvrodjw"
     },
     {
       "query": "jubilación",
@@ -335,7 +383,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "UatCmHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo1219hFqcWLQoMhfE3urFUQPgC8EBGp"
+      "news_token": "pawR5nica1xTlFpYmlpcEp-SWJI4efJ5BgYGRk0VK6lFqcWLQoMhfI1211hkviZ31ioIHwDmpBZy"
     },
     {
       "query": "orcl stock",
