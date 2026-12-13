@@ -10,216 +10,197 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 24,
+      "keywords_count": 25,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-12 21:31:01"
+      "last_updated_hkt": "2026-12-13 21:30:56"
     }
   },
   "trending_seeds": [
     {
-      "query": "kai cenat",
-      "search_volume": 2000,
-      "increase": 300,
+      "query": "nvidia stocks",
+      "search_volume": 10000,
+      "increase": 700,
       "categories": [
-        "entertainment"
+        "business_and_finance"
       ],
-      "news_token": "lrkQDXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRs3THJyLUvMWhQZD-TrqK1H4187ZovAfzfyJwndap4nM1zjzWQ_CBwAZ1ym6"
+      "news_token": "q-Q2lXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRk37wleLUvMWhQZD-BpuKbLIfM3_m-JQ-GFmJSj8mO2NKPx_rZNQ-A_tJ6LwF77QRuEf_KcA4QMAprQ7yA"
     },
     {
-      "query": "free steam games",
-      "search_volume": 2000,
+      "query": "estafa",
+      "search_volume": 5000,
       "increase": 200,
       "categories": [
-        "games"
+        "technology"
       ],
-      "news_token": "SqsT43ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo29xZMXpeYtCg2G8DXb3i5E4RdIrkThG-t7QPgA4bEdog"
+      "news_token": "VV91lnica1xTlFpYmlpcEp-SWJI4d_J5BgYGRk3rjTWLUosXhQZD-Bp31ORQ-B3uv5H5mj9Sd6Pwf-dkoPCP-Aqi6K9zTUCRXzZ7Jwr_17vrqOY7fUThf7_yDIW_5Js8Cv8GuzeEDwBMe1XQ"
     },
     {
-      "query": "hacker",
+      "query": "artificial",
+      "search_volume": 500,
+      "increase": 200,
+      "categories": [
+        "business_and_finance",
+        "technology"
+      ],
+      "news_token": "0z7Ec3ica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZGzVv74hal5i0KDYbwNYx55yDzNWfMs0Pmq91cGI4iH_31NQp_zw9TFH65EiMK_-zDryj2cfw6hiL_6v9bFPm-FxYo8lltC1H4h6-sQOFf-fwCRf-d94dR5IW6oO4FAMz6ah0"
+    },
+    {
+      "query": "beats",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
         "technology"
       ],
-      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+      "news_token": "odc7r3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRs09i74sSs1bFBoM5f_lVUXhHzHoRuGbzkxB4Se8uInM1widwobCd5lWhcJ3LhBF0T_1ixsKf-4KDggfAKe4QC8"
     },
     {
-      "query": "iphone duo",
+      "query": "kaiden fetterer",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
-        "technology"
+        "law_and_government"
       ],
-      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+      "news_token": "NeX90nica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRs1DcScXpeYtCg2G8r_OskLh21iFovA_P3BE5muwPPiEIi8VcA3CBwBujCou"
     },
     {
-      "query": "kate middleton hairstyle transformation",
-      "search_volume": 2000,
+      "query": "the morning show",
+      "search_volume": 500,
       "increase": 100,
       "categories": [
         "entertainment",
-        "law_and_government",
-        "beauty_and_fashion"
+        "technology"
       ],
-      "news_token": "pQC4YHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs0Hk5wWpeYtCg0GANNPDMA"
+      "news_token": "zlm623ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRs0v9zYuSs1bFBoM4WskPX4L4QMA5N0UDA"
     },
     {
-      "query": "san diego airport",
-      "search_volume": 2000,
+      "query": "hacker",
+      "search_volume": 100,
       "increase": 100,
-      "categories": [
-        "business_and_finance",
-        "travel_and_transportation"
-      ],
-      "news_token": "9eUEFHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs3jb8IXpeYtCg0GANXRDRY"
-    },
-    {
-      "query": "dulles international airport",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "xrQwpnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs2Jf3sWpeYtCg2G8tfIs6PwDzSYIPM1uqx0IXwAzNMdQA"
-    },
-    {
-      "query": "kaiser nurse strike notice",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "health"
-      ],
-      "news_token": "quj-r3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs3jbPyLUvMWhQYDAMypC-g"
-    },
-    {
-      "query": "cair",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "politics",
-        "law_and_government"
-      ],
-      "news_token": "pb8SeHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRk2d76sWpeYtCg2G8jdUMKHwD8WdROZrLJXRQpGvb_uJwncu-Iyi_nHiUggfAB_jMCo"
-    },
-    {
-      "query": "hotschedules down",
-      "search_volume": 5000,
-      "increase": 75,
       "categories": [
         "technology"
       ],
-      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+      "news_token": "MVxpXXica1xTlFpYmlpcEp-SWJI4f_J5BgYGRo3TGzYsSs1bFBoM4Wu25O5H4ftr_kLhN1mkofCvFpmj8BP93qDwj7JtROEnbdZB4b-dMxuFv6zACoX_tSMLhX-ipw-Zr36XcRYKv7CtCZmvVtJ7FMIHAA-9X2M"
     },
     {
-      "query": "kuwait drone strike wounded count",
-      "search_volume": 1000,
-      "increase": 75,
+      "query": "hailey bieber",
+      "search_volume": 100,
+      "increase": 100,
       "categories": [
-        "law_and_government",
-        "politics"
+        "entertainment",
+        "beauty_and_fashion"
       ],
-      "news_token": "L2uwenica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs1l21QXpeYtCg0GANGaDI0"
+      "news_token": "s6Y8i3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRs3HH2IWpeYtCg2G8v9qP0Thf5CrR-GXnNdC4T9OZofwASdIJLs"
     },
     {
-      "query": "apple google microsoft joint statement",
-      "search_volume": 1000,
+      "query": "mamdani",
+      "search_volume": 500,
       "increase": 75,
       "categories": [
-        "business_and_finance"
+        "other"
       ],
-      "news_token": "zx1kWnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo2Zs9cuSs1bFBoM4avHLNCD8AHNqxJg"
-    },
-    {
-      "query": "lutnick bessent china chips dispute",
-      "search_volume": 1000,
-      "increase": 75,
-      "categories": [
-        "politics"
-      ],
-      "news_token": "kBz98Xica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs0Vk1ctSs1bFBoMANQ3DPE"
+      "news_token": "CQ_qsnica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRk17gZ-LUvMWhQZD-ddXVaPwD8WdROHfvL4Uma_BuyAdRT5f7BoK_9uvPGS--imXVSj8vGpTFPUlF3SR-aorkyeh2NeptBDCBwAyr03G"
     },
     {
       "query": "cloud gaming",
-      "search_volume": 500,
+      "search_volume": 200,
       "increase": 75,
       "categories": [
         "technology",
         "games"
       ],
-      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+      "news_token": "lptlAHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo3i5RqLUvMWhQZD-OrbGS4h85WZVhmg8MteuCDzVX6l66PoN12aD-EDAAwkKJQ"
     },
     {
-      "query": "asts",
-      "search_volume": 500,
+      "query": "american airlines boeing 737",
+      "search_volume": 200,
       "increase": 75,
       "categories": [
-        "technology",
+        "travel_and_transportation"
+      ],
+      "news_token": "4OmLf3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRs0_vAmLUvMWhQZD-anLNCB8AMOgEfQ"
+    },
+    {
+      "query": "hubert aiwanger",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "other"
+      ],
+      "news_token": "kyWSR3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo0MhZeLUlIXhQZD-GoeccbIfFVJ4SMQPgD_2xa4"
+    },
+    {
+      "query": "seattle airport",
+      "search_volume": 100,
+      "increase": 75,
+      "categories": [
+        "other"
+      ],
+      "news_token": "To6uaHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs0zaz0XpeYtCg2G8ncZb0Xmqy04egJFXjHQDsIHAOfPHi4"
+    },
+    {
+      "query": "tesla stock price",
+      "search_volume": 100,
+      "increase": 75,
+      "categories": [
+        "business_and_finance",
+        "autos_and_vehicles"
+      ],
+      "news_token": "2waRc3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo1DbX6LUvMWhQZD-OqiWa-Q-ZqPjANQ-LfXr0LhJ-wOQeZrxO-6AOEDAFjQKnQ"
+    },
+    {
+      "query": "princess kate new haircut",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "entertainment",
+        "beauty_and_fashion"
+      ],
+      "news_token": "G2veSXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs0Hk5wWpeYtCg2G8jlDPqPwu-vsUPh3fP5A-ADN6x5f"
+    },
+    {
+      "query": "path train",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "other"
+      ],
+      "news_token": "-X6ZgXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs0_548vSs1bFBoMANnWDZ4"
+    },
+    {
+      "query": "principal financial group ceo update",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
         "business_and_finance"
       ],
-      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+      "news_token": "LMODb3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1zaayLUvMWhQYDAM-YDEQ"
     },
     {
-      "query": "top 5 news",
+      "query": "tv app",
       "search_volume": 500,
-      "increase": 75,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
-    },
-    {
-      "query": "daisy ridley",
-      "search_volume": 500,
-      "increase": 75,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "_1alcXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo2NNw8sSs1bFBoM4atzGl2F8AHVvhKv"
-    },
-    {
-      "query": "hailey bieber",
-      "search_volume": 200,
-      "increase": 75,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "_BTAaHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRs2S81qLUvMWhQZD-Y-T2VH412LXovCvmi1H5qsdrJVC5msIz9VBlV85A5mvzs5ZgCLvX_kNwgcAjyM6IA"
-    },
-    {
-      "query": "airline customer data compromised",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "other"
-      ],
-      "news_token": "RtR6bnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs39XqcWpeYtCg0GANOeDN8"
-    },
-    {
-      "query": "scientists criticize anthropic openai ai",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "other"
-      ],
-      "news_token": "eKbL3Xica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRs0C9gmLUvMWhQZD-YWySij8jOd5KPyzJfwo_KKgFggfAIu8Ikg"
-    },
-    {
-      "query": "iphone 20",
-      "search_volume": 200,
       "increase": 50,
       "categories": [
         "technology"
       ],
-      "news_token": "9Rnbhnica1xTlFpYmlpcEp-SWJJ4AAA32gbw"
+      "news_token": "AalmY3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRs1HASaLUvMWhQZD-GrTP-Qi8zXFD8gj8zU65u5BkVe-44DMV1dbgKJeMyy6CUU_z1QbCB8ABM8zfg"
     },
     {
-      "query": "drones",
-      "search_volume": 200,
+      "query": "appletv",
+      "search_volume": 500,
       "increase": 50,
       "categories": [
-        "law_and_government"
+        "technology"
       ],
-      "news_token": "SgDipHica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZGjZ8bli5KzVsUGgzha06yeYXM1-jty0Lmq__gvYui_nFxMQp_ffZlFH5y91wU8244nkfhN8w0QuG_OqCEol8huBCFf-eEDQpf7_pvFL6TnSKKe698nokiLxjxEMW-v07LkPlq-nudIHwANqpyJg"
+      "news_token": "QH1rc3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRs13wWKLUvMWhQZD-WHRTch8jUt2f1H4sz5Jo6i_8o0Fhb-r4yeK-tsNPSjygndaUPiPAkxQ-JvaiiB8APvvQmQ"
+    },
+    {
+      "query": "nauctis precon leak",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "games"
+      ],
+      "news_token": "h8q9X3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs0Jz08tSkldFBoMANa2DUM"
     },
     {
       "query": "app stock",
@@ -231,13 +212,40 @@
       "news_token": "eeDGqnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs36vZcXpeYtCg0GANU1DRs"
     },
     {
-      "query": "hubert aiwanger",
+      "query": "drones",
       "search_volume": 200,
       "increase": 50,
       "categories": [
-        "other"
+        "law_and_government"
       ],
-      "news_token": "2Q6B_Hica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo0MhZeLUlIXhQZD-KqSwkeQ-WoeccYQPgABSha4"
+      "news_token": "e7VYO3ica1xTlFpYmlpcEp-SWJJ4h0Fs8nkGBgZGjco5exel5i0KDYbwNR8cSUfhL9umisL3MDVG4Sd3z0VVr2GLwpf5sQ-F_3X3O2S-Rm9fFgr_54alKOq_v_VC4f_buROZr_6D9y6K_LtGbxTzXh1QQpF_f_Q7Cp_FbjUK30b1MwpfIbgQxby7Tmoo8mdKmFD4P_Og5gEAAuOK4w"
+    },
+    {
+      "query": "lake powell rain drought impact",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "FLkx7nica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRs2dtU8XpeYtCg2G8NVnW19E5musWCKKzNfsru9Ake98-BNFvunsRggfAJUIK5w"
+    },
+    {
+      "query": "iphone 15",
+      "search_volume": 100,
+      "increase": 50,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "m3D1rHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo2rv3MWZSUuCg2G8DXXRv1A5qt72y-D8AE--Bj0"
+    },
+    {
+      "query": "denver airport",
+      "search_volume": 100,
+      "increase": 50,
+      "categories": [
+        "travel_and_transportation"
+      ],
+      "news_token": "TkMDzHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRk3RFwsWpeYtCg2G8NXnTk1G5mu8S5iJzNc8WvYOwgcA4l8fLw"
     }
   ]
 }
