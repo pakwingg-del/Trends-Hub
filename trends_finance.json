@@ -10,12 +10,21 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 43,
+      "keywords_count": 45,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-14 03:30:54"
+      "last_updated_hkt": "2026-12-14 06:30:57"
     }
   },
   "trending_seeds": [
+    {
+      "query": "is instagram down",
+      "search_volume": 200000,
+      "increase": 1000,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "GacFO3ica1xTlFpYmlpcEp-SWJJ4h0Fm8nkGBgZGjUu9Jxal5i0KDYbwNdk1CpD5Gou3XUXhg9RnliDUy2bkIfM13gc3oai_umE-Ml_93rUQFPnv_ibIfLVNk16iyC_VX43M1-L4VofiXta0MBT1P5y-ovD14r2Q-coypxOQ-aqhB6xR1B986o9i_gTehSj8ul1mKOpfBaCYp3ko5ggK_9jOFBT-Y5YAFP9whiqihM-8HxNQ1KutRnVfw-lgCB8AgASq2Q"
+    },
     {
       "query": "christine barone",
       "search_volume": 50000,
@@ -28,7 +37,7 @@
     {
       "query": "principal outage",
       "search_volume": 2000,
-      "increase": 400,
+      "increase": 300,
       "categories": [
         "business_and_finance"
       ],
@@ -43,16 +52,6 @@
         "science"
       ],
       "news_token": "TJRw-Hica1xTlFpYmlpcEp-SWJI4a_J5BgYGRg2nqQyLUvMWhQZD-JpcJguR-WrhzueR-aoy5ih8TQW9uch89WXLIlDk_609jczX2Lj9G4q8-uYpKPIu8SshfADBsEAK"
-    },
-    {
-      "query": "artificial",
-      "search_volume": 500,
-      "increase": 200,
-      "categories": [
-        "business_and_finance",
-        "technology"
-      ],
-      "news_token": "0z7Ec3ica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZGzVv74hal5i0KDYbwNYx55yDzNWfMs0Pmq91cGI4iH_31NQp_zw9TFH65EiMK_-zDryj2cfw6hiL_6v9bFPm-FxYo8lltC1H4h6-sQOFf-fwCRf-d94dR5IW6oO4FAMz6ah0"
     },
     {
       "query": "american airlines boeing 737",
@@ -70,7 +69,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "8Qxh4nica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRs3kucWLUvMWhQZD-Fqsdz4g8zU9VPehyLOd2InM10g_OBWF_1NCHkX_tP9XIHwAD1kwIA"
+      "news_token": "zFc7B3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRs3kucWLUvMWhQZD-R6q-5D5GukHpyLztdhO7ESR_ykhj6J_2v8rED4AMa4qAg"
     },
     {
       "query": "gas",
@@ -98,7 +97,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "NGa9uHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs1jLvWLUvMWhQZD-fEuuch8jYURwch8NYdT_RA-ALbCHWo"
+      "news_token": "bojp4Hica1xTlFpYmlpcEp-SWJI4efJ5BgYGRs1jLvWLUvMWhQZD-BoLI4KR-WoOp_ohfAAX2hgO"
     },
     {
       "query": "vti stock",
@@ -186,12 +185,12 @@
     },
     {
       "query": "jonbenet ramsey parents",
-      "search_volume": 10000,
+      "search_volume": 5000,
       "increase": 75,
       "categories": [
-        "entertainment"
+        "law_and_government"
       ],
-      "news_token": "p3l6i3ica1xTlFpYmlpcEp-SWJI4d_J5BgYGRo3Dr-IXpeYtCg2G8DX__nJH8A0YrrNetUCRv7uJC4X_K8sFhZ-T5Y3MV-OenYUif7u2BZmvcvN5Mor8Zb7PyHwJ8TV5KPJTPj5F4Xduk4PwAbsXVPg"
+      "news_token": "ZioO53ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRs2_v9wXpeYtCg2G8DUOv4pH5mtO-fgUwgcATUsaVw"
     },
     {
       "query": "asts stock",
@@ -221,6 +220,15 @@
       "news_token": "OO6oHHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs36Z88WpeYtCg2G8t31bZD56i3il1H4M0_HQ_gA1kkeGg"
     },
     {
+      "query": "bloomberg",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "Mg__2Xica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRi3W_U8WpeYtCg2G8NWzKlKQ-Zq_g2-g8FPW74PwAdsAHtQ"
+    },
+    {
       "query": "rklb stock",
       "search_volume": 100,
       "increase": 75,
@@ -228,6 +236,15 @@
         "business_and_finance"
       ],
       "news_token": "UJLL_3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRs0G2bJFqXmLQoOh_NnL25D5GrM-SiLz1UWzXqHI6943hvAByQwjXw"
+    },
+    {
+      "query": "stock",
+      "search_volume": 100,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "XXyh1Hica1xTlFpYmlpcEp-SWJJ4h0F88nkGBgZGNfuSf4tS8xaFBkP4mttnTUHhR399jcK_v-wdCn-DqyQyX4vZrBlFXi77AjJfIy3aCIXfWlyKot6-8BUK__2xhyj8yonfUPj_Wieh8NcJT0fhn1-8AYW_UlQNhS-WtQmFn6Xhi-If1jsfUNyrd24aCp-DXQqZr3bcaioKf_cpNggfAC4hjP0"
     },
     {
       "query": "tsm stock",
@@ -255,16 +272,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "g4aMi3ica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZGze2zpixKzVsUGgzl2xe-QuGXy_9E4X_IPIrCr5z4DYW_wVUShZ-l4YvCl8u-gMzXYr3zAYXPOOMWCp_pyzMU_dFfX6Pw7y97h8xXsy_5hyL_4FkCCl9B7C4yX6Np6UcIHwCnAm1Z"
-    },
-    {
-      "query": "healthcare marketplace",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "1h_C73ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRs1J8s8XpeYtCg2G8o-3MKLwD08KgvABG3YYLw"
+      "news_token": "xDrHsXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRs3ts6YsSs1bFBoM4WsxzriFwmf68gyZrxn99TUK__6ydyh8-8JXyHw1-5J_KPIPniWg8BXE7iLzNZqWfoTwAanGRDQ"
     },
     {
       "query": "crude oil prices today",
@@ -285,13 +293,22 @@
       "news_token": "bwjN3Hica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRo31EyoWpeYtCg2G8vvLbZH5mplXpFH4etd2oPAXt7Wh6DdK8kXh_931C0X9u-txKPKvD4mjyB_JQLWvbG4xCv_662kQPgDZOE6m"
     },
     {
+      "query": "healthcare marketplace",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "other"
+      ],
+      "news_token": "MdJMe3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRs3jLYyLUvMWhQZD-YcnBUH4AMTmEks"
+    },
+    {
       "query": "환율",
       "search_volume": 200,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "1TGhD3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRk33k82LsvMXhQZD-cVdQSh83V3vkflaDFoCKPKf2IMhfADD3SKe"
+      "news_token": "Z07CMHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRk33k82LsvMXhQZD-XOvGaDwdXe9R-EXdwVB-ADdQh5n"
     },
     {
       "query": "cohr stock",
@@ -336,7 +353,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "s2J8nHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo0lNy0WpeYtCg2G8DVjireh8Be-0Ebh7z-qgszXYtnqjszXOLD_BYQPAGGxKoQ"
+      "news_token": "gj-6b3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo0lNy0WpeYtCg2G8DVjireh8Be-0Ebh7z-qgszXYtnqDuEDAO-nI9I"
     },
     {
       "query": "petróleo",
