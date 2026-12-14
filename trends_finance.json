@@ -10,38 +10,75 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 45,
+      "keywords_count": 42,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-14 06:30:57"
+      "last_updated_hkt": "2026-12-14 21:31:05"
     }
   },
   "trending_seeds": [
     {
       "query": "is instagram down",
-      "search_volume": 200000,
+      "search_volume": 500000,
       "increase": 1000,
       "categories": [
         "technology"
       ],
-      "news_token": "GacFO3ica1xTlFpYmlpcEp-SWJJ4h0Fm8nkGBgZGjUu9Jxal5i0KDYbwNdk1CpD5Gou3XUXhg9RnliDUy2bkIfM13gc3oai_umE-Ml_93rUQFPnv_ibIfLVNk16iyC_VX43M1-L4VofiXta0MBT1P5y-ovD14r2Q-coypxOQ-aqhB6xR1B986o9i_gTehSj8ul1mKOpfBaCYp3ko5ggK_9jOFBT-Y5YAFP9whiqihM-8HxNQ1KutRnVfw-lgCB8AgASq2Q"
+      "news_token": "c6bcZXica1xTlFpYmlpcEp-SWJJ4h0F-8nkGBgZGjUu9Jxal5i0KDYbwtSRrliHzNT8vW4wiz7tvGjJfbc-0Kyjq_8mLI_PB5meWIPg_nL4i81U7vsxDMV81YA8yX_3etRAU-zZNeoli_nd_ExT7z3z4jCL_PrgJRf6PcjWKfaK9Z1HUg9yHzNeL90JRz13TiGLeBN6FKPLKHr4o8o9ZAlDkZYuFUMy_umE-irzwQgsU_b-TPVDCY96PCSjhUX3pLYp6tdXWKOY3nA6G8AHq_b8E"
     },
     {
-      "query": "christine barone",
-      "search_volume": 50000,
-      "increase": 1000,
+      "query": "battlestate escape from tarkov downtime",
+      "search_volume": 20000,
+      "increase": 500,
+      "categories": [
+        "games"
+      ],
+      "news_token": "k8H8QXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi0G5rBFqXmLQoMBx40LZg"
+    },
+    {
+      "query": "oracle earnings",
+      "search_volume": 10000,
+      "increase": 500,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "4g3lf3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs2PdlmLUvMWhQYDANJgDKU"
+      "news_token": "0T1-rHica1xTlFpYmlpcEp-SWJJ4h0F48nkGBgZGjawD-xal5i0KDYbwNY_oPUThF-v0IvO1VNt8UfjsH-6g8CX-XEPRv8FVEoX_qvcKCj-_QQaZr7bDXRtFvu3dKhTz5fMTkPnqWRUpKOov7riMzNfg3_seRf5z6ksU83jm_kWR3_4c1X2zjfZA-ADz_ngj"
     },
     {
       "query": "principal outage",
-      "search_volume": 2000,
+      "search_volume": 10000,
       "increase": 300,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "LMODb3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1zaayLUvMWhQYDAM-YDEQ"
+      "news_token": "bglw0nica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo1zaayLUvMWhQZD-JqJfm8gfADBqxIr"
+    },
+    {
+      "query": "warren buffett headquarters staff inheritance",
+      "search_volume": 5000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "9v6Q4Xica1xTlFpYmlpcEp-SWJI4efJ5BgYGRi05lpeLUvMWhQZD-JqKe_4j8zWS3_hC-AAQQRgn"
+    },
+    {
+      "query": "telemundo",
+      "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "jobs_and_education",
+        "business_and_finance"
+      ],
+      "news_token": "5p0u13ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRi3FvQWLUosXhQZD-BpmRYeQ-VrSVQ7IfM3OvAYUeYnJaRA-AKfCImw"
+    },
+    {
+      "query": "anthropic",
+      "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "zbdxf3ica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRs1ind5FqXmLQoOh_EJZJRT-bv5QZL6WmIYAMl89qyIFRf3ZEn4UflFQCwp_xmZNFP0xC_RQ5LOfNiHzVUIX-CPzNeZemgzhAwBqaEkk"
     },
     {
       "query": "spacex launch",
@@ -51,164 +88,169 @@
         "business_and_finance",
         "science"
       ],
-      "news_token": "TJRw-Hica1xTlFpYmlpcEp-SWJI4a_J5BgYGRg2nqQyLUvMWhQZD-JpcJguR-WrhzueR-aoy5ih8TQW9uch89WXLIlDk_609jczX2Lj9G4q8-uYpKPIu8SshfADBsEAK"
+      "news_token": "JecfVnica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRg2nqQyLUvMWhQZD-JpcJguR-WrhzueR-aoy5ih89WXLIpD5GgkVSijm-cYaofBXbe9D4U_9ugBF_8bt31Dk_609jcKvYZsG4QMASvRMBA"
     },
     {
-      "query": "american airlines boeing 737",
+      "query": "gta 6 ps5 discount",
+      "search_volume": 1000,
+      "increase": 200,
+      "categories": [
+        "games",
+        "shopping",
+        "technology"
+      ],
+      "news_token": "zBjq53ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRi3R73cWpeYtCg2G8NVPOqyG8AHSFBLz"
+    },
+    {
+      "query": "healthcare marketplace",
       "search_volume": 5000,
       "increase": 100,
       "categories": [
-        "travel_and_transportation"
+        "other"
       ],
-      "news_token": "4OmLf3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRs0_vAmLUvMWhQZD-anLNCB8AMOgEfQ"
+      "news_token": "PwMSe3ica1xTlFpYmlpcEp-SWJI4d_J5BgYGRs3jLYyLUvMWhQZD-TUNU1H4X6P5kPla0p-vochvqPBHkRfx70XV76mEws94oYLCb3_OjMxXrvm4AoU_o8IeRf3hSUEo_EnyzyF8ABUiUgA"
     },
     {
-      "query": "2027 stock picks goldman sachs",
+      "query": "did the government shut down",
       "search_volume": 1000,
       "increase": 100,
       "categories": [
+        "politics",
+        "law_and_government"
+      ],
+      "news_token": "ipVhaXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRvVLzq2LUvMWhQYDANIaDKQ"
+    },
+    {
+      "query": "bay news 9",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "business_and_finance",
+        "climate"
+      ],
+      "news_token": "4p_jQ3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRi3JqbmLUvMWhQZD-JpHnB8j87UYQlag8EUP_oXwAbltHcc"
+    },
+    {
+      "query": "chicago airport",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
         "business_and_finance"
       ],
-      "news_token": "zFc7B3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRs3kucWLUvMWhQZD-R6q-5D5GukHpyLztdhO7ESR_ykhj6J_2v8rED4AMa4qAg"
+      "news_token": "wlOBzHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRk2PzXWLUvMWhQZD-BpPVQ4h87VU2lci8zVFXzKjyMuuZEKR_8ObAOEDACRGKFM"
+    },
+    {
+      "query": "denver airport",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "business_and_finance",
+        "travel_and_transportation"
+      ],
+      "news_token": "zEXc7Xica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRs2jZe8WpeYtCg2G8LVU2sSR-RrvEmaiyCsv24vCZ_znjMzXPNS5ApmvPndqMoQPACpYL_U"
+    },
+    {
+      "query": "new york traffic",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "business_and_finance",
+        "travel_and_transportation"
+      ],
+      "news_token": "q7Z2f3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRi2RWa8WpeYtCg2G8DUzX5qh8I0PPUXmawkZWyHz1fOqTSF8ANGbItM"
+    },
+    {
+      "query": "new york public transport",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "travel_and_transportation",
+        "business_and_finance"
+      ],
+      "news_token": "na-EdHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRi3hD08WpeYtCg2G8DULjpVD-ADRqRLt"
+    },
+    {
+      "query": "paraguay",
+      "search_volume": 100,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "tAEUnXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRs08FaZFqcWLQoMhfC3BUl9kvuavHWeQ-RpJ37ejyH9KtEThR4XcQ-arM_JmIPPVnN_HoMmfhvABV6k5fA"
+    },
+    {
+      "query": "rklb stock",
+      "search_volume": 100,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "Da-uFHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRs0G2bJFqXmLQoOh_NnL21D44ZYKED4ACgoXLw"
     },
     {
       "query": "gas",
-      "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "zn2Qznica1xTlFpYmlpcEp-SWJI4f_J5BgYGRk2PsLhFqXmLQoMhfA3ByN_IfM1I3z0ofC_epSj8ngO3UPgbbbNQ-F9Fd6Hwe5VPoMrvWoPCX2_ljcKvb8tH4X-anojC92_fjuL-3ydTUOTtfpZD-AAeB177"
-    },
-    {
-      "query": "arby's",
-      "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "food_and_drink",
-        "business_and_finance"
-      ],
-      "news_token": "RUf0Bnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs2_cbmLUvMWhQZD-f-KJFD49_WUkfkaL5bUQ_gA2sseeg"
-    },
-    {
-      "query": "walmart stock",
-      "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "bojp4Hica1xTlFpYmlpcEp-SWJI4efJ5BgYGRs1jLvWLUvMWhQZD-BoLI4KR-WoOp_ohfAAX2hgO"
-    },
-    {
-      "query": "vti stock",
-      "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "n8Rnunica1xTlFpYmlpcEp-SWJI4efJ5BgYGRs1HAfcXpeYtCg2G8mcwH0bh7zGZC-EDAC5TGKA"
-    },
-    {
-      "query": "taxes",
-      "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "h1ti3Hica1xTlFpYmlpcEp-SWJJ4h0Fi8nkGBgZGzV8u7xal5i0KDYbwtRjjFyLzNX_Mm4Uiz3D7Bop8DKc2Cv8zx1QU_pf3d1HNb_6Dqj7sMgq_cVUdCv8JvwAK_9-pfSj8byUrUPh_Ppqg8L_-YEPhv6ztROH7ip9E4R-Ka0fh_y9bjcL_ezAaVd6kGoXfUPgBhR-3xwiZr9GpBA1fAMqhmDU"
-    },
-    {
-      "query": "costco stock",
-      "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "PV44eHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo0EyaOLUvMWhQZD-JpHvouh8MtveaPwd55ag8xX954XhsxXW_xcBMIHAF2NKjk"
-    },
-    {
-      "query": "sndk",
       "search_volume": 100,
       "increase": 100,
       "categories": [
         "business_and_finance",
-        "technology"
+        "autos_and_vehicles"
       ],
-      "news_token": "BS-ESHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs193RMXpeYtCg2G8oOc5qPwL3X7o8o7ZkD4ANJPHaQ"
+      "news_token": "t38N4Xica1xTlFpYmlpcEp-SWJJ4h0F88nkGBgZGzcCtuYtS8xaFBkP5ZWt9UPiHugSR-VrC_muR-RqK1o9R1DfPEUbhq7ahqs-f9RLFPKW0RhT1kycsQZXfmoAib-echiLPIHgTRb5X-QQKX0X-FCp_6VMU_q1VDij8n_dQ3VO7mhXF_XedVqPIv9ovgiJvkpmHzFdfJNcF4QMA9RyKFw"
     },
     {
-      "query": "nasa artemis",
-      "search_volume": 100,
-      "increase": 100,
-      "categories": [
-        "business_and_finance",
-        "science"
-      ],
-      "news_token": "psrQo3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRs3b39YsSs1bFBoM5f868ROFv6AiEJmv0XoqBYV_r2U2Ml9V5MhKZL76up8aKOpPTpmAYv6jkwIo-qs_vIDwASeYRUc"
-    },
-    {
-      "query": "coreweave stock",
-      "search_volume": 100,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "0lVmXnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRs2Y4m2LUvMWhQZD-BorGPWR-ZodPdtR-NFfX6OoX3LTAoX_huUrhA8ASFgqgg"
-    },
-    {
-      "query": "iren stock",
-      "search_volume": 100,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "qauXhnica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRs36p-2LUvMWhQZD-BpLblog8zWPnD6Kwl_4QhuF7zFrBwo_cyUTinnTZ-yC8AGJcDER"
-    },
-    {
-      "query": "smh stock",
-      "search_volume": 100,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "rWN2jHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs2G956LUvMWhQYDANMIDMQ"
-    },
-    {
-      "query": "space x stock price",
-      "search_volume": 100,
-      "increase": 100,
-      "categories": [
-        "business_and_finance",
-        "science"
-      ],
-      "news_token": "HJZ-wXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRs3KxGeLUvMWhQZD-BpJjSYofGPeOch8zXvVd5D56qJZr5D5anffbkWRn2arAuEDAARsL5I"
-    },
-    {
-      "query": "jonbenet ramsey parents",
-      "search_volume": 5000,
+      "query": "ba stock",
+      "search_volume": 2000,
       "increase": 75,
       "categories": [
-        "law_and_government"
+        "business_and_finance"
       ],
-      "news_token": "ZioO53ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRs2_v9wXpeYtCg2G8DUOv4pH5mtO-fgUwgcATUsaVw"
+      "news_token": "yNTDuHica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZGLTaBbYtS8xaFBkP4mifu8qHwb6paIPPVj_9KQ5Evd5dE4TeYmqPwk4p9kfkaq9KOo8j_Dr6Bwu9PUkXhXznFisJ_1XsFma921VQbma_FZeeBwlcW0kOxv2bdQhTzUl_ug_AB8qtn1Q"
     },
     {
-      "query": "asts stock",
+      "query": "amc stock",
       "search_volume": 500,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "3NHlHnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRs24BUsXpeYtCg2G8n-8M0PhT9m2CJmvLpr1CkXe95o6Ml9D974xhA8AhP0qIg"
+      "news_token": "-WRjOXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo2Oii2LUvMWhQZD-JriB_RQ-LOeXoDwARzpGKs"
     },
     {
-      "query": "schd",
+      "query": "cohr stock",
       "search_volume": 200,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "cE-YC3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRs3OIKdFqXmLQoOhfNtYaWS-RqlyBYr87kgWZL76vHuMED4AdQshsA"
+      "news_token": "7RAd5Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs2swu5FqXmLQoMB0CAMcg"
+    },
+    {
+      "query": "los angeles airport",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "business_and_finance",
+        "travel_and_transportation"
+      ],
+      "news_token": "oqzq0nica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRs0v_-cvSs1bFBoM4Wupqkei8OWnv0fh83EpofBFuFZC-ADU7yId"
+    },
+    {
+      "query": "dell stock",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "YEgbiHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRs1wXr9FqXmLQoMhfC05pgYUPq_ReWS-Zk-XNzJfbbO9LoQPAFRpIRs"
+    },
+    {
+      "query": "price of gold today",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "YNhpRHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRk33w82LUvMWhQZD-Oo6ee-Q-WoHjD0gfAAaRBfv"
     },
     {
       "query": "qcom stock",
@@ -217,215 +259,155 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "OO6oHHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs36Z88WpeYtCg2G8t31bZD56i3il1H4M0_HQ_gA1kkeGg"
+      "news_token": "zctIvnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRs36Z88WpeYtCg2G8qfM2YPCXxyngsJ317dB5qu3iF9G4c88HQ_hAwBw4SnD"
     },
     {
-      "query": "bloomberg",
+      "query": "bmy stock",
       "search_volume": 200,
       "increase": 75,
       "categories": [
-        "business_and_finance"
+        "other"
       ],
-      "news_token": "Mg__2Xica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRi3W_U8WpeYtCg2G8NWzKlKQ-Zq_g2-g8FPW74PwAdsAHtQ"
+      "news_token": "YqWUkHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRi3R_GmLUvMWhQZD-cpq0Sh8yTW_UfgyGzuQ-Zqvkn5C-ACVKSNY"
     },
     {
-      "query": "rklb stock",
+      "query": "asts",
       "search_volume": 100,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "UJLL_3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRs0G2bJFqXmLQoOh_NnL25D5GrM-SiLz1UWzXqHI6943hvAByQwjXw"
+      "news_token": "AqS8Znica1xTlFpYmlpcEp-SWJI4efJ5BgYGRs24BUsXpeYtCg2G8pO3CKHwp2xbBOEDABsoGFw"
+    },
+    {
+      "query": "walmart stock",
+      "search_volume": 100,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "e14rlnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRi3hXcWLUvMWhQZD-JrRSpUo_CMzd6Dwj7nUo_A7W2qQ-VrirkEofJn7Wch8jYURwRA-AOd_M94"
     },
     {
       "query": "stock",
-      "search_volume": 100,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "XXyh1Hica1xTlFpYmlpcEp-SWJJ4h0F88nkGBgZGNfuSf4tS8xaFBkP4mttnTUHhR399jcK_v-wdCn-DqyQyX4vZrBlFXi77AjJfIy3aCIXfWlyKot6-8BUK__2xhyj8yonfUPj_Wieh8NcJT0fhn1-8AYW_UlQNhS-WtQmFn6Xhi-If1jsfUNyrd24aCp-DXQqZr3bcaioKf_cpNggfAC4hjP0"
-    },
-    {
-      "query": "tsm stock",
-      "search_volume": 100,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "IKo5X3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs3ioNOLUvMWhQZD-bf2xaHwzy_egMJ3uBgA4QMA7r0e-Q"
-    },
-    {
-      "query": "tesla stock price",
-      "search_volume": 100,
-      "increase": 75,
-      "categories": [
-        "business_and_finance",
-        "autos_and_vehicles"
-      ],
-      "news_token": "D-fg93ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo1DbX6LUvMWhQZD-OqiWa-Q-Zq3169C4SfsDkHma8TvugDhAwD0wiTD"
-    },
-    {
-      "query": "stock market today",
       "search_volume": 2000,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "xDrHsXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRs3ts6YsSs1bFBoM4WsxzriFwmf68gyZrxn99TUK__6ydyh8-8JXyHw1-5J_KPIPniWg8BXE7iLzNZqWfoTwAanGRDQ"
+      "news_token": "CkQS9Hica1xTlFpYmlpcEp-SWJJ4h0Fm8nkGBgZGzSN6Dxel5i0KDYbw1exL_iHzNXclpqLwZ_5NQOFvnzUFma8h8P0uMl9lWvFcFPWyRQ9Q-Jr7ClH49oWvkPlabNbHUeRXTF6FIi_A4YIiHyi5FEVe5dEBFL6ykB6Ke1eloZrf2-mLwq8XKUUJn92n2FD4x62mIvPVmz89QzGfg10KxX7GGbdQzG-ZHYvCD3JYgqK_aelHFPmJmzZD-ADsDaiy"
+    },
+    {
+      "query": "philippe laffont",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "rXygV3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi2B2yyLUvMWhQYDAMyfC_w"
+    },
+    {
+      "query": "abercrombie ruehl brand revival",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "shopping",
+        "beauty_and_fashion",
+        "business_and_finance"
+      ],
+      "news_token": "2IoqRnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs0yrqJFqXmLQoMBzKUL_g"
+    },
+    {
+      "query": "payroll",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "business_and_finance",
+        "technology"
+      ],
+      "news_token": "V7yG-nica1xTlFpYmlpcEp-SWJI4a_J5BgYGRs0DX98uSs1bFBoM5Z9340HhbzJ_gMIvlF6Pwp8TdweZr36y-CoyX23flFvIfC2plbEo-r3fsqDwX62KhvABYM5C2Q"
+    },
+    {
+      "query": "fast",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "Sv_juHica1xTlFpYmlpcEp-SWJI4f_J5BgYGRi1p2Z-LUvMWhQZD-JrnkhRR-K9lO1D4n1NDkfkagpdR5c_s50GRP-waj8zXUgz4gCL_ZC0viv7_r8SQ-epnZ55FkXd4JY_Cf5dQjGK-3KMyFPmMdqj9AFLrXlo"
+    },
+    {
+      "query": "now stock",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "qMlui3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRs1Mv1OLUvMWhQZD-dkBxyB8AMa7Elo"
+    },
+    {
+      "query": "sls stock",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "ZkHei3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRi3WRWqLUvMWhQZD-Qxumih8llmPIXwA5AoWZA"
+    },
+    {
+      "query": "asts stock",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "1S0V23ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs0f78wWpeYtCg2G8uMWLEXhJ28RQuFP2bYIwgcA7fAexA"
     },
     {
       "query": "crude oil prices today",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "aUwJwXica1xTlFpYmlpcEp-SWJI4d_J5BgYGRs3YQ6GLUvMWhQZD-Qtm3kXmq8-5WIDM15i1rxyFX6rsjKI_YEYzCr83KhFF_bT175D5WgylaSjqpwpYoPAtI1JQ9HuvFUeRjy8_COEDAGpKUOE"
-    },
-    {
-      "query": "data center",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "bwjN3Hica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRo31EyoWpeYtCg2G8vvLbZH5mplXpFH4etd2oPAXt7Wh6DdK8kXh_931C0X9u-txKPKvD4mjyB_JQLWvbG4xCv_662kQPgDZOE6m"
-    },
-    {
-      "query": "healthcare marketplace",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "other"
-      ],
-      "news_token": "MdJMe3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRs3jLYyLUvMWhQZD-YcnBUH4AMTmEks"
-    },
-    {
-      "query": "환율",
       "search_volume": 200,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "Z07CMHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRk33k82LsvMXhQZD-XOvGaDwdXe9R-EXdwVB-ADdQh5n"
+      "news_token": "7UeMoHica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRs2KXc8WpeYtCg2G8DW814oj8zV7L9eh8GMPhaLwhVxqkflacswrUOS3RmWh8ANmNKPwK-_fR7VP-QQK_2PvKRT3lSo7Q_gAO4VMGg"
     },
     {
-      "query": "cohr stock",
+      "query": "gma deals and steals today",
       "search_volume": 200,
       "increase": 50,
       "categories": [
-        "business_and_finance"
+        "shopping"
       ],
-      "news_token": "7RAd5Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs2swu5FqXmLQoMB0CAMcg"
+      "news_token": "02-4D3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs3P578sSs1bFBoMANrADcI"
     },
     {
-      "query": "app stock",
+      "query": "drew carey price is right",
       "search_volume": 200,
       "increase": 50,
       "categories": [
-        "business_and_finance"
+        "entertainment"
       ],
-      "news_token": "eeDGqnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs36vZcXpeYtCg0GANU1DRs"
-    },
-    {
-      "query": "meli stock",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "FYAQGXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRs3LOUqLUvMWhQZD-Qz1R1D4C9jXQ_gADnoXng"
-    },
-    {
-      "query": "diésel",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "BFnx-Xica1xTlFpYmlpcEp-SWJI4b_J5BgYGRs3oTa8WpRYvCg2G8t-9FUPhq6x1QeHrLVFE4TvLX0bhf5z-A5mvsb7cCEX-ks9ZFP5723wU9QfyDqCqd5iMwn_CfgeFv3SiOTJftbpiGYQPAHtRWgs"
+      "news_token": "dQW7YXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo1rrp8XpeYtCg2G8reJSCDztVTWsUD4ABzzF2k"
     },
     {
       "query": "crwv",
-      "search_volume": 200,
+      "search_volume": 100,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "gj-6b3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo0lNy0WpeYtCg2G8DVjireh8Be-0Ebh7z-qgszXYtnqDuEDAO-nI9I"
-    },
-    {
-      "query": "petróleo",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "cGXu43ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRs3Qu56LUosXhQZD-Y6Rtij8dV2FKPwMR1YU_tbvgRA-AKv_Ivs"
-    },
-    {
-      "query": "dell stock",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "2FR-V3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRs1wXr9FqXmLQoOh_BcaC1D4PV3eKHzrm7-R-Wqb7XWR-ao3bb5C-AASCSl8"
-    },
-    {
-      "query": "soxx",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "xdTGnXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo3jF84vSs1bFBoM4Wvqnv6Jwm947wnhAwBJ_Rmy"
+      "news_token": "Zukjw3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRk2Zx9WLUvMWhQZD-FoqOvHIfM2sDXuQ-RorGPVR5GOKt6Ho5_uGwtfcf1QFwgcAtzAukw"
     },
     {
       "query": "arm stock",
       "search_volume": 100,
       "increase": 50,
       "categories": [
-        "business_and_finance"
+        "business_and_finance",
+        "technology"
       ],
-      "news_token": "Yh1u-Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs2MDs1FqXmLQoMBzhgMJQ"
-    },
-    {
-      "query": "nbis",
-      "search_volume": 100,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "Jr8jPXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs3I4rWLUvMWhQZD-QtfaKPwj5w-isJfkuQH4QMA4_EexQ"
-    },
-    {
-      "query": "amc stock",
-      "search_volume": 100,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "KDW7ynica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo2Oii2LUvMWhQYDANJ7DL8"
-    },
-    {
-      "query": "peter thiel",
-      "search_volume": 100,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "P5G6lnica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRo18S6dFqXmLQoMhfM2zn_4g8zVapH1R5N9d34zCP7F_HTJf2VfNGZmv3vF9IYQPAFCmMN4"
-    },
-    {
-      "query": "price of gold today",
-      "search_volume": 100,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "NvSdW3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRk33w82LUvMWhQZD-GoHjD0gfADGhRId"
+      "news_token": "Gab8-Xica1xTlFpYmlpcEp-SWJI4afJ5BgYGRi3uCR8WpeYtCg2G8DUzOjQhfADEmxH9"
     }
   ]
 }

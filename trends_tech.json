@@ -10,242 +10,332 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 25,
+      "keywords_count": 34,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-13 21:30:56"
+      "last_updated_hkt": "2026-12-14 21:31:06"
     }
   },
   "trending_seeds": [
     {
-      "query": "nvidia stocks",
-      "search_volume": 10000,
-      "increase": 700,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "q-Q2lXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRk37wleLUvMWhQZD-BpuKbLIfM3_m-JQ-GFmJSj8mO2NKPx_rZNQ-A_tJ6LwF77QRuEf_KcA4QMAprQ7yA"
-    },
-    {
-      "query": "estafa",
-      "search_volume": 5000,
-      "increase": 200,
+      "query": "is instagram down",
+      "search_volume": 500000,
+      "increase": 1000,
       "categories": [
         "technology"
       ],
-      "news_token": "VV91lnica1xTlFpYmlpcEp-SWJI4d_J5BgYGRk3rjTWLUosXhQZD-Bp31ORQ-B3uv5H5mj9Sd6Pwf-dkoPCP-Aqi6K9zTUCRXzZ7Jwr_17vrqOY7fUThf7_yDIW_5Js8Cv8GuzeEDwBMe1XQ"
+      "news_token": "c6bcZXica1xTlFpYmlpcEp-SWJJ4h0F-8nkGBgZGjUu9Jxal5i0KDYbwtSRrliHzNT8vW4wiz7tvGjJfbc-0Kyjq_8mLI_PB5meWIPg_nL4i81U7vsxDMV81YA8yX_3etRAU-zZNeoli_nd_ExT7z3z4jCL_PrgJRf6PcjWKfaK9Z1HUg9yHzNeL90JRz13TiGLeBN6FKPLKHr4o8o9ZAlDkZYuFUMy_umE-irzwQgsU_b-TPVDCY96PCSjhUX3pLYp6tdXWKOY3nA6G8AHq_b8E"
     },
     {
-      "query": "artificial",
+      "query": "ps5 pro",
       "search_volume": 500,
+      "increase": 1000,
+      "categories": [
+        "games",
+        "technology"
+      ],
+      "news_token": "okSiYHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRs3OrW8WpeYtCg2G8LXkT_Yh8zU_LTmCzNeY9JwLma_-_vACCB8ALf0mCQ"
+    },
+    {
+      "query": "naizaya gaddist",
+      "search_volume": 20000,
+      "increase": 700,
+      "categories": [
+        "other"
+      ],
+      "news_token": "fZRld3ica1xTlFpYmlpcEp-SWJJ4h0Fx8nkGBgZG9VMuqxal5i0KDYbwtRgvHEPma2o-WI_Cd_rDgMK_-Wonqv7MRyjyMzRQzRe8y4PC51SzROZrlKZORtG_YPZ_FP6Pvewo_Al8f1DMUznfg2LezN-7UNTHRSugqFcSOY0i_z7ME0Ve-TGKfi3FqR9Q1C8vuIjCz_FBsV_T9cA_FP7ESD4U_qRtT1D4h-JOorj_bREKX_P_EmMUPjdnIwr_N1c9invlGPagyP_lLUDhnyuog_ABqpHHsA"
+    },
+    {
+      "query": "playstation free single player game",
+      "search_volume": 20000,
+      "increase": 400,
+      "categories": [
+        "games"
+      ],
+      "news_token": "ZyCSQHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRk3PCe2LUvMWhQZD-XrOS5H56lsLnFHkeToOoPDnmt9B4Vt-XQ3hAwARBylB"
+    },
+    {
+      "query": "mtg commander update",
+      "search_volume": 50000,
+      "increase": 300,
+      "categories": [
+        "games"
+      ],
+      "news_token": "yZCBdXica1xTlFpYmlpcEp-SWJI4f_J5BgYGRs3_37sWpeYtCg2G8NU7q9Yj8zUnPD-FzNdi1ixAkf9dkYjMVxO8cQCFzzdjLop64yvsKObJG6xFkd-_qQmZr_Hu2hkU_iKJFSju1fzdgKLfI2wyivpzdkchfAB5p1-N"
+    },
+    {
+      "query": "principal outage",
+      "search_volume": 10000,
+      "increase": 300,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "bglw0nica1xTlFpYmlpcEp-SWJI4afJ5BgYGRo1zaayLUvMWhQZD-JqJfm8gfADBqxIr"
+    },
+    {
+      "query": "teslarati",
+      "search_volume": 5000,
+      "increase": 300,
+      "categories": [
+        "autos_and_vehicles"
+      ],
+      "news_token": "fjDi3Xica1xTlFpYmlpcEp-SWJI4efJ5BgYGRk3d4uRFqXmLQoOhfJXjosh8LSFhRggfAPAJFc4"
+    },
+    {
+      "query": "medicaid work requirements",
+      "search_volume": 2000,
       "increase": 200,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "K7e7jnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRs2MFyqLUvMWhQZD-dtU01D4No2_kflM6Qckkfka1cWVyHz1Tcs3oMiXPohA5qu-kFWF8AES9DTl"
+    },
+    {
+      "query": "gta 6 ps5 discount",
+      "search_volume": 1000,
+      "increase": 200,
+      "categories": [
+        "games",
+        "shopping",
+        "technology"
+      ],
+      "news_token": "zBjq53ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRi3R73cWpeYtCg2G8NVPOqyG8AHSFBLz"
+    },
+    {
+      "query": "spacex launch",
+      "search_volume": 1000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance",
+        "science"
+      ],
+      "news_token": "JecfVnica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRg2nqQyLUvMWhQZD-JpcJguR-WrhzueR-aoy5ih89WXLIpD5GgkVSijm-cYaofBXbe9D4U_9ugBF_8bt31Dk_609jcKvYZsG4QMASvRMBA"
+    },
+    {
+      "query": "microsoft outage today",
+      "search_volume": 20000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "iSz6p3ica1xTlFpYmlpcEp-SWJJ4h0Fs8nkGBgZGzX_y4otS8xaFBkP4WlK3-JD5Gpd6T6DIK0RIo_AZmMOQ-ZoHz61E4Sf6vUFRLxbhgWpfxS4UvvAST2S-WtWEAyj8WTnXUfiN1_eg6FdNzkPli-5A4cvq7UfhS_y5hiavg2I-1-1UFL7j_yxkvrqFizlKeMVfMILwAWz8gcA"
+    },
+    {
+      "query": "ios 27.3",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "HoMFqnica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRs2aeq5FqXmLQoMhfC2FNcXIfFXtg6LIfE2ZBXrIfLW4rlYUeXVWd2S--qHTvyF8AGSrLWM"
+    },
+    {
+      "query": "xbox gta 6 achievement bans",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "games",
+        "technology"
+      ],
+      "news_token": "nIEfBXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs0LL7UWpeYtCg0GANTPDO8"
+    },
+    {
+      "query": "canary credentials slow ai attacks",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "science",
+        "technology"
+      ],
+      "news_token": "wZ6ZeXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs0mi7RFqXmLQoMBzi0MLA"
+    },
+    {
+      "query": "tampa international airport",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "9mBHp3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi3W-vBFqXmLQoMBy6EL6A"
+    },
+    {
+      "query": "instagram.com",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "technology",
+        "politics"
+      ],
+      "news_token": "5-X_WHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRi1WtaOLUvMWhQZD-BqXek8g8zVvfTgH4QMAG8oZUw"
+    },
+    {
+      "query": "chicago airport",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "wlOBzHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRk2PzXWLUvMWhQZD-BpPVQ4h87VU2lci8zVFXzKjyMuuZEKR_8ObAOEDACRGKFM"
+    },
+    {
+      "query": "denver airport",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "business_and_finance",
+        "travel_and_transportation"
+      ],
+      "news_token": "zEXc7Xica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRs2jZe8WpeYtCg2G8LVU2sSR-RrvEmaiyCsv24vCZ_znjMzXPNS5ApmvPndqMoQPACpYL_U"
+    },
+    {
+      "query": "seattle airport",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "travel_and_transportation"
+      ],
+      "news_token": "1lT5Gnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRi2plRmLUvMWhQZD-dLHilH4CmuMUfiSv04h89UWHD2BzNdUDLSD8AESRijB"
+    },
+    {
+      "query": "muse",
+      "search_volume": 10000,
+      "increase": 75,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "KLKE53ica1xTlFpYmlpcEp-SWJI4d_J5BgYGRk3PnTmLUvMWhQZD-BqXek-g8Cs13yPzNc2_tqDwZ_1gQeZrCa6JRdH_PrgJma-2JXMrCv_QI2sU9TG8S1DMU_ybhmJfx3tbFP0bWlUhfADzzVMr"
+    },
+    {
+      "query": "météo demain",
+      "search_volume": 2000,
+      "increase": 75,
+      "categories": [
+        "climate"
+      ],
+      "news_token": "zzRVNXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRs0zivWL0ooWhQZD-b8PuqPwf-mEQvgAJlEYnQ"
+    },
+    {
+      "query": "chatgpt skydive",
+      "search_volume": 1000,
+      "increase": 75,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "kncgSnica1xTlFpYmlpcEp-SWJI4a_J5BgYGRi2lNLdFqXmLQoMhfI25Nr-Q-ZrFOr0o_NYrPsh8LaW5N1Hk_SvuoPAfPoxCMf_A_heo5n80QearaRwoh_ABie1B3A"
+    },
+    {
+      "query": "kate middleton christmas appearance compliment",
+      "search_volume": 1000,
+      "increase": 75,
+      "categories": [
+        "entertainment",
+        "law_and_government"
+      ],
+      "news_token": "Fh9kDHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRi2pmx8WpeYtCg2G8DU5Qz6j8M_lvYPwASkOGQI"
+    },
+    {
+      "query": "stranded hiker seeks mountain shelter",
+      "search_volume": 1000,
+      "increase": 75,
+      "categories": [
+        "hobbies_and_leisure",
+        "climate"
+      ],
+      "news_token": "yn9E1Hica1xTlFpYmlpcEp-SWJI4afJ5BgYGRs2GNu1FqXmLQoMhfI3PqvsgfADDHxJe"
+    },
+    {
+      "query": "seattle news",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "climate",
+        "technology"
+      ],
+      "news_token": "lUzQWXica1xTlFpYmlpcEp-SWJI4b_J5BgYGRi2VkMpFqXmLQoMhfI3f0z-h8JMa7yHztRTrZyPzNSfJHkfhT9yohqLfa4k9ivyLqb9RzJNpfI8iX523DkVeNuIwCl-BmxVFfcHnKSjy0rI1ED4A4vdXFQ"
+    },
+    {
+      "query": "los angeles airport",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "business_and_finance",
+        "travel_and_transportation"
+      ],
+      "news_token": "oqzq0nica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRs0v_-cvSs1bFBoM4Wupqkei8OWnv0fh83EpofBFuFZC-ADU7yId"
+    },
+    {
+      "query": "openai livestream",
+      "search_volume": 5000,
+      "increase": 50,
+      "categories": [
+        "other"
+      ],
+      "news_token": "yko9Dnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo25Nr8WpeYtCg2G8DVVXf8j8zX8b9xB4UeVqCDz1a0_bEbhN-e6oagP2nETma8qw3USwgcAVcY1Kw"
+    },
+    {
+      "query": "codex",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "g3CN63ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRs093_YsSs1bFBoM4WvMtfmFzNeSCVVB4XMrFKDwWXKqUPhyUitR-OJL3VD4gquDkfma_07bQfgAOk04xQ"
+    },
+    {
+      "query": "what happened to jonbenet ramsey",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "_KV173ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRs2_v9wXpeYtCg2G8DUOv4qH8AHelxOh"
+    },
+    {
+      "query": "payroll",
+      "search_volume": 500,
+      "increase": 50,
       "categories": [
         "business_and_finance",
         "technology"
       ],
-      "news_token": "0z7Ec3ica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZGzVv74hal5i0KDYbwNYx55yDzNWfMs0Pmq91cGI4iH_31NQp_zw9TFH65EiMK_-zDryj2cfw6hiL_6v9bFPm-FxYo8lltC1H4h6-sQOFf-fwCRf-d94dR5IW6oO4FAMz6ah0"
+      "news_token": "V7yG-nica1xTlFpYmlpcEp-SWJI4a_J5BgYGRs0DX98uSs1bFBoM5Z9340HhbzJ_gMIvlF6Pwp8TdweZr36y-CoyX23flFvIfC2plbEo-r3fsqDwX62KhvABYM5C2Q"
     },
     {
-      "query": "beats",
-      "search_volume": 2000,
-      "increase": 100,
+      "query": "meta ai",
+      "search_volume": 200,
+      "increase": 50,
       "categories": [
         "technology"
       ],
-      "news_token": "odc7r3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRs09i74sSs1bFBoM5f_lVUXhHzHoRuGbzkxB4Se8uInM1widwobCd5lWhcJ3LhBF0T_1ixsKf-4KDggfAKe4QC8"
+      "news_token": "RRhJxnica1xTlFpYmlpcEp-SWJI4e_J5BgYGRi1ul7-LUvMWhQZD-Jo7zaYi8zUu9Z5AkS-TdUTma8mEJKDI57-XQOFHlR5CMe99cBOK_A-ec8h8tfmL7VH4WzK3QvgAgctGiQ"
     },
     {
-      "query": "kaiden fetterer",
-      "search_volume": 2000,
-      "increase": 100,
+      "query": "hail",
+      "search_volume": 200,
+      "increase": 50,
       "categories": [
-        "law_and_government"
+        "climate"
       ],
-      "news_token": "NeX90nica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRs1DcScXpeYtCg2G8r_OskLh21iFovA_P3BE5muwPPiEIi8VcA3CBwBujCou"
+      "news_token": "g4s7aXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRo2siYsWpeYtCg2G8DWVumeg8PMqP6Lwjzg_RuZrHKhCUa_6PKkdma_u3DEVwgcAP9Uwcg"
     },
     {
-      "query": "the morning show",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "entertainment",
-        "technology"
-      ],
-      "news_token": "zlm623ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRs0v9zYuSs1bFBoM4WskPX4L4QMA5N0UDA"
-    },
-    {
-      "query": "hacker",
+      "query": "arm stock",
       "search_volume": 100,
-      "increase": 100,
+      "increase": 50,
       "categories": [
+        "business_and_finance",
         "technology"
       ],
-      "news_token": "MVxpXXica1xTlFpYmlpcEp-SWJI4f_J5BgYGRo3TGzYsSs1bFBoM4Wu25O5H4ftr_kLhN1mkofCvFpmj8BP93qDwj7JtROEnbdZB4b-dMxuFv6zACoX_tSMLhX-ipw-Zr36XcRYKv7CtCZmvVtJ7FMIHAA-9X2M"
-    },
-    {
-      "query": "hailey bieber",
-      "search_volume": 100,
-      "increase": 100,
-      "categories": [
-        "entertainment",
-        "beauty_and_fashion"
-      ],
-      "news_token": "s6Y8i3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRs3HH2IWpeYtCg2G8v9qP0Thf5CrR-GXnNdC4T9OZofwASdIJLs"
-    },
-    {
-      "query": "mamdani",
-      "search_volume": 500,
-      "increase": 75,
-      "categories": [
-        "other"
-      ],
-      "news_token": "CQ_qsnica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRk17gZ-LUvMWhQZD-ddXVaPwD8WdROHfvL4Uma_BuyAdRT5f7BoK_9uvPGS--imXVSj8vGpTFPUlF3SR-aorkyeh2NeptBDCBwAyr03G"
+      "news_token": "Gab8-Xica1xTlFpYmlpcEp-SWJI4afJ5BgYGRi3uCR8WpeYtCg2G8DUzOjQhfADEmxH9"
     },
     {
       "query": "cloud gaming",
-      "search_volume": 200,
-      "increase": 75,
+      "search_volume": 100,
+      "increase": 50,
       "categories": [
         "technology",
         "games"
       ],
-      "news_token": "lptlAHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo3i5RqLUvMWhQZD-OrbGS4h85WZVhmg8MteuCDzVX6l66PoN12aD-EDAAwkKJQ"
-    },
-    {
-      "query": "american airlines boeing 737",
-      "search_volume": 200,
-      "increase": 75,
-      "categories": [
-        "travel_and_transportation"
-      ],
-      "news_token": "4OmLf3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRs0_vAmLUvMWhQZD-anLNCB8AMOgEfQ"
-    },
-    {
-      "query": "hubert aiwanger",
-      "search_volume": 200,
-      "increase": 75,
-      "categories": [
-        "other"
-      ],
-      "news_token": "kyWSR3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo0MhZeLUlIXhQZD-GoeccbIfFVJ4SMQPgD_2xa4"
-    },
-    {
-      "query": "seattle airport",
-      "search_volume": 100,
-      "increase": 75,
-      "categories": [
-        "other"
-      ],
-      "news_token": "To6uaHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs0zaz0XpeYtCg2G8ncZb0Xmqy04egJFXjHQDsIHAOfPHi4"
-    },
-    {
-      "query": "tesla stock price",
-      "search_volume": 100,
-      "increase": 75,
-      "categories": [
-        "business_and_finance",
-        "autos_and_vehicles"
-      ],
-      "news_token": "2waRc3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo1DbX6LUvMWhQZD-OqiWa-Q-ZqPjANQ-LfXr0LhJ-wOQeZrxO-6AOEDAFjQKnQ"
-    },
-    {
-      "query": "princess kate new haircut",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "entertainment",
-        "beauty_and_fashion"
-      ],
-      "news_token": "G2veSXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs0Hk5wWpeYtCg2G8jlDPqPwu-vsUPh3fP5A-ADN6x5f"
-    },
-    {
-      "query": "path train",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "other"
-      ],
-      "news_token": "-X6ZgXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs0_548vSs1bFBoMANnWDZ4"
-    },
-    {
-      "query": "principal financial group ceo update",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "LMODb3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo1zaayLUvMWhQYDAM-YDEQ"
-    },
-    {
-      "query": "tv app",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "AalmY3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRs1HASaLUvMWhQZD-GrTP-Qi8zXFD8gj8zU65u5BkVe-44DMV1dbgKJeMyy6CUU_z1QbCB8ABM8zfg"
-    },
-    {
-      "query": "appletv",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "QH1rc3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRs13wWKLUvMWhQZD-WHRTch8jUt2f1H4sz5Jo6i_8o0Fhb-r4yeK-tsNPSjygndaUPiPAkxQ-JvaiiB8APvvQmQ"
-    },
-    {
-      "query": "nauctis precon leak",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "games"
-      ],
-      "news_token": "h8q9X3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs0Jz08tSkldFBoMANa2DUM"
-    },
-    {
-      "query": "app stock",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "eeDGqnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs36vZcXpeYtCg0GANU1DRs"
-    },
-    {
-      "query": "drones",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "e7VYO3ica1xTlFpYmlpcEp-SWJJ4h0Fs8nkGBgZGjco5exel5i0KDYbwNR8cSUfhL9umisL3MDVG4Sd3z0VVr2GLwpf5sQ-F_3X3O2S-Rm9fFgr_54alKOq_v_VC4f_buROZr_6D9y6K_LtGbxTzXh1QQpF_f_Q7Cp_FbjUK30b1MwpfIbgQxby7Tmoo8mdKmFD4P_Og5gEAAuOK4w"
-    },
-    {
-      "query": "lake powell rain drought impact",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "FLkx7nica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRs2dtU8XpeYtCg2G8NVnW19E5musWCKKzNfsru9Ake98-BNFvunsRggfAJUIK5w"
-    },
-    {
-      "query": "iphone 15",
-      "search_volume": 100,
-      "increase": 50,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "m3D1rHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo2rv3MWZSUuCg2G8DXXRv1A5qt72y-D8AE--Bj0"
-    },
-    {
-      "query": "denver airport",
-      "search_volume": 100,
-      "increase": 50,
-      "categories": [
-        "travel_and_transportation"
-      ],
-      "news_token": "TkMDzHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRk3RFwsWpeYtCg2G8NXnTk1G5mu8S5iJzNc8WvYOwgcA4l8fLw"
+      "news_token": "O8qY3Hica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo3i5RqLUvMWhQZD-OrbGS4h87XY29yQ-cpMqwxQ-GUvXJD5Kr_S9SF8APBuKCE"
     }
   ]
 }
