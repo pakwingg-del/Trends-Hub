@@ -10,9 +10,9 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 25,
+      "keywords_count": 23,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-16 00:30:56"
+      "last_updated_hkt": "2026-12-16 03:30:56"
     }
   },
   "trending_seeds": [
@@ -24,7 +24,7 @@
         "food_and_drink",
         "business_and_finance"
       ],
-      "news_token": "m5kq-Hica1xTlFpYmlpcEp-SWJI4a_J5BgYGRi1ZV7ZFqXmLQoMhfM0ClwXIfC3Ha10ofNdH_1DUH3mmhMLf--YcCn9C7kRkvsbyq9NR-Nmf-VH4V3rfQfgAm7FC2g"
+      "news_token": "qNk5QHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRi1ZV7ZFqXmLQoOhfMdrXSh810f_kPmaBS4LUPgTcici8zWWX52Ows_-zI_Cv9L7DoVfa3gWma-2JWsxhA8AeeFBzw"
     },
     {
       "query": "kevin o'leary housing market advice",
@@ -33,34 +33,25 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "h0RYNHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRk2lRbcXpeYtCg2G8lc-c0DhH_-9GMIHAC24GXc"
+      "news_token": "YdACpXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRk2lRbcXpeYtCg2G8lc-c0Dma7l8t0aRP_57MYQPAOOxHzo"
     },
     {
       "query": "us housing market mortgage rates",
-      "search_volume": 10000,
+      "search_volume": 5000,
       "increase": 700,
       "categories": [
         "other"
       ],
-      "news_token": "Vxqrw3ica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZG9QWN1YtS8xaFBkP4ms2he1D4SotuI_O1dJpbkfkaYjNfosgHlGYi89V7IxNRzJNz9EPmq86e8RDFvMAPE1DMk3mQiiJ_OlwBxbxt96eh8E-sdkTR77JYCEVe2fkIinmMP40hfADBF2iE"
+      "news_token": "S0WU2nica1xTlFpYmlpcEp-SWJI4a_J5BgYGRvUFjdWLUvMWhQZD-JrNoXtQ-EqLbiPztXSaW1Hks5gakPkaYjNfoqgPKM1EUS_n6IfMV--NTETmq86e8RDCBwAvCj9u"
     },
     {
       "query": "lemme",
-      "search_volume": 10000,
+      "search_volume": 20000,
       "increase": 300,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "5R2Vz3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRi2DOKtFqXmLQoMhfM2fcyOQ-VpuBcYQPgAEMhdF"
-    },
-    {
-      "query": "barron's nvidia share downgrade",
-      "search_volume": 5000,
-      "increase": 300,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "OxBSqnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRk37wleLUvMWhQZD-cd2piDz1V4_fw_hAwAxcRnf"
+      "news_token": "cgYxOHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi2DOKtFqXmLQoMBy1EL1Q"
     },
     {
       "query": "trader joe's new branches 2027",
@@ -83,13 +74,22 @@
       "news_token": "KxwVqXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRi3PRW8WpeYtCg2G8l1-3EDma1zqPYHM1_y8bDGKfHRaHYQPADkOJck"
     },
     {
+      "query": "barron's nvidia share downgrade",
+      "search_volume": 5000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "Ph_d73ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRk37wleLUvMWhQYDANE2DKY"
+    },
+    {
       "query": "ppi report",
       "search_volume": 2000,
       "increase": 200,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "gLVcYXica1xTlFpYmlpcEp-SWJI4e_J5BgYGRo27TqsXpeYtCg2G8DXL5vki8zWyDuxDkd8-awoyX8s7pARFPqKtBYV_RO8hCt8n9wqKfic2FRR598PNKPzPD60gfAADZ0bY"
+      "news_token": "E0rlgXica1xTlFpYmlpcEp-SWJI4d_J5BgYGRo27TqsXpeYtCg2G8DXL5vki8zWyDuxDkd8-awoyX8s7pARFPqKtBYV_RO8hMl81cZc1in4nNhUUfpBJA4r-Da6SKHz3w80o_M8PrSB8AEUNUUo"
     },
     {
       "query": "power outage",
@@ -102,13 +102,13 @@
       "news_token": "51DR9Hica1xTlFpYmlpcEp-SWJI4a_J5BgYGRi33boFFqXmLQoOhfA9na2S-5s-EtSjy3trtKPJ_Jlei8OckoOjXUj_hh8zXeCK4C0Vecmouiv5WjVQIHwDZMj6_"
     },
     {
-      "query": "dow 2026 gains erased",
+      "query": "dow jones industrial average",
       "search_volume": 10000,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "7lIf7nica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRs0jeg8XpeYtCg2G8uuf5SPzNZ5ZvkSR3z5rCop8Em8fCv_A_hco_LtOqyF8AIUIMZI"
+      "news_token": "iRjHjnica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRs0jeg8XpeYtCg2G8LX8W5Yg8zXrn-Uj8zWeWb5E4Sfx9qHwD-x_gcK_67QawgcAXgoxJQ"
     },
     {
       "query": "cash",
@@ -117,38 +117,29 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "5nyxsHica1xTlFpYmlpcEp-SWJJ4h0Fm8nkGBgZGjawD-xal5i0KDYbwtaRieJH5mkf0HqLIS_v3o6p_ewFF_fZZU1DkPVMjUfg-O1qR-RonBcpQ5N3TslHVF0qi8B1uOqPwjV6ao_BtTjxC4at-CkLh20fYo9jPFGSK4v7gg3dQ-A-XcaDwr19XQ9G_umMSivm-Nqjud318A9V_T7-i8L3EAlDMb3i3BUXeYAsbCl_rFx-EDwDZVqah"
-    },
-    {
-      "query": "stock selloff breaking point",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "its64nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi1ms-ZFqXmLQoMBynsLyQ"
-    },
-    {
-      "query": "warren buffett berkshire hathaway",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "HgcBOXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRi05lpeLUvMWhQZD-Jpbb8ih8M8uDULmayS_8UXhn74mhsxXl4i_gqL_kkgECv_MvAUo-rOeTYPwAa-_O64"
+      "news_token": "aXtABnica1xTlFpYmlpcEp-SWJJ4h0F28nkGBgZGjawD-xal5i0KDYbwNY_oPUTma0nF8KLwpf37UeXfXkDRv33WFBR5z9RIFL7PjlZkvsZJgTIUefe0bFT1hZIofIebzih8o5fmKHybE49Q-KqfglD49hH2KPYzBZmiuD_44B0U_sNlHCj869fVUPSv7piEYr6vDar7XR_fQPXf068ofC-xABTzG95tQZE32MKGwtf6xYdqnsBvCB8AhgisQA"
     },
     {
       "query": "space exploration technologies corp.",
-      "search_volume": 1000,
+      "search_volume": 2000,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "z7FogXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRnXRrFeLUvMWhQZD-Brxuy6g8GukD0H4AB2AGEs"
+      "news_token": "SpcvVXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs3KxGeLUvMWhQZD-OqiWa-Q-Ro10odQ-PG7LkD4ANH5Hlc"
+    },
+    {
+      "query": "greenland",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "qM4cHHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRi3_k-WLUvMWhQZD-cFLNiLzNT4Z_IfwASVDGP0"
     },
     {
       "query": "unitedhealth outlook for 2027",
-      "search_volume": 1000,
+      "search_volume": 2000,
       "increase": 100,
       "categories": [
         "business_and_finance"
@@ -165,51 +156,42 @@
       "news_token": "ywkDHHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRi1v7fZFqXmLQoMhfI0ngruQ-ZoHz62E8AEQQhiI"
     },
     {
-      "query": "hawaii",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "Fm9ROXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo1d99kXpeYtCg2G8v2TopD5Woq6s1D4QsL8KHx5Z1sUvuvTBGS-5t_sLyj8BbPCIHwAXjQy_g"
-    },
-    {
       "query": "japan",
       "search_volume": 500,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "kD3MWXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRq2AMqZFqXmLQoMhfM11Ryaj8EOvrEPhh7nGIPO1LBtcUfh-fJnIfI2ZcwpR-M8_WaOo57--FMX80-zPIHwAE_xAFQ"
+      "news_token": "NY4r-Hica1xTlFpYmlpcEp-SWJI4d_J5BgYGRq2AMqZFqXmLQoOh_MCwN8h8zcpFf1Dl15qg8hlyUPjm6idR-B7TNqDwuQoFUPiWDa4ofBH5PGS-xvw9T1H4M-cUoqi32pIO4QMA6qxPHw"
     },
     {
-      "query": "elizabeth banks",
-      "search_volume": 500,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "PHDHxXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRi1zTbNFqXmLQoMhfPXWjSwQPgCvvxEn"
-    },
-    {
-      "query": "ultra",
+      "query": "forex factory",
       "search_volume": 200,
       "increase": 75,
       "categories": [
-        "health",
-        "technology",
         "business_and_finance"
       ],
-      "news_token": "-rgH4Hica1xTlFpYmlpcEp-SWJI4a_J5BgYGRi2_ljmLUvMWhQbD-J_1kfmaW3UqUPh7feSQ-Rq_bvOjyLc33kPmq2dVpKDIL9EXQeG37ctBMS9BNwPCBwBavz-w"
+      "news_token": "YI4HsHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRi312PRFqXmLQoOhfBdVUQgfALFiEMM"
     },
     {
-      "query": "australia",
+      "query": "warren buffett daughter inherits boat",
       "search_volume": 2000,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "RDoufnica1xTlFpYmlpcEp-SWJI4d_J5BgYGRi312PRFqXmLQoMhfI2tjw4i87X4r9Wi8BlFXyPzNVeKHEWRZ28pQuFr-21H4esnn0Lhm3O2oNjf95sXxfwzE91R-GzOYij6XVRFIXwAXHROLg"
+      "news_token": "p7LKCHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRi05lpeLUvMWhQZD-Jpbb8ih8M8uDULmayS_8UXhn74mhsxXl4i_AuEDADvDKZ0"
+    },
+    {
+      "query": "empleado",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "business_and_finance",
+        "law_and_government",
+        "jobs_and_education"
+      ],
+      "news_token": "nqTf83ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRi0flwuLUosXhQZD-aqlqhA-AL5nEYM"
     },
     {
       "query": "pfe stock",
@@ -218,7 +200,16 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "GeUhhXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRk37mN2LUvMWhQZD-FqO89ej8O2OnULhOz-ZCuEDAMtAHmI"
+      "news_token": "tTpRx3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRk37mN2LUvMWhQZD-FqO89ej8O2OnULhOz-ZiszX7JoSB-EDAN8xJCo"
+    },
+    {
+      "query": "401(k)",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "EAUZQHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRo1zaayLUvMWhQZD-FrWrx6i8FUPZiPzNS0c3FHkfbfPQOGLrupBUe_cgsrflH8JhT_tCjOEDwBtwzpY"
     },
     {
       "query": "economic calendar",
@@ -228,16 +219,6 @@
         "business_and_finance"
       ],
       "news_token": "pGCKZ3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRi0XVdFFqXmLQoOhfNcf-ih8-wXPUfhSpf0QPgCSAhzC"
-    },
-    {
-      "query": "rachel maddow",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "politics",
-        "law_and_government"
-      ],
-      "news_token": "r31bqXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRi2NOu9FqXmLQoMhfPWsihQIHwC4CBGO"
     },
     {
       "query": "skydrive",
