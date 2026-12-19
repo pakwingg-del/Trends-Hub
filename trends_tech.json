@@ -10,212 +10,189 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 21,
+      "keywords_count": 19,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-18 21:31:13"
+      "last_updated_hkt": "2026-12-19 21:31:06"
     }
   },
   "trending_seeds": [
     {
-      "query": "xbox game pass",
-      "search_volume": 2000,
-      "increase": 200,
-      "categories": [
-        "games",
-        "technology"
-      ],
-      "news_token": "ehL1Nnica1xTlFpYmlpcEp-SWJI4a_J5BgYGRq1eC8ZFqXmLQoOh_Km6Mih8xgQTZL5mTts5FH6m30VkvvrODw3IfI29xZNR1N-OYkPmq_GbnEHhz9h1EsIHAJ_xP4Q"
-    },
-    {
-      "query": "playstation plus",
-      "search_volume": 2000,
-      "increase": 200,
-      "categories": [
-        "games",
-        "technology"
-      ],
-      "news_token": "xIN8cnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRk0956WLUvMWhQZD-a1OuSj8ueZ3kPlaPQX-KPzVSdUofJZYL2S-qusSFHm1rYGLUcx_s04fwgcAJWE5tg"
-    },
-    {
-      "query": "neuromancer apple tv",
-      "search_volume": 500,
-      "increase": 200,
+      "query": "chi mcbride hawaii five-0 actor",
+      "search_volume": 100000,
+      "increase": 1000,
       "categories": [
         "entertainment"
       ],
-      "news_token": "s65hRXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq39X8IWpeYtCg2G8DWZX19C5mtoKxQi89UUE3ogfADbTR1_"
+      "news_token": "7Nc-5Hica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq0TiWsWpeYtCg2G8DXawj9C-ADRgBL7"
     },
     {
-      "query": "anthropic ceo frontier ai risks",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "RWbWTHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRs2Vvy0WpeYtCg2G8LX8Pr1G5msWyiqh8K-42KGoz310Fpmv0WR9EkV-TkYNiv75ZrkQPgBp4zWT"
-    },
-    {
-      "query": "boeing long haul aircraft performance",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "Zy2UEHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq3DD5kWpeYtCg2G8udJKCDzNdfV-UP4ABI2F50"
-    },
-    {
-      "query": "nvidia rtx",
+      "query": "is steam down right now",
       "search_volume": 1000,
-      "increase": 100,
+      "increase": 500,
       "categories": [
-        "technology",
+        "technology"
+      ],
+      "news_token": "2xqt13ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs3Dzp2LUvMWhQYDANHDDJs"
+    },
+    {
+      "query": "japan earthquakes hokkaido",
+      "search_volume": 10000,
+      "increase": 400,
+      "categories": [
+        "climate"
+      ],
+      "news_token": "lv3tDHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRi3v832LUvMWhQZD-bdsLqHwGZZOQeart15XQ5HfsWE6Ml_zgFA6Ml9DeU8vCl819jeEDwBd7TWM"
+    },
+    {
+      "query": "spacex launch",
+      "search_volume": 5000,
+      "increase": 400,
+      "categories": [
+        "business_and_finance",
         "science"
       ],
-      "news_token": "w8LUGXica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZGzdY5KYtS8xaFBkP4WqXNgij8bcZzUPh7lB6h8Pe186Hwp66sQOHPXrMGma_5R2EuCv_KJhdU_dpXUPjbLzqg8BVkmZH56vfCm5D5KucWx6OYv0LQBkV_X6YbMl9jkck6CB8AQ4FpRQ"
+      "news_token": "irxF_3ica1xTlFpYmlpcEp-SWJJ4h0Fh8nkGBgZGDZf4lYtS8xaFBkP4mjVs05D5Gk5TGZD5Wluc9FH49mpzUfhnFuii6N-4_RuK-VK8_1DUH350G9X8k-4o_EdnjqLwF_8zQeHX6n1F4ecp_0bhd6z8hcxXlTE_j8xXr2y5guJe3p27UPQLffRD4R8TL0Lh72S5gCp_txeZrxY2QxzF_5WJz1DU7z4ghsIXe_0BhX80EyV-tJ73C6Lw7_SzovCTXzxAsc_kwiQU_4pmvYLwAes2xAE"
     },
     {
-      "query": "nintendo holiday sale",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "games",
-        "shopping",
-        "technology"
-      ],
-      "news_token": "n4XY03ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRs1Xq6sWpeYtCg2G8qMcFZD5qs_nPoLwASYTGNA"
-    },
-    {
-      "query": "the handmaid's tale",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "1TnIOHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRi0fUbZFqXmLQoOh_JmLclD4K7JfQfgA9pQXsg"
-    },
-    {
-      "query": "ai 2027",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "science"
-      ],
-      "news_token": "kfbU33ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRs35ZrmLUvMWhQZD-XLZRch8rSN_16Lwj1ZlofBDZ6xCld-8FIUfkv4bhZ-2xw7FvrMl_BA-AOi9O-A"
-    },
-    {
-      "query": "skydive chatgpt price",
-      "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "ealMQHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi2lNLdFqXmLQoMBy2cL2w"
-    },
-    {
-      "query": "captain marvel",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "eo_1cnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs0_GWaLUvMWhQYDANKnDKY"
-    },
-    {
-      "query": "nvidia share price outlook 2031",
-      "search_volume": 1000,
-      "increase": 75,
+      "query": "nvidia investment returns by 2027",
+      "search_volume": 5000,
+      "increase": 300,
       "categories": [
         "business_and_finance",
         "technology"
       ],
-      "news_token": "Tx6gc3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq0yZo1FqXmLQoMBynELrg"
+      "news_token": "5tjwKHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq0yZo1FqXmLQoOh_MD61RA-ALJfEXY"
     },
     {
-      "query": "pltr",
-      "search_volume": 1000,
-      "increase": 75,
+      "query": "spacex launch today",
+      "search_volume": 2000,
+      "increase": 300,
       "categories": [
         "business_and_finance",
-        "technology"
+        "science"
       ],
-      "news_token": "W-FEPnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq2p2taLUvMWhQZD-JqnJn1B5ms1yN9E4U_KjEDh7ygPQOEfq1aH8AFF7SmK"
+      "news_token": "2q9vEnica1xTlFpYmlpcEp-SWJI4a_J5BgYGRs0atmmLUvMWhQZD-FrP-wWR-Rou8StR5IXfs6DwhT76IfNVZczPo-h3msqAzNe0LddA4SvozUXmqy9bFgHhAwCMeD1Z"
     },
     {
-      "query": "ai safety",
-      "search_volume": 500,
-      "increase": 75,
+      "query": "roblox 2026 wrapped",
+      "search_volume": 2000,
+      "increase": 200,
       "categories": [
-        "other"
+        "games"
       ],
-      "news_token": "FcQcHnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRq32CtNFqXmLQoOh_KBZL5D5mtMEYlHk57y5gMLfH7MURX2SZiaKvP9yAxR-sogShA8AJQMz_A"
+      "news_token": "RjOvRHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs12hcWLUvMWhQYDAM9FDFY"
     },
     {
-      "query": "nintendo live-action zelda preview",
-      "search_volume": 200,
-      "increase": 75,
+      "query": "ps5 pro",
+      "search_volume": 10000,
+      "increase": 100,
       "categories": [
-        "games",
+        "games"
+      ],
+      "news_token": "M23P4Xica1xTlFpYmlpcEp-SWJI4c_J5BgYGRi1OSbFFqXmLQoOh_Fp9UWS--vvDC1Dkd5UuRearOK-ajKJe_acvMl-zc-sbZL7ayryvKOpXVKlC-AA1Hjrq"
+    },
+    {
+      "query": "youtube tv",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
         "entertainment",
         "technology"
       ],
-      "news_token": "mhBOWnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi2Gvg2LUvMWhQYDAM5bDEs"
+      "news_token": "UErbsHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRq0Hhe2LUvMWhQZD-bNvPkLma-qoXUCRf3D4FIr8-kNfUeTv3qhB5qs94nuIIv-I6wOEDwAmMDkj"
     },
     {
-      "query": "iphone settlement",
-      "search_volume": 1000,
-      "increase": 50,
+      "query": "anthropic rattle programming language",
+      "search_volume": 2000,
+      "increase": 100,
       "categories": [
+        "science",
         "technology"
       ],
-      "news_token": "sVWrmHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq3WFZ2LUvMWhQZD-VN1VZH5alxrBJH5Gld_5yDzFTrajSB8ALhVIxI"
+      "news_token": "SaT2Qnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq29N7UXpeYtCg2G8m_ZXELma9a-U0Dmq7045ojM15gcvxCFf2D_CwgfAJKNK6I"
     },
     {
-      "query": "trump approval rating",
-      "search_volume": 500,
-      "increase": 50,
+      "query": "strait of hormuz",
+      "search_volume": 2000,
+      "increase": 100,
       "categories": [
+        "law_and_government",
         "politics"
       ],
-      "news_token": "VpKFGXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq2qU-aLUvMWhQZD-d28a1H48f-vI_PVZ-x-hMzXeKXAicxXZWFJhvABX6QpLA"
+      "news_token": "0ecvU3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRs2Lt64sSs1bFBoM5U_athmZr5Ut_wOFv2t1IAp_AaMKhA8AOeAktg"
     },
     {
-      "query": "bb stock",
-      "search_volume": 200,
-      "increase": 50,
+      "query": "xbox game pass games",
+      "search_volume": 1000,
+      "increase": 100,
       "categories": [
-        "business_and_finance",
+        "games",
         "technology"
       ],
-      "news_token": "yU6htnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq2ERp9FqXmLQoMhfI3mV1bIfK0DM_dB-AAWXRiQ"
+      "news_token": "-036YXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRs3bUWyLUvMWhQZD-FpTdWVQ-L0WjCj8fYGRKPyeh8cgfACJJCK6"
     },
     {
-      "query": "ming tsai",
+      "query": "gemini helium ai",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "jF9sy3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq12zb5FqXmLQoMBzwQMSw"
+    },
+    {
+      "query": "neuromancer apple tv",
       "search_volume": 200,
-      "increase": 50,
+      "increase": 100,
       "categories": [
         "entertainment"
       ],
-      "news_token": "uRx8GXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq35XVWLUvMWhQYDANJYDLA"
+      "news_token": "R7vkVnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq39X8IWpeYtCg2G8DW0FQohfADOQhId"
+    },
+    {
+      "query": "openai chatgpt ui compiler",
+      "search_volume": 1000,
+      "increase": 75,
+      "categories": [
+        "science"
+      ],
+      "news_token": "rDGT2Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs33ZSyLUvMWhQYDANFEDHU"
     },
     {
       "query": "appletv",
+      "search_volume": 500,
+      "increase": 75,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "fMqFxnica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRq091zYtSs1bFBoM5d-3CkHhTzz9AoWfl1yDzNd8G1WFIr9g0xwU_uMIVPnDF9tR-CtLKpH5Gpfs_qLIT5JGNc-69gmEDwDVnk-i"
+    },
+    {
+      "query": "rainmaker season 3",
       "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "uwz1wHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi3x_uOLUvMWhQYDAM_TDHo"
+    },
+    {
+      "query": "captain america",
+      "search_volume": 2000,
       "increase": 50,
       "categories": [
         "entertainment"
       ],
-      "news_token": "JUeBZ3ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRs23UVWLUvMWhQZD-WVftJH5WlvCm1H4e65tQlEfFt2EIp-XXIPCt8rtR-HPumOJwreufYLC13IJQzE_X2IrhA8AEupGNA"
+      "news_token": "f_PjEHica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRs36dptFqXmLQoMhfK0DnndR-LfunEfh3_uXh8zX9NX4iCJ_5vhtFP5hvs8ofDb5Pyj8JwF7UfhJ1tko_PVSS5H5arZOjhA-AMY-Ti0"
     },
     {
-      "query": "rivals",
-      "search_volume": 100,
+      "query": "tesla model 3",
+      "search_volume": 500,
       "increase": 50,
       "categories": [
-        "technology",
-        "hobbies_and_leisure",
-        "shopping"
+        "autos_and_vehicles"
       ],
-      "news_token": "JurdsXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRq0DbSyLUvMWhQZD-JpTD6xD4V-8dQWZr3Ww7CwKP7zxEgq_Qf4mCr9eYzsKv0LFDJmv1vAVah8AWwg8tA"
+      "news_token": "AadiZ3ica1xTlFpYmlpcEp-SWJI4d_J5BgYGRq0D79YsSs1bFBoM4atfy_ZE5mvdj96Dwj-1bTYK_9AhFP1aj3V-IfM153RvR5GfG3Ebma-xdjErMl8t47oOinukQy-h6K83n4eiv2HLBAgfAGrSVZA"
     }
   ]
 }
