@@ -10,31 +10,40 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 20,
+      "keywords_count": 19,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-19 00:31:02"
+      "last_updated_hkt": "2026-12-19 03:31:00"
     }
   },
   "trending_seeds": [
     {
+      "query": "is steam down right now",
+      "search_volume": 1000,
+      "increase": 500,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "2xqt13ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs3Dzp2LUvMWhQYDANHDDJs"
+    },
+    {
       "query": "30th celebration etb deal",
       "search_volume": 5000,
-      "increase": 400,
+      "increase": 300,
       "categories": [
         "entertainment",
         "games",
         "shopping"
       ],
-      "news_token": "YuuWzXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq16je2LUvMWhQZD-BonVjyH8AHKmBMN"
+      "news_token": "ZKzB53ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq16je2LUvMWhQYDAM_TDGs"
     },
     {
-      "query": "pat vegas",
-      "search_volume": 5000,
-      "increase": 100,
+      "query": "top 5 news",
+      "search_volume": 1000,
+      "increase": 300,
       "categories": [
-        "entertainment"
+        "business_and_finance"
       ],
-      "news_token": "F9_t5nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq0FsWqLUvMWhQYDAM6tDDA"
+      "news_token": "P3lqW3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq39X8MWpeYtCg2G8DXvKiyD8AHWGRMG"
     },
     {
       "query": "indio falconer downey",
@@ -43,25 +52,7 @@
       "categories": [
         "entertainment"
       ],
-      "news_token": "FkDWhnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRs1H9mGLUvMWhQZD-UnC25D5ymdXFkD4ABSlGCY"
-    },
-    {
-      "query": "david schwartz response xrp wealth",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "1uo34Xica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq1Zty8uSs1bFBoM5UfsKIXwAdnfEyU"
-    },
-    {
-      "query": "anthropic ceo frontier ai risks",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "Fzq3eHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRs2Vvy0WpeYtCg2G8LVyH51F4ft9eo3Cn5NRg8KXVJ-Ewk8WUULma15xsUPmazRZn4TwAYL2NQ4"
+      "news_token": "krLfJnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs1H9mGLUvMWhQZD-UnC25D5WjmiW5H5ymdXFkD4ALeMHak"
     },
     {
       "query": "unauthorized boarding hawaiian airlines",
@@ -80,7 +71,7 @@
         "business_and_finance",
         "technology"
       ],
-      "news_token": "Tx6gc3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq0yZo1FqXmLQoMBynELrg"
+      "news_token": "87BIJnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq0yZo1FqXmLQoOh_B3uNRA-ALL1EXY"
     },
     {
       "query": "pltr",
@@ -89,7 +80,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "kEkLjnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRq0G-ZuLUvMWhQZD-ZMyI1D4x6rVkfmapyZ9QZGfqm2Nwt9RHoDCX8JXgqI_zAzKBwAf8TRJ"
+      "news_token": "OI7K8Hica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq0G-ZuLUvMWhQZD-VO1rZH5mqcmfUGR31EegMKflBmBwl_CVwLhAwBAjilI"
     },
     {
       "query": "ant",
@@ -98,7 +89,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "zf85XXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRs1ind5FqXmLQoMhfK09ny-j8Lcar0Dhb0i8i8IPMuZD4e_8tw-Zr-mr8RHCBwBL6zBz"
+      "news_token": "TR_mgHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRs1ind5FqXmLQoMhfK2txitQ-MXitch8zWLmXyjyGxLvovCDjPlQ-Dv_7UPR76vxEcIHAOS-NLQ"
     },
     {
       "query": "doomsday countdown",
@@ -119,13 +110,14 @@
       "news_token": "gmTCaHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq1dp3UXpeYtCg0GANM4DL8"
     },
     {
-      "query": "amc movies",
-      "search_volume": 1000,
+      "query": "lax ground stop",
+      "search_volume": 500,
       "increase": 50,
       "categories": [
-        "business_and_finance"
+        "business_and_finance",
+        "travel_and_transportation"
       ],
-      "news_token": "VX1-J3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo2Oii2LUvMWhQZD-JriB_SQ-Vqi93lQ-f3XUfjOoZuQ-WqHy9IgfAAOKyik"
+      "news_token": "mCIDz3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRq1zl0oXpeYtCg2G8rs2vkPhr1WfgsI_emQTCj_hjCwKX0XrBDJfs8V3Ngq_qsUfma_2NzoRma8uWNoJ4QMAQZNBeg"
     },
     {
       "query": "panw stock",
@@ -134,7 +126,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "scMmhnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq2Wb8sXpeYtCg2G8vefrEbhTzxlBOEDAEEiGVg"
+      "news_token": "4V-eH3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq2Wb8sXpeYtCg2G8ieeMkLhz9K8hcLff7IawgcA9zofQg"
     },
     {
       "query": "doomsday budget",
@@ -159,10 +151,10 @@
       "search_volume": 200,
       "increase": 50,
       "categories": [
-        "travel_and_transportation",
-        "business_and_finance"
+        "business_and_finance",
+        "travel_and_transportation"
       ],
-      "news_token": "HmhBpHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq25Ro8XpeYtCg2G8DWeePgg87UOfJiGwj8en47CXyz1FIVf3GaAwi_TmAzhAwBPqS_S"
+      "news_token": "r4Gtj3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRq3OTbyLUvMWhQZD-XONHqPwT51aisI_Hp-Owj_wYRoyX7NryiMU-cVST1H47ZNKUPjFbQYQPgBOdzzS"
     },
     {
       "query": "uber stock",
@@ -171,7 +163,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "zRkrG3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq0cV_9FqXmLQoMhfM2ZL2eh8Hf5qCDztUqnb0Xma1jFv0XhT5jwD8IHAD00KjM"
+      "news_token": "vGFlG3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq0cV_9FqXmLQoMhfM2ZL2eh8Hf5qCDztUqnb4XwAcFwHfk"
     },
     {
       "query": "bb stock",
