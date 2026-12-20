@@ -10,22 +10,12 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 20,
+      "keywords_count": 18,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-20 00:31:21"
+      "last_updated_hkt": "2026-12-20 03:31:11"
     }
   },
   "trending_seeds": [
-    {
-      "query": "impuesto",
-      "search_volume": 5000,
-      "increase": 800,
-      "categories": [
-        "business_and_finance",
-        "law_and_government"
-      ],
-      "news_token": "lVfVuXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3nHbmLUosXhQZD-ZuuvoHwAdhrE7M"
-    },
     {
       "query": "gas",
       "search_volume": 500,
@@ -36,8 +26,18 @@
       "news_token": "ohyXnnica1xTlFpYmlpcEp-SWJI4e_J5BgYGRq1ih8RFqXmLQoOh_FPR51H4y1e-QOEnBR1H4W_2vo_CP_pBHoWfFWGIwr-z-SAyX3OeXyOKvMuDPyj8qdpMED4AcT1IDA"
     },
     {
-      "query": "venezuelan oil shipments to china",
+      "query": "impuesto",
       "search_volume": 10000,
+      "increase": 700,
+      "categories": [
+        "business_and_finance",
+        "law_and_government"
+      ],
+      "news_token": "lVfVuXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3nHbmLUosXhQZD-ZuuvoHwAdhrE7M"
+    },
+    {
+      "query": "venezuelan oil shipments to china",
+      "search_volume": 20000,
       "increase": 600,
       "categories": [
         "business_and_finance"
@@ -45,14 +45,23 @@
       "news_token": "WnqFK3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq05_iqLUvMWhQYDAM4LDBw"
     },
     {
+      "query": "frente frío",
+      "search_volume": 10000,
+      "increase": 600,
+      "categories": [
+        "climate"
+      ],
+      "news_token": "7kdj-3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRq3d3MyLUosXhQZD-dM13JH5mq6bGVDkZymuR-Zr1NjuQpF_e2MLCl_VVgzFvECd7RA-AIKQMxU"
+    },
+    {
       "query": "spacex launch",
-      "search_volume": 2000,
+      "search_volume": 5000,
       "increase": 400,
       "categories": [
         "business_and_finance",
         "science"
       ],
-      "news_token": "JfOhtnica1xTlFpYmlpcEp-SWJJ4h0F28nkGBgZGDZf4lYtS8xaFBkP4mjVs05D5Gk5TGZD5WvZqc1H4W5z0UdRv3P4NxTwp3n8o6g8_uo3MV280EEGRf3TmKAo_75A2Ct8rIxHF_MrEZyjyi_-ZoLrvpDsKv1bvKwq_Y-UvVPuUf6Pwi-_cROarypifR3F_ZcsVFP_z7tyFol_oox8KP_J_Ogr_mHgRCj_hjCwKfyfLBVT1d3uR-WphM8QhfAB5FrBr"
+      "news_token": "77XBG3ica1xTlFpYmlpcEp-SWJJ4h0Fp8nkGBgZGDZf4lYtS8xaFBkP4mjVs05D5Gk5TGZD5Wo_OHEXmq8qYn0eRfx0ujsIX-uiHYl4o815kvlq4M4p-tT1xb1HcY1uugWLee-e_KHx7tbko_C1O-ij2bdz-DcU8Kd5_KOoPP7qNzFdvNBBBkV_8zwTV_JPuKPxava8o_I6Vv1D4ecq_UcyvbLmC4h6TC5NQ5EWzXqGEh6OSDIp_eHfuQjE_8n86Cv_Y3V4U_WEzUONj7dlLKPw7_awo_GQRJQgfALtrzBs"
     },
     {
       "query": "nvidia investment returns by 2027",
@@ -72,16 +81,7 @@
         "business_and_finance",
         "science"
       ],
-      "news_token": "h1Uht3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRs0atmmLUvMWhQZD-Bou8SuR-VrP-wVR-MLvWVD4Qh_9kPmqMubnUcxzmsqAzNdU0JuLwrct14DwAeNbN2s"
-    },
-    {
-      "query": "spacex",
-      "search_volume": 1000,
-      "increase": 300,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "PDKbXHica1xTlFpYmlpcEp-SWJI4b_J5BgYGRq28Q9qLUvMWhQZD-Bou8SuR-Vprz15C4dfqfUXhb3rqh8L3ykhE4W856Y7CX_zPBIV_MGkhMl-zhm0aivydflYUfp7yb2S-emXLFRT9JhcmQfgARMFZUg"
+      "news_token": "ug3gj3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRs0atmmLUvMWhQZD-Bou8SuR-VrC71lQ-EIf_ZD5qjLm51H0O01lgPAB3McnOA"
     },
     {
       "query": "top 5 news",
@@ -90,45 +90,34 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "P3lqW3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq39X8MWpeYtCg2G8DXvKiyD8AHWGRMG"
+      "news_token": "iOBeDnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3QGasWpeYtCg2G8vnqKiB8AMUEEfU"
     },
     {
-      "query": "education department student loan overhaul",
-      "search_volume": 5000,
-      "increase": 200,
-      "categories": [
-        "jobs_and_education",
-        "business_and_finance"
-      ],
-      "news_token": "NmNRjXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRi35-_cWpeYtCg2G8v2nhCLzNaffXIzCt9vcgKL-ZDYHCr-b3wKZr345IxzCBwAhAC8O"
-    },
-    {
-      "query": "frente frío",
-      "search_volume": 5000,
-      "increase": 200,
-      "categories": [
-        "climate"
-      ],
-      "news_token": "LEA6Nnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq3d3MyLUosXhQZD-deepCHzNWpsd6HIq9qKIfM1A3W2o8g73SmG8AECWyhC"
-    },
-    {
-      "query": "lax ground stop",
-      "search_volume": 10000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance",
-        "travel_and_transportation"
-      ],
-      "news_token": "Y0JKG3ica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRq1zl0oXpeYtCg2G8teqT0HhP3VjQ-F3bXyHwk84I4vMVxcs7USRX_j2CzJf88v_-SjyKyRYkPlqf6MTUfgfD_qh6K9q8YfwASs0Tlw"
-    },
-    {
-      "query": "2026 stock market projections s&p",
+      "query": "satya nadella microsoft stock sale",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "X3_eyHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRi2-jL5FqXmLQoOh_JP3NVD4l8xikflq9iX_UOSFjFqQ-ZpV21-gyCefU0DRz2-mh6J-9ZFCCB8AZBo52g"
+      "news_token": "wY8kR3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq3nyQ8XpeYtCg0GANZ5DTg"
+    },
+    {
+      "query": "bankers warn keep physical cash",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "Om-4m3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRi2x-b6LUvMWhQZD-JoPl3Gg8OeVyEP4AAcHF2c"
+    },
+    {
+      "query": "2026 stock market projections s&p",
+      "search_volume": 2000,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "td9aRXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRi2-jL5FqXmLQoMhfDX7kn_IfK1LZrEofCGjFhR-8jkFZL5m1fYXKObxm-mhyK8-UgjhAwC9HDO9"
     },
     {
       "query": "the motley fool",
@@ -137,7 +126,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "aelIiXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRq3S6VsXpeYtCg2G8DU7g5yQ-VqRG3ag8PWnyKDw8w5po_CjbEJQ-C8zUPU3yN9EsU9tJjuKfEKjD4QPACsBPvc"
+      "news_token": "iD08QHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRk2PjTGLUvMWhQZD-Fql07ei8N8x7kXma7b4NqDIlzFroPATGn1Q-MFLdVH4b_t3o5h3VX0linyUTQiEDwA4bT-L"
     },
     {
       "query": "aeropuerto internacional de miami",
@@ -147,7 +136,7 @@
         "travel_and_transportation",
         "business_and_finance"
       ],
-      "news_token": "GOGQc3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq1DO6MWpRYvCg2G8l8u_I_CXxTrhcKfPcEMhW_CthPCBwAeDiRV"
+      "news_token": "P_B3c3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq1DO6MWpRYvCg2G8hfFeqHwZ08wQ-G_XPgfma--5vsMCB8AAkklmg"
     },
     {
       "query": "peter thiel",
@@ -184,7 +173,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "gxZ013ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3F_0wWpeYtCg2G8DVr2KZB-ADMfhJG"
+      "news_token": "OlYINHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq3F_0wWpeYtCg0GANQyDOI"
     },
     {
       "query": "lidl",
@@ -195,15 +184,6 @@
         "food_and_drink"
       ],
       "news_token": "OQvyzXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq21DucXpaQuCg2G8o_yzoTwAcuLEm0"
-    },
-    {
-      "query": "how long has kirk ferentz been at iowa",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "other"
-      ],
-      "news_token": "IbEH4nica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq0zV54uSs1bFBoM5ZvW60D4ANrjEr8"
     }
   ]
 }
