@@ -10,9 +10,9 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 18,
+      "keywords_count": 19,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-20 03:31:11"
+      "last_updated_hkt": "2026-12-20 06:30:59"
     }
   },
   "trending_seeds": [
@@ -26,9 +26,18 @@
       "news_token": "ohyXnnica1xTlFpYmlpcEp-SWJI4e_J5BgYGRq1ih8RFqXmLQoOh_FPR51H4y1e-QOEnBR1H4W_2vo_CP_pBHoWfFWGIwr-z-SAyX3OeXyOKvMuDPyj8qdpMED4AcT1IDA"
     },
     {
+      "query": "frente frío",
+      "search_volume": 20000,
+      "increase": 600,
+      "categories": [
+        "climate"
+      ],
+      "news_token": "ff4geXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq3d3MyLUosXhQZD-Bo1truQ-ZqBOtuR-Vpvb2xB4avaiqHwp2u4o_BnKa6H8AGsYy3M"
+    },
+    {
       "query": "impuesto",
       "search_volume": 10000,
-      "increase": 700,
+      "increase": 600,
       "categories": [
         "business_and_finance",
         "law_and_government"
@@ -38,20 +47,11 @@
     {
       "query": "venezuelan oil shipments to china",
       "search_volume": 20000,
-      "increase": 600,
+      "increase": 500,
       "categories": [
         "business_and_finance"
       ],
       "news_token": "WnqFK3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq05_iqLUvMWhQYDAM4LDBw"
-    },
-    {
-      "query": "frente frío",
-      "search_volume": 10000,
-      "increase": 600,
-      "categories": [
-        "climate"
-      ],
-      "news_token": "7kdj-3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRq3d3MyLUosXhQZD-dM13JH5mq6bGVDkZymuR-Zr1NjuQpF_e2MLCl_VVgzFvECd7RA-AIKQMxU"
     },
     {
       "query": "spacex launch",
@@ -61,7 +61,7 @@
         "business_and_finance",
         "science"
       ],
-      "news_token": "77XBG3ica1xTlFpYmlpcEp-SWJJ4h0Fp8nkGBgZGDZf4lYtS8xaFBkP4mjVs05D5Gk5TGZD5Wo_OHEXmq8qYn0eRfx0ujsIX-uiHYl4o815kvlq4M4p-tT1xb1HcY1uugWLee-e_KHx7tbko_C1O-ij2bdz-DcU8Kd5_KOoPP7qNzFdvNBBBkV_8zwTV_JPuKPxava8o_I6Vv1D4ecq_UcyvbLmC4h6TC5NQ5EWzXqGEh6OSDIp_eHfuQjE_8n86Cv_Y3V4U_WEzUONj7dlLKPw7_awo_GQRJQgfALtrzBs"
+      "news_token": "uR0Rz3ica1xTlFpYmlpcEp-SWJJ4h0F18nkGBgZGDZf4lYtS8xaFBkP4mjVs05D5Gk5TGZD5Wq_DxZH5qjLm51HkhT76oegPZd6LzFcLd0ZRr7Yn7i2K_bblGijyeTr7Ucx_7_wXhW-vNheFv8VJH8X-jdu_oZgvxfsPRf3hR7eR-eqNBiIo8ov_maDwH505isKf2aCJav9JdxR-rd5XFH7Hyl8o_Dzl3yj2V7ZcQXGvyYVJKPKiWa9QwsdRSQbFv7w7d6GYn3BGFoVfwbcPhR_5Px2Ff-xuLwp_7dlLKPw7_awo_GQRJQgfAOSd3SU"
     },
     {
       "query": "nvidia investment returns by 2027",
@@ -103,12 +103,12 @@
     },
     {
       "query": "bankers warn keep physical cash",
-      "search_volume": 1000,
+      "search_volume": 2000,
       "increase": 100,
       "categories": [
-        "other"
+        "law_and_government"
       ],
-      "news_token": "Om-4m3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRi2x-b6LUvMWhQZD-JoPl3Gg8OeVyEP4AAcHF2c"
+      "news_token": "PHq2MHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq2bMdMXpeYtCg2G8DXnlchD-ADM2hJW"
     },
     {
       "query": "2026 stock market projections s&p",
@@ -117,7 +117,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "td9aRXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRi2-jL5FqXmLQoMhfDX7kn_IfK1LZrEofCGjFhR-8jkFZL5m1fYXKObxm-mhyK8-UgjhAwC9HDO9"
+      "news_token": "nku9dHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRi2-jL5FqXmLQoMhfDX7kn_IfK1i8VoU_iWzWBR-8jkFFL6QUQuKefxmesh8zdVHCiF8AJTaMqw"
     },
     {
       "query": "the motley fool",
@@ -126,7 +126,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "iD08QHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRk2PjTGLUvMWhQZD-Fql07ei8N8x7kXma7b4NqDIlzFroPATGn1Q-MFLdVH4b_t3o5h3VX0linyUTQiEDwA4bT-L"
+      "news_token": "cYcoAHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRk2PjTGLUvMWhQZD-FplzBoo_E8756DwP_ero_DzDmmj8BMafVD1rzJE4Qcv1UXhl07fCuEDAHeJOpU"
     },
     {
       "query": "aeropuerto internacional de miami",
@@ -136,7 +136,7 @@
         "travel_and_transportation",
         "business_and_finance"
       ],
-      "news_token": "P_B3c3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq1DO6MWpRYvCg2G8hfFeqHwZ08wQ-G_XPgfma--5vsMCB8AAkklmg"
+      "news_token": "f5m3NHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq1DO6MWpRYvCg2G8mdPMEPmq6_5PgPCBwAs8Rkk"
     },
     {
       "query": "peter thiel",
@@ -164,7 +164,7 @@
         "business_and_finance",
         "shopping"
       ],
-      "news_token": "A_y8Onica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq1ShaxFqXmLQoOh_Ohjmsh8jQTJoxA-AP83Fyw"
+      "news_token": "75ZBKnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq1ShaxFqXmLQoOh_Ohjmij8yuYtyHyNBMmjED4AqDsdKQ"
     },
     {
       "query": "elon musk spacex broadband offer",
@@ -173,7 +173,16 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "OlYINHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq3F_0wWpeYtCg0GANQyDOI"
+      "news_token": "oXfINXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3F_0wWpeYtCg2G8svuxUL4ANGDEuA"
+    },
+    {
+      "query": "angel studios",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "C80EZXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq2Te84vSs1bFBoM4Ws4F4gi87XuvuyC8AExcRkR"
     },
     {
       "query": "lidl",
