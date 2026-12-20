@@ -10,78 +10,49 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 19,
+      "keywords_count": 17,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-20 06:30:59"
+      "last_updated_hkt": "2026-12-20 21:31:15"
     }
   },
   "trending_seeds": [
     {
-      "query": "gas",
-      "search_volume": 500,
-      "increase": 800,
-      "categories": [
-        "other"
-      ],
-      "news_token": "ohyXnnica1xTlFpYmlpcEp-SWJI4e_J5BgYGRq1ih8RFqXmLQoOh_FPR51H4y1e-QOEnBR1H4W_2vo_CP_pBHoWfFWGIwr-z-SAyX3OeXyOKvMuDPyj8qdpMED4AcT1IDA"
-    },
-    {
-      "query": "frente frío",
+      "query": "spacex",
       "search_volume": 20000,
-      "increase": 600,
-      "categories": [
-        "climate"
-      ],
-      "news_token": "ff4geXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq3d3MyLUosXhQZD-Bo1truQ-ZqBOtuR-Vpvb2xB4avaiqHwp2u4o_BnKa6H8AGsYy3M"
-    },
-    {
-      "query": "impuesto",
-      "search_volume": 10000,
-      "increase": 600,
-      "categories": [
-        "business_and_finance",
-        "law_and_government"
-      ],
-      "news_token": "lVfVuXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3nHbmLUosXhQZD-ZuuvoHwAdhrE7M"
-    },
-    {
-      "query": "venezuelan oil shipments to china",
-      "search_volume": 20000,
-      "increase": 500,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "WnqFK3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq05_iqLUvMWhQYDAM4LDBw"
-    },
-    {
-      "query": "spacex launch",
-      "search_volume": 5000,
-      "increase": 400,
+      "increase": 300,
       "categories": [
         "business_and_finance",
         "science"
       ],
-      "news_token": "uR0Rz3ica1xTlFpYmlpcEp-SWJJ4h0F18nkGBgZGDZf4lYtS8xaFBkP4mjVs05D5Gk5TGZD5Wq_DxZH5qjLm51HkhT76oegPZd6LzFcLd0ZRr7Yn7i2K_bblGijyeTr7Ucx_7_wXhW-vNheFv8VJH8X-jdu_oZgvxfsPRf3hR7eR-eqNBiIo8ov_maDwH505isKf2aCJav9JdxR-rd5XFH7Hyl8o_Dzl3yj2V7ZcQXGvyYVJKPKiWa9QwsdRSQbFv7w7d6GYn3BGFoVfwbcPhR_5Px2Ff-xuLwp_7dlLKPw7_awo_GQRJQgfAOSd3SU"
+      "news_token": "p2haBnica1xTlFpYmlpcEp-SWJJ4h0Fh8nkGBgZGDZf4lYtS8xaFBkP4mjVs05D5WkIf_ZD56pUtV5D5qjLm51HU_4r-gczXCGXei8J3msqAol74PQuK_Qp6c1H4tuUaKOoX_zNBkT90fDsyX5thvSGK-uQXD1D4W066o6hn49-JYp7JhUko_hXNeoXMV3t49h-KfsbOy6j8ZY4o9tl_X45ifmXiMxR5z0_BKPyZDZoo_McrW1D4ecq_UcxL2B2C4t7Fs9hQwrv8vx4KX0-uEcIHAF8Dvwk"
     },
     {
-      "query": "nvidia investment returns by 2027",
-      "search_volume": 10000,
-      "increase": 300,
-      "categories": [
-        "business_and_finance",
-        "technology"
-      ],
-      "news_token": "5tjwKHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq0yZo1FqXmLQoOh_MD61RA-ALJfEXY"
-    },
-    {
-      "query": "spacex launch today",
+      "query": "budget airline shuts down forever",
       "search_volume": 2000,
       "increase": 300,
       "categories": [
-        "business_and_finance",
-        "science"
+        "business_and_finance"
       ],
-      "news_token": "ug3gj3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRs0atmmLUvMWhQZD-Bou8SuR-VrC71lQ-EIf_ZD5qjLm51H0O01lgPAB3McnOA"
+      "news_token": "1feCDXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi32stWLUvMWhQYDAM23DDU"
+    },
+    {
+      "query": "retirement",
+      "search_volume": 2000,
+      "increase": 300,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "Xv9JmHica1xTlFpYmlpcEp-SWJJ4h0Fk8nkGBgZGjctqpxal5i0KDYbwte4_n4bC3_xFC4X_-zIPCr_Odh-q_AwXFP773DnIfG02zxoU-Xy3bSj8LcXrUfgPn-5H5mvOtVyIYh5T5m4U9Qefm6HwW0v8kfka59JYUfjTKt-imJ9aIYmiX6rsHjJf_fDiBRA-AFXbfgw"
+    },
+    {
+      "query": "costco prepared foods taste test",
+      "search_volume": 2000,
+      "increase": 300,
+      "categories": [
+        "food_and_drink",
+        "shopping"
+      ],
+      "news_token": "pBHiC3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq2He2ctSs1bFBoM5Z9VakTh__J9CeEDADwuGX8"
     },
     {
       "query": "top 5 news",
@@ -93,8 +64,17 @@
       "news_token": "iOBeDnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3QGasWpeYtCg2G8vnqKiB8AMUEEfU"
     },
     {
-      "query": "satya nadella microsoft stock sale",
+      "query": "delta a321neo severe turbulence diversion",
       "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "1vJBI3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3vLXsXpeYtCg2G8p80OUD4ANrJEzg"
+    },
+    {
+      "query": "satya nadella microsoft stock sale",
+      "search_volume": 5000,
       "increase": 100,
       "categories": [
         "business_and_finance"
@@ -103,77 +83,87 @@
     },
     {
       "query": "bankers warn keep physical cash",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "f6l8fHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRi2x-b6LUvMWhQZD-JrzSuQhfAC5cRGM"
+    },
+    {
+      "query": "singapore",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
+        "business_and_finance",
         "law_and_government"
       ],
-      "news_token": "PHq2MHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq2bMdMXpeYtCg2G8DXnlchD-ADM2hJW"
+      "news_token": "GVU1L3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRq2zIiKLUvMWhQZD-Nrs7I7IfK311yxR5SWuosif4n2Fwn_w4yYK3-8zEzJfMyvSCEV-1xmofQD_zznd"
     },
     {
-      "query": "2026 stock market projections s&p",
-      "search_volume": 2000,
-      "increase": 75,
+      "query": "iran news",
+      "search_volume": 1000,
+      "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "nku9dHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRi2-jL5FqXmLQoMhfDX7kn_IfK1i8VoU_iWzWBR-8jkFFL6QUQuKefxmesh8zdVHCiF8AJTaMqw"
+      "news_token": "A0Xz43ica1xTlFpYmlpcEp-SWJJ4h0Fk8nkGBgZGreUrXyxKzVsUGgzl_9q0BJmvubeqEZmvzWZ5DUV97q4pKPIM53lR5OXFfqHwD5eEofB3r2xH5mvYffyKYh7TipUo6r9oKaHwP18WQ-EvtEhA4adPXoTin7ILF1Dkb858hSJ_Vv4vivy2zwUo_CN_cyB8ALBIf6o"
     },
     {
       "query": "the motley fool",
-      "search_volume": 1000,
+      "search_volume": 2000,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "cYcoAHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRk2PjTGLUvMWhQZD-FplzBoo_E8756DwP_ero_DzDmmj8BMafVD1rzJE4Qcv1UXhl07fCuEDAHeJOpU"
+      "news_token": "x_6QEHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRs3PyycvSs1bFBoM4Wulpymj8DevZkbhM16cgML3_BSMzNesy3mMwj-2MwWF765vg8K_v-wdink7n3VA-AC1sUIn"
     },
     {
-      "query": "aeropuerto internacional de miami",
-      "search_volume": 500,
-      "increase": 75,
+      "query": "avengers doomsday different from endgame",
+      "search_volume": 5000,
+      "increase": 50,
       "categories": [
-        "travel_and_transportation",
-        "business_and_finance"
+        "entertainment"
       ],
-      "news_token": "f5m3NHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq1DO6MWpRYvCg2G8mdPMEPmq6_5PgPCBwAs8Rkk"
+      "news_token": "zPjj3nica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZGrep1fYtS8xaFBkP4mqXGrCj8O1w3UPiObneQ-VpbjVeg8N99NkPhr5daiqK_vt0GRb74dgEKv9NUG4Wv7BGCwn99mwmFv9xGCIW_YkkoCv_NpAfIfLWouIko8t-WZKG4z1fjI4r8L68zKPLiB_RQ5Lfwz4LwAeNWgHY"
     },
     {
-      "query": "peter thiel",
-      "search_volume": 100,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "ClBKzXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq0HGxsWpeYtCg2G8nedeYnCX1_uhMI_OYEXhd9zpA6FP3VFHIQPALd-K0U"
-    },
-    {
-      "query": "sportsmans warehouse",
+      "query": "wegmans",
       "search_volume": 2000,
       "increase": 50,
       "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "DqM3sHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRi21mDmLUvMWhQZD-RrR_RA-ALn-EYo"
-    },
-    {
-      "query": "costco tariff refunds lower prices",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
+        "food_and_drink",
         "business_and_finance",
         "shopping"
       ],
-      "news_token": "75ZBKnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq1ShaxFqXmLQoOh_Ohjmij8yuYtyHyNBMmjED4AqDsdKQ"
+      "news_token": "AdWuf3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq2HtbKLUvMWhQZD-bKubBA-AL8eET0"
     },
     {
-      "query": "elon musk spacex broadband offer",
+      "query": "2027 saver's match launch",
       "search_volume": 500,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "oXfINXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3F_0wWpeYtCg2G8svuxUL4ANGDEuA"
+      "news_token": "mZSyvHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq06232LUvMWhQYDANCjDIY"
+    },
+    {
+      "query": "jake paul sold bitcoin 82000",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "Nat5lnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq1NmosXpeYtCg0GANEaDIs"
+    },
+    {
+      "query": "olivia rodrigo las vegas",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "XgYx9nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq295fcWpeYtCg0GANWKDR8"
     },
     {
       "query": "angel studios",
@@ -183,16 +173,6 @@
         "business_and_finance"
       ],
       "news_token": "C80EZXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq2Te84vSs1bFBoM4Ws4F4gi87XuvuyC8AExcRkR"
-    },
-    {
-      "query": "lidl",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance",
-        "food_and_drink"
-      ],
-      "news_token": "OQvyzXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq21DucXpaQuCg2G8o_yzoTwAcuLEm0"
     }
   ]
 }
