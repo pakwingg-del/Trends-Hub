@@ -10,16 +10,16 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 15,
+      "keywords_count": 14,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-21 03:31:26"
+      "last_updated_hkt": "2026-12-21 06:31:03"
     }
   },
   "trending_seeds": [
     {
       "query": "budget airline shuts down forever",
       "search_volume": 20000,
-      "increase": 900,
+      "increase": 700,
       "categories": [
         "business_and_finance"
       ],
@@ -28,22 +28,12 @@
     {
       "query": "costco prepared foods taste test",
       "search_volume": 10000,
-      "increase": 500,
+      "increase": 400,
       "categories": [
         "food_and_drink",
         "shopping"
       ],
       "news_token": "Gmqna3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq2He2ctSs1bFBoM5Z9VakTh__J9icKvEueC8AH7Fh5n"
-    },
-    {
-      "query": "spacex starship flight 16 launch",
-      "search_volume": 50000,
-      "increase": 300,
-      "categories": [
-        "business_and_finance",
-        "science"
-      ],
-      "news_token": "I0MsYXica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZGDZf4lYtS8xaFBkP4Wq_DxZH5qjLm55H56pUtV1DUC330Q-ZrOE1lQOGHMu9FUZ_84gEKf8tJdxT-4n8myHzNysRnyHxtNv6dKPImFyahuE806xUyX-3h2X8o5u8y_IWiXvtKA4r53FE-KOrtvy9HsS9hdwiK-XffboXwAekNgfI"
     },
     {
       "query": "retirement",
@@ -52,7 +42,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "RrxAC3ica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZGjctqpxal5i0KDYbwte4_n4bC_32ZB4VfZ7sPVX6GCwr_tct3ZL4215NiFPnvSQ4o_Pe5c1D4p28VofDfWN5C4Z9Qv4fCb5RlQ-ZrnEtjReFPq3yLzNdMrZBE0S9VhmKe-uHFCyB8AMjTcvQ"
+      "news_token": "qDjmQnica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZGjctqpxal5i0KDYbwte4_n4bCr7Pdh8I3efYXhf_7Mg8qf4YLCv-1y3cU_vckBxT--9w5yHxt5uZzKPJP-GVR5JkydyPzNSWSHqOoP6F-D5mvcS6NFYU_rfItiv7UCkkIHwCWsmwZ"
     },
     {
       "query": "delta a321neo severe turbulence diversion",
@@ -61,7 +51,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "F2WXj3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq3vLXsXpeYtCg2G8p80OSDztTkavkD4ADr2GQI"
+      "news_token": "ZafyFXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq3vLXsXpeYtCg0GANcVDUU"
     },
     {
       "query": "top 5 news",
@@ -70,7 +60,17 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "w5Dr_3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRs27CssWpeYtCg2G8LXa5I8h87VZTqhC-AAZiBem"
+      "news_token": "Okszbnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRs27CssWpeYtCg2G8nuVTyDztdrkjyHztVlOqEL4AMojHWo"
+    },
+    {
+      "query": "starship",
+      "search_volume": 50000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance",
+        "science"
+      ],
+      "news_token": "tEoUhnica1xTlFpYmlpcEp-SWJJ4h0F88nkGBgZGDZf4lYtS8xaFBkP4Wq_DxZH5qjLm55H56pUtV1DUC330Q-ZrOE1lQOGHMu9FUf_ozFEUfvKLByj8LSfdUfiL_5kg8zUrE58h87XZ-HeiyJtcmIQiz7DeEMW8XYa_UOS5o3xQ5O2_L0cxb-rXBSj8hN0hKOGxeBYbin_L_-uh8PXkGiF8ANVni7E"
     },
     {
       "query": "christkindlmarket",
@@ -104,22 +104,13 @@
       "news_token": "AdWuf3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq2HtbKLUvMWhQZD-bKubBA-AL8eET0"
     },
     {
-      "query": "avengers doomsday different from endgame",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "0UVwIHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq1fXmcWpeYtCg2G8DV9NT5C-ADTqxLP"
-    },
-    {
       "query": "rare stock market events history",
       "search_volume": 1000,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "x3hp7Hica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRjX7kn-LUvMWhQZD-JpK3sLIfK2HT7JR-MxmzRA-ALY2HQw"
+      "news_token": "Nx9mqHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRjX7kn-LUvMWhQZD-FoPn2RD-ADQ4hM3"
     },
     {
       "query": "amd stock outlook end 2027",
@@ -128,7 +119,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "G1MqiHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRi2v9wKLUvMWhQZD-aXTt6Lw66-g8s-5pkH4ANW-Hn8"
+      "news_token": "1VwN43ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRi2v9wKLUvMWhQZD-fVXtqLwS6ej8s-5pkH4ANouHn8"
     },
     {
       "query": "2027 saver's match launch",
@@ -155,7 +146,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "q4_2R3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRi2GkK2LUvMWhQZD-JpOBSzIfK2wO3Io_Nx5Pij8_2bPkfnaDOd_oshLqk9C5muc9HqGwl-zdjuEDwAb0TqW"
+      "news_token": "Ej6YX3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRi2GkK2LUvMWhQZD-JpOBSzIfK2wO3Io_Nx5Pij8_2bPkfnaDOd_IvM1Tno9Q-GvWbsdwgcAwi01dw"
     }
   ]
 }
