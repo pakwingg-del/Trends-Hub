@@ -10,24 +10,24 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 35,
+      "keywords_count": 36,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-21 21:31:03"
+      "last_updated_hkt": "2026-12-22 00:31:08"
     }
   },
   "trending_seeds": [
     {
       "query": "trump accounts",
-      "search_volume": 100000,
+      "search_volume": 200000,
       "increase": 1000,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "6oFmy3ica1xTlFpYmlpcEp-SWJJ4h8F48nkGBgZGrTzl34tS8xaFBkP5qu0ByHy1k_9zkPnqjRvPI_M1pjOuReZrViY-Q-EX6_SimHf37VYU-3J3bkfma2u6_ECR158ig8L3_BSMwj-YtBCFn3dIG8V9LvErUfgv_0xGcV-i5HQU_q457SjmzWzQRPF_ZcsVFP88PPsPRV406xWKvKMSivs1eHfuQuarah_IRrHvdbg4inqnqQwo8nIsL1H401O_obj_S_8xFP7siFQU857NvIpiv9dvaxR-6wp9lPiQ-M6EYt82CWVkvmLcktMo6lk0UOJHc8q2RSj6a_W-ovDn3X6Lol87bDOKfOT_dNT4BabXtExU9yHxtXxiZyHzNc-cWY-iXv3-IhT1z_NbUPi7vTJQ-PEm-hA-AANRMIY"
+      "news_token": "6C6arXica1xTlFpYmlpcEp-SWJJ4h0F28nkGBgZGrTzl34tS8xaFBkP4msU6vch8LdX2ABT-zAZNFPWJktOR-Wp3325Fkd81px1F_uT_HGS-hkv8ShT1lYnPUORf_pmMzFeMW3IaxT0eBuUo_OSznSj86anfkPnaBmkLUOT1pa6j2Pds5lVkvnplyxUU95XNLUaRv91xDZmv6vXbGoXfukIfxX6J70wo9ucd0kbh1-p9RTG_ceN5FPmyfpTw1di43R_CBwD3krKs"
     },
     {
       "query": "asiana airlines ceases flights",
-      "search_volume": 50000,
+      "search_volume": 100000,
       "increase": 1000,
       "categories": [
         "business_and_finance"
@@ -35,23 +35,32 @@
       "news_token": "1feCDXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi32stWLUvMWhQYDAM23DDU"
     },
     {
-      "query": "spacex launch",
-      "search_volume": 10000,
-      "increase": 1000,
-      "categories": [
-        "business_and_finance",
-        "science"
-      ],
-      "news_token": "GVSvd3ica1xTlFpYmlpcEp-SWJJ4h0Fq8nkGBgZGDZf4lYtS8xaFBkP4qjLm55H5Gk5TGZD5WrsMf6Hwf0X_QOELffRD5msq6M1F4duWayDz1Zcti0CRr2GbhmKe8HsWFP7rcHEU_ZUtV1Dcy7tzFwo_lHkviv6ZDZoofHs1FPepVMagyGtO_boAVf335SjylYnPUOTzlH-j8Ln_a6HwDyYtROF7fgpG5mvLHZoP4QMAJ92baw"
-    },
-    {
-      "query": "peso mexicano",
+      "query": "costco tariff refunds lower prices",
       "search_volume": 10000,
       "increase": 900,
       "categories": [
+        "business_and_finance",
+        "shopping"
+      ],
+      "news_token": "TgXl_Hica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq1ShaxFqXmLQoMhfI0EyaPIfG0t8e0QPgD7Ehbb"
+    },
+    {
+      "query": "peso mexicano",
+      "search_volume": 20000,
+      "increase": 800,
+      "categories": [
         "business_and_finance"
       ],
-      "news_token": "TsVxWXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq2ajIWLUosXhQZD-OrvrzQi87Uij95A4TP8lILwAfOsHtc"
+      "news_token": "OdDeSnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq2ajIWLUosXhQYDANEyDJc"
+    },
+    {
+      "query": "mark cuban",
+      "search_volume": 5000,
+      "increase": 700,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "6GXsxnica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRm0dDeFFqXmLQoOhfANJUxS-ht5OZL7WNwVnFH5LTC0KX7dpFQr_xBpGCB8ADbssVg"
     },
     {
       "query": "inheritance",
@@ -60,7 +69,17 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "xqkzSXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRm1-LotFqXmLQoMhfK3pv_Yh87W1w2OQ-ZqH4kpR5GWFO1D4KrGPUMxrYSpEkZcQiUWRPzQdaj8AyC03uA"
+      "news_token": "lVUMqnica1xTlFpYmlpcEp-SWJI4a_J5BgYGRm1-LotFqXmLQoOhfJXYRyh87fAYFL6scAcyX-tf8i9kvuahuFIU-em_9qHwD01HtU_hag2KfAtTIYQPAKZfP0g"
+    },
+    {
+      "query": "spacex",
+      "search_volume": 50000,
+      "increase": 500,
+      "categories": [
+        "business_and_finance",
+        "science"
+      ],
+      "news_token": "yU5hZHica1xTlFpYmlpcEp-SWJJ4h0F28nkGBgZGDZf4lYtS8xaFBkP42rwH3iHzNWvYpiHzVWXMzyPzNZymMiDz1fbEvUXma-0y_IXC_xX9A4Uv9NEPxT4Fvbko7lG7x4yifmaDJgr_dbg4Ml-9suUKirz99-Uo5k_9ugDFfD2B5yjyxTq9KPq5_2uh8A8mLUTh5yn_RuUf0kYJj4dn_6HwHZVkUMKPd-cuFPsTdoegqL_7ditK-GsfyEbxr2jWKwgfAIE9ryw"
     },
     {
       "query": "nvidia stock unusual market trend",
@@ -70,35 +89,34 @@
         "business_and_finance",
         "technology"
       ],
-      "news_token": "LU5B2nica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq0yZo1FqXmLQoOh_I41B5D52vKnHqHIB9avRpHXrr-PwhfMbYXwASCuKPg"
+      "news_token": "lI1hpXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq0yZo1FqXmLQoMhfM37PLbIfK2ONQdQ-N_3PUDhB9avRuZrC-a2ovC16-9D-ADgBS81"
     },
     {
-      "query": "costco tariff refunds lower prices",
+      "query": "nike stock",
       "search_volume": 2000,
-      "increase": 400,
-      "categories": [
-        "business_and_finance",
-        "shopping"
-      ],
-      "news_token": "QhIG4nica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq1ShaxFqXmLQoOh_Ohjmij8XzGHkfkaCZJHIXwAsoUdkg"
-    },
-    {
-      "query": "post office closed federal holidays",
-      "search_volume": 1000,
-      "increase": 400,
-      "categories": [
-        "hobbies_and_leisure"
-      ],
-      "news_token": "xXyy1nica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq2PKz4sSs1bFBoM4Wtryi1E5mvJnVmOIq8WbwHhAwDnxB21"
-    },
-    {
-      "query": "mendoza",
-      "search_volume": 5000,
       "increase": 300,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "0fcJO3ica1xTlFpYmlpcEp-SWJI4b_J5BgYGRi2p_rhFqcWLQoMhfG2Z1wdQ-bJ6yHwtpxVNKPJKyz6gqmdZi8KXnBeKov_0LBFU_T8zUOQTPL4j8zUfLTFDkb_0phqFvy2vFoW_rKgGwgcAe71XOA"
+      "news_token": "u-z4LXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRq2_4e8WpeYtCg2G8LU1ZQNQ-Hq9Sch8rUurqlH4KhVHUdQrJJ5C5mtkp0ejyPOcmQDhAwAPWzRX"
+    },
+    {
+      "query": "cruise ship",
+      "search_volume": 2000,
+      "increase": 300,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "HzHkJ3ica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZGbZU7xxel5i0KDYbwtY7Od0Hma9Z2L0fma6t8k0ZRvzuhFUVeevNLFPnbubko_CSNhSjqdbczosiXO-9CkWe8eQJF3mNVOIq8gj4fintfpfCjqH_4-Q0K_5mjNjJfNd9uAoQPACVkaP8"
+    },
+    {
+      "query": "post office closed federal holidays",
+      "search_volume": 2000,
+      "increase": 300,
+      "categories": [
+        "hobbies_and_leisure"
+      ],
+      "news_token": "xXyy1nica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq2PKz4sSs1bFBoM4Wtryi1E5mvJnVmOIq8WbwHhAwDnxB21"
     },
     {
       "query": "remodeling",
@@ -108,7 +126,7 @@
         "law_and_government",
         "business_and_finance"
       ],
-      "news_token": "rzkBd3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRm3Nd7mLUvMWhQZD-JrPXzsg89W3frGC8AEtAhkd"
+      "news_token": "qcOvmnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRm3Nd7mLUvMWhQZD-coz5yHzNZ-_dkDmq2_9YgXhAwDXMR7F"
     },
     {
       "query": "space x stock price",
@@ -117,17 +135,35 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "qZ9CLHica1xTlFpYmlpcEp-SWJI4b_J5BgYGRs0p2xYtSs1bFBoM5VcmPkPhF-v0IvO18pR_I_M1XOJXosjrT5FB4R9MWojC9_wUjMLfP1sQhf83SQ6Zr63lyoUiv_3FJhT-yRoHVPUmehA-AIEaVpc"
+      "news_token": "VSMnjHica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZGzWKd3kWpeYtCgyF8Lf0pMij8mQ2ayHzNiRunIvO19foKUfjCLhUofA3W-yh8SV4RFPMqE58h89Xuvt2KYn-e8m8U9YmS05H5Gi7xK1Hkp2xbhKKf-78WCr9YvBbFPbqfUPyruX3WFAgfAGiNbEQ"
     },
     {
       "query": "hubble exploding star photo",
-      "search_volume": 2000,
-      "increase": 100,
+      "search_volume": 5000,
+      "increase": 200,
       "categories": [
         "science",
         "business_and_finance"
       ],
       "news_token": "ok5IKXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRk2_k_yLUvMWhQYDAM6ADDI"
+    },
+    {
+      "query": "asts stock",
+      "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "mwp0GXica1xTlFpYmlpcEp-SWJI4d_J5BgYGRs0p2xYtSs1bFBoM4Wvr9RUi87X-JsmhyBuUeyHzNf-tPY3CD7dUQNEvc_wHCl_2bDsKf_WVlSj8kzUOKObNXt6GYr-WKxcKX99pNYQPAHLHUaw"
+    },
+    {
+      "query": "is christmas eve a federal holiday",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "Hv_jR3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRm1NuYWLUvMWhQZD-FpeJ5ch8zXdl3BD-AADmhc-"
     },
     {
       "query": "jim cramer stock picks",
@@ -136,7 +172,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "WvO74nica1xTlFpYmlpcEp-SWJI4d_J5BgYGRm2OxhmLUvMWhQZD-Fpirz8g87WVvI8j8zVl1SxR-WbzUPjhlgoo_H9rT6OYL3P8Bwpf9mw7Cn_1lZUo9rO9Wo4iX6Nuh8I_WeMA4QMAcspQ8g"
+      "news_token": "gi5Ounica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRm2OxhmLUvMWhQZD-Urex5H5mrJm81D5apYQPgCTKBu2"
     },
     {
       "query": "capital one cars.com acquisition",
@@ -146,16 +182,7 @@
         "business_and_finance",
         "autos_and_vehicles"
       ],
-      "news_token": "IobiMXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm3ZbTcXpeYtCg0GANHJDLo"
-    },
-    {
-      "query": "is christmas eve a federal holiday",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "other"
-      ],
-      "news_token": "kwWMf3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRm1NuYWLUvMWhQZD-Bp2H78i8zXdl3BD-AANExen"
+      "news_token": "oUlG73ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRm3ZbTcXpeYtCg2G8LXU1nRB-ADJdRJj"
     },
     {
       "query": "tqqq",
@@ -173,7 +200,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "LiLeh3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRm2NlT8WpeYtCg2G8LXmdWeh8HvP5yLztZV_PkXma4of0IPwAQNlJG0"
+      "news_token": "M3uVhXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRm2NlT8WpeYtCg2G8LX-hr9D4feez0XhF4vXIvM1xQ_oocg_aJ8G4QMAhtcqaw"
     },
     {
       "query": "detroit",
@@ -191,7 +218,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "_BT_qXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq32iY6LUvMWhQZD-Nqa__ch87Vcvu1G4Vvee47Cn_AjHMIHAANvJVM"
+      "news_token": "35x6JXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq32iY6LUvMWhQZD-Nqa__ch87Vcvu2G8AEhPhjc"
     },
     {
       "query": "be stock",
@@ -221,23 +248,13 @@
       "news_token": "X9pqxXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq1dZ3gXpeYtCg0GANJgDKA"
     },
     {
-      "query": "stock",
+      "query": "market",
       "search_volume": 2000,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "Po0Hk3ica1xTlFpYmlpcEp-SWJJ4h8F28nkGBgZGrWLx2kWpeYtCg6H8POXfyHxt5Z9PUeT3zxZEkdcRzkSRP9UwDZmv4RK_EpmvWZn4DEW__HpFFP0K16tQzVP5hKK_WKcXhV8vUorMV9t9ig1FP19GH4r86-fvUeSzXgeh8I-kbEfhzzT7gsI_55qGGj7rN6L4d85PGxR5zRIDFP1RzRtQ-GFv21H88_UVC4r89F-6KPzvFktR-B4Gjij6d7BdQJHPdxdD4X87wYqi_tV-EWS-uv1TJhT_TI5fiKLfdPU_FP_pdjWjyCdvuI1ifnueBqp7ylHiR5tJH9U9b697oIbvn3QUvspdNRS-xnctFD4z21wU-3b9iUAxX_46iv-0LlhMReF3rDmAzFf5ra2H6p4o1PRavV4bhd-8RQ6FX1NkhcKfvTYAhS-lyYMS3k1LP6K494jeQxT-xE2bkfnK0yZthfABdAFllA"
-    },
-    {
-      "query": "alaska airlines",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "business_and_finance",
-        "shopping"
-      ],
-      "news_token": "pOIFtHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRs2rL3kWpeYtCg2G8LU5-R4j87X2_bNFkRe79ReFr1O7EUX9Z29DFHmNqtkQPgAoxi-O"
+      "news_token": "8Owmj3ica1xTlFpYmlpcEp-SWJJ4h8Fy8nkGBgZGrWLx2kWpeYtCg6H8POXfKPwjKduR-dp6fYUo8n_D3yHzNSsTnyHzNVziV6LIF-v0oujfurEfhX_c9QoKP_nZPVT3bPuLwj-l8gnFfUpSXSjyLYdEkPlqu0-xochnvQ5C0a97ThhFvs1YGUW_fck_VPX3dFD8t1Z7NYr-sLftKOo1SwxQ5DNql6LwPQwcUfhPr3Oh8L-dYEUJ38nxC1Hs_9h7Cpmvbv-UCUV_geJn1PDdcBtFf3ueBop7DW5OQlGfX44SfpoTN21GCZ-jRiUo-jW-a6HwVe6qoeiXv47qvo41B1D4Fyymoqg_ovcQxf8H9r9AMV85ShGFz6SPEl5a1eu1UfjNW-RQzL9YqYIaPucUUPg1RVYo_NlrA1D01-0yQ5GX0uRBcW_T0o_IfOVpk7ZC-AA6ek_y"
     },
     {
       "query": "s&p 500 retirement wave risk",
@@ -255,7 +272,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "0EUhlnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq2Q9N-LUvMWhQZD-NqyTpdR-DLRJhA-ABPxFzw"
+      "news_token": "Le4ENHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq2Q9N-LUvMWhQZD-XP3hSPztWWiTVD4sk6Xkfnq_TqVED4Axi4iuQ"
     },
     {
       "query": "rare stock market events history",
@@ -267,14 +284,13 @@
       "news_token": "Nx9mqHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRjX7kn-LUvMWhQZD-FoPn2RD-ADQ4hM3"
     },
     {
-      "query": "amd stock outlook end 2027",
+      "query": "stay at home parent tax credit",
       "search_volume": 1000,
       "increase": 50,
       "categories": [
-        "business_and_finance",
-        "technology"
+        "law_and_government"
       ],
-      "news_token": "vfpS6Hica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRm0FvfOLUvMWhQZD-Fr1V7Yi8zW7qsxQ5M-5pkH4AMOxHcw"
+      "news_token": "dEsLGnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRm2J70yLUvMWhQYj8dMy4XytPOXfyHzNT6JGKPyDSyYj87VZ1BpQ9PvEzkJRf-bMehT59PN7IHwAItw6Wg"
     },
     {
       "query": "schd stock",
@@ -283,7 +299,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "A60BV3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq3_L40WpeYtCg2G8DVbfBtQ-BOd0pH5WjufdaDw7Q8oovC7b5dA-ABvJCpS"
+      "news_token": "CCgkXXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq3_L40WpeYtCg2G8DVbfBuQ-Vr2BxRR-DufdaCon-iUDuEDAPh_JCs"
     },
     {
       "query": "googl stock",
@@ -292,7 +308,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "Y36Imnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq3qfW8XpeYtCg2G8ts1-1D4e3h5kPmay5blQPgA1wkd5A"
+      "news_token": "9xaDWHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq3qfW8XpeYtCg2G8vfw8qDw2zX7UPjF4rXIfI3IzR0QPgDMIyMT"
     },
     {
       "query": "coin",
@@ -319,7 +335,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "wN0PB3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3NRyUWpeYtCg2G8vc7xkH4AMjnEkg"
+      "news_token": "7NTlpnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq39jnGLUvMWhQZD-ZuPSkD4AMXHEkg"
     },
     {
       "query": "what time does the stock market open",
@@ -329,15 +345,6 @@
         "business_and_finance"
       ],
       "news_token": "Q4_1xnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRo0bpucXpeYtCg2G8NWbPz1D5msu-H4YwgcAQ1kaMg"
-    },
-    {
-      "query": "lilly",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "uwIewXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRi2GkK2LUvMWhQZD-JpOBSzIfG3RGfLIfK3ceT4o_LA7cij8_2bPUfQznP-JzNc46fUMhb9m7XYIHwDmWzqR"
     }
   ]
 }
