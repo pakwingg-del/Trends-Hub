@@ -10,286 +10,190 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 30,
+      "keywords_count": 19,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-21 21:31:04"
+      "last_updated_hkt": "2026-12-22 21:31:06"
     }
   },
   "trending_seeds": [
     {
-      "query": "asiana airlines ceases flights",
-      "search_volume": 50000,
+      "query": "xbox outage",
+      "search_volume": 100000,
       "increase": 1000,
       "categories": [
-        "business_and_finance"
+        "technology",
+        "games"
       ],
-      "news_token": "1feCDXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi32stWLUvMWhQYDAM23DDU"
+      "news_token": "KkETE3ica1xTlFpYmlpcEp-SWJJ4h0F-8nkGBgZGbWfN_EWpeYtCgyF8zXNBish8rRRWIxT5-oA5yHxtxRmCKHxXkWBkvvrODw0o-j3cHVD4mX4XkflqK_O-osjv3n8Yma8RveIpin2qn_tR-Ez6fijuD3JRReFb5LSgqNdcvwiF77UkGUV9x2pDFHm9DeUo8u_WHEThSzzuRVFvvvkTCt_-Igpfq_DSRhT-7pXtKPyWpVuQ-ars0swo_L-nHVD1H_BB4c9ayw3hAwA8Gbjq"
     },
     {
-      "query": "spacex launch",
-      "search_volume": 10000,
-      "increase": 1000,
+      "query": "spacex starship flight 16 launch",
+      "search_volume": 5000,
+      "increase": 200,
       "categories": [
         "business_and_finance",
         "science"
       ],
-      "news_token": "GVSvd3ica1xTlFpYmlpcEp-SWJJ4h0Fq8nkGBgZGDZf4lYtS8xaFBkP4qjLm55H5Gk5TGZD5WrsMf6Hwf0X_QOELffRD5msq6M1F4duWayDz1Zcti0CRr2GbhmKe8HsWFP7rcHEU_ZUtV1Dcy7tzFwo_lHkviv6ZDZoofHs1FPepVMagyGtO_boAVf335SjylYnPUOTzlH-j8Ln_a6HwDyYtROF7fgpG5mvLHZoP4QMAJ92baw"
+      "news_token": "OGes5nica1xTlFpYmlpcEp-SWJI4b_J5BgYGRg2X-JWLUvMWhQZD-Koy5ueR-Vq7DH-h8PMOaaPylX8j8zUrE5-hyHP_10LmazudakThu06KROari2a9QnGP9oFsFPnFs9hQ7Kthm4bM13CaygDhAwAZBlW-"
     },
     {
-      "query": "seatac airport",
-      "search_volume": 100000,
-      "increase": 400,
-      "categories": [
-        "climate"
-      ],
-      "news_token": "b-D7mnica1xTlFpYmlpcEp-SWJJ4h8Fk8nkGBgZGbU6-x4tS8xaFBkP5fHfWIfM195TqI_O10o17UNTrSv5CkT_c8w5FXsvwBYq823QRFPP1hJlR1Cs_ZELha_6vR9GvLFyLKp9wHEVe6-VsFHmdJ2bIfI1aFjZU-Rk2KPofr7JH4TekBKC4t_EnL4p-ud9WKHztNQeQ-WoLjp5AsZ9DGCV8NVxbH6LYN3XiNBT7FAPtUORnXpyHGv7sF1D4kjy5KHyVmMUofFXu1yjmC-nfR-Fz5Fsi89V31nGguPfZw7Oo9ktNRPX_fk8U87yv16G4v_z8NRR-HXMfanxc4kTlWzxDMW-fIop_tB5xzERRL3vxAYr7H4jqoLj_1wUH1PT-wgLFvOVfn6HaL4SanpkPy0D4AFZ_K9I"
-    },
-    {
-      "query": "nvidia stock unusual market trend",
-      "search_volume": 10000,
-      "increase": 400,
-      "categories": [
-        "business_and_finance",
-        "technology"
-      ],
-      "news_token": "LU5B2nica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq0yZo1FqXmLQoOh_I41B5D52vKnHqHIB9avRpHXrr-PwhfMbYXwASCuKPg"
-    },
-    {
-      "query": "ukraine news",
-      "search_volume": 10000,
-      "increase": 400,
-      "categories": [
-        "other"
-      ],
-      "news_token": "olM2EXica1xTlFpYmlpcEp-SWJJ4h0F88nkGBgZGTZno94tS8xaFBkP42lpdCih8Xd3FKHzti89Q-PInryPzNY_1bEeR17gYhszXyo8OReGX-_9F5qslZc1C5mt0qTGhqD9YkYdivvg_cxT7ZVQOo6jXsZVH4U_T-4miX9ouHUU-5_Q0FHlJFXcUvkjXExT1mWF7UPj7TKeiqGdUL4TwAaTzh4w"
-    },
-    {
-      "query": "sony playstation",
-      "search_volume": 5000,
-      "increase": 400,
+      "query": "xbox.com/status",
+      "search_volume": 2000,
+      "increase": 200,
       "categories": [
         "games",
         "technology"
       ],
-      "news_token": "epep7nica1xTlFpYmlpcEp-SWJI4c_J5BgYGRq2e3rxFqXmLQoMhfG1OI0dkvlarczMKf_qqEhT-glv3UfTLds1Aka_VF0Xhn2fYjMzXWCwgAuEDAEAdORo"
+      "news_token": "04PMb3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRm1FD8FFqXmLQoMhfC2nkiYIHwCslREN"
     },
     {
-      "query": "taika waititi",
-      "search_volume": 5000,
-      "increase": 400,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "uw9GG3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm2NFNlFqXmLQoMByngLtw"
-    },
-    {
-      "query": "apple iphone lawsuit settlement",
+      "query": "kuwait",
       "search_volume": 2000,
-      "increase": 300,
+      "increase": 200,
       "categories": [
-        "technology"
+        "law_and_government"
       ],
-      "news_token": "l8yWoXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq3WFZ2LUvMWhQZD-BpXf-cg89W41ghC-AAvFBha"
+      "news_token": "OHni6Xica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRm3r1MeLUvMWhQZD-Srtbch8rWz5H8h8zWXbVJH56jN2b0Pmq-1OnY6iflH4bAgfAAluL98"
     },
     {
-      "query": "strait of hormuz",
-      "search_volume": 2000,
-      "increase": 300,
-      "categories": [
-        "other"
-      ],
-      "news_token": "gwez0Xica1xTlFpYmlpcEp-SWJI4c_J5BgYGRs1J2zYvSs1bFBoM4Wvty65F4Vft2IbCf7jvCAp_ldMuZL7mxVtXUPixh0KR-RoRdjEofKslyyF8AKpvPWo"
-    },
-    {
-      "query": "neuromancer apple tv",
-      "search_volume": 1000,
-      "increase": 300,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "x1xyInica1xTlFpYmlpcEp-SWJI4efJ5BgYGRm1WxlmLUvMWhQZD-Fr7v4Qh8zW0FQohfAD-FxcL"
-    },
-    {
-      "query": "iphone duo",
+      "query": "legend of zelda switch 2",
       "search_volume": 5000,
       "increase": 100,
       "categories": [
+        "games",
         "technology"
       ],
-      "news_token": "zxlHB3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRs2WbdyLshIXhQZD-FoFNtNR-OeXzUXhH_vyE5mvqbltNzJf49X-3yh8-VgJZL42U9YZFPl7QXUofPP_CyF8ABD2QkU"
+      "news_token": "ITxKVHica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRq3OzV2LUvMWhQZD-X_1nyHztf3-56PIS5U1oPAZ-jYg81Xzjxch89WUfT6iqH8ylR2F7_foADJfxTTBBZmvwZC-H8V8uTV3IHwArOpMRg"
     },
     {
-      "query": "free steam games december",
-      "search_volume": 5000,
+      "query": "russian ukraine war",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "6yfcxnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRm3nsuJFqXmLQoMhfK2_AptR-Jlhe5D5mn9lPVHkb4vtR5EvcFVG5mtL26WjqHfX0IHwAe0vMtU"
+    },
+    {
+      "query": "aion na january 2027 closure",
+      "search_volume": 2000,
       "increase": 100,
       "categories": [
         "games"
       ],
-      "news_token": "Asn4jXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq0LC4oWpeYtCg2G8g_Or0Dhv3aZBOEDADViGSI"
+      "news_token": "YyG9r3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm1dR6NFqXmLQoMByiALrg"
     },
     {
-      "query": "the pitt season 3 trailer",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "CBuj5Hica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq27m64sSs1bFBoM5U-b9R-F750aCOEDAEpMGTo"
-    },
-    {
-      "query": "power outage map",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "other"
-      ],
-      "news_token": "HtP0q3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq0Nks8XpeYtCg2G8LU5-R4j87UeccxE5mumJHyG8AHBQx3Y"
-    },
-    {
-      "query": "t mobile outage",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "coJ69Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm2hC3cWpeYtCg0GANJLDMw"
-    },
-    {
-      "query": "xfinity outage",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "other"
-      ],
-      "news_token": "PJilx3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq1D-e6LUvMWhQYDANFWDIU"
-    },
-    {
-      "query": "real housewives bozoma saint john",
+      "query": "ailee",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
         "entertainment"
       ],
-      "news_token": "-vb9dHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRm3mxX8XpeYtCg2G8DV2hKkj89Xuny-H8AEeLxif"
+      "news_token": "Zy_EbXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm2DEIVFqXmLQoMBylULsg"
     },
     {
-      "query": "samsung",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "X_iCVnica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZGbQGHnEWpeYtCgyF8LYHUdch8bcHeZBT5I_ItKPwm1T_IfM3fy76gyHMVnkUxj3HbYhS-0PZEFPVZbbYo5jkJW6Hw3fVtUNQ_tHqOwu9YvRWFH3dBBoW_kdEEwgcACPVgsA"
-    },
-    {
-      "query": "openai game development ai",
+      "query": "power outages puget sound",
       "search_volume": 1000,
       "increase": 100,
       "categories": [
         "other"
       ],
-      "news_token": "-XCmS3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq0Xn0MWpeYtCg0GANcnDTw"
+      "news_token": "Ocu_dHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm1OvseLUvMWhQYDAMwbDAg"
     },
     {
-      "query": "openai bsd conjecture",
-      "search_volume": 1000,
+      "query": "playstation physical games",
+      "search_volume": 200,
       "increase": 100,
       "categories": [
+        "games",
+        "technology"
+      ],
+      "news_token": "_urdYHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq2e3rxFqXmLQoMhfO3gQ_OQ-eJbPh5B5ms6fzeB8AHnth7y"
+    },
+    {
+      "query": "free 2023 ps5 exclusive game",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "games",
+        "technology"
+      ],
+      "news_token": "uidSYnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRk3PCe2LUvMWhQZD-FqxcXsgfADDfBIw"
+    },
+    {
+      "query": "bill gates",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "technology",
         "science"
       ],
-      "news_token": "LHBWY3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRk1-5tOLUvMWhQYDAMs9C-k"
+      "news_token": "ems8enica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRm038UuLUvMWhQZD-Fo_kmRQ-F-9g1D4XVtWIPM1W3L3Q_gAzbskDg"
     },
     {
-      "query": "summer house trailer",
+      "query": "verizon outage",
       "search_volume": 1000,
       "increase": 75,
       "categories": [
-        "entertainment"
-      ],
-      "news_token": "0Kg-4Hica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRm2NqsBFqXmLQoOhfJ3wZch8javyVch8tQPVk5H5mg6v1SF8AKAVIuY"
-    },
-    {
-      "query": "alaska airlines",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "business_and_finance",
-        "shopping"
-      ],
-      "news_token": "pOIFtHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRs2rL3kWpeYtCg2G8LU5-R4j87X2_bNFkRe79ReFr1O7EUX9Z29DFHmNqtkQPgAoxi-O"
-    },
-    {
-      "query": "amd stock outlook end 2027",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "business_and_finance",
         "technology"
       ],
-      "news_token": "vfpS6Hica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRm0FvfOLUvMWhQZD-Fr1V7Yi8zW7qsxQ5M-5pkH4AMOxHcw"
+      "news_token": "COsmQXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi05PZdFqXmLQoMByXULnQ"
     },
     {
-      "query": "angel studios",
+      "query": "judge orders detainee freed seattle",
       "search_volume": 1000,
-      "increase": 50,
+      "increase": 75,
       "categories": [
-        "entertainment"
+        "law_and_government"
       ],
-      "news_token": "4w7THHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRg3nAtFFqXmLQoMhfK27L7sgfAC9CBJw"
+      "news_token": "vc8fEXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq1i3QeLUvMWhQYDANCuDI0"
     },
     {
-      "query": "kimberly williams-paisley",
+      "query": "knights of the old republic leak",
       "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "qxfu5Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm1Vr-hFqXmLQoMByz8L2A"
-    },
-    {
-      "query": "jon favreau",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "8dkBpXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs1H9mGLUvMWhQYDANFVDIM"
-    },
-    {
-      "query": "pge power outage",
-      "search_volume": 500,
       "increase": 50,
       "categories": [
         "other"
       ],
-      "news_token": "Mv3V33ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq3tylcXpeYtCg0GANJ1DLw"
+      "news_token": "fZ8B8nica1xTlFpYmlpcEp-SWJI4afJ5BgYGRk2HsOeLUvMWhQZD-FqPApkhfADFARIM"
     },
     {
-      "query": "google search",
+      "query": "nvidia news",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "j2UHFnica1xTlFpYmlpcEp-SWJI4f_J5BgYGRm3N9RGLUvMWhQZD-FplzBoo_NlrtqPwpdMMUPh3ep-j6u_fiszXPKL3EEV-wZEMFP63kB0o6u_z2CLzNXxyclHkxVw_I_O1Q2akIfPVdp9iQ9GfpeUN4QMA-aRcvA"
+    },
+    {
+      "query": "sony ps5 tariff refund ruling",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "technology",
+        "games"
+      ],
+      "news_token": "DxQVRXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm1OI8dFqXmLQoMByM0Lig"
+    },
+    {
+      "query": "artificial intelligence financial institution hacks",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "rFTn43ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRm2R-08WpeYtCg2G8LXm-F9E4T8zvoTM1_TX_IUiLzbfF0V-Xok8irxmrg2KfAzHMQgfAFHWNEU"
+    },
+    {
+      "query": "app",
       "search_volume": 100,
       "increase": 50,
       "categories": [
         "technology"
       ],
-      "news_token": "tSRXvHica1xTlFpYmlpcEp-SWJI4d_J5BgYGRi3fSbmLUvMWhQZD-JoNnEXIfG0Jp1JkvtZB5gYU9c1321Dki6czo-iXjVJFUW_VpYWi_rFONzJfPXpKHTJf5f3L2SjysVPXIfPVLlXGQ_gAzdVQMw"
-    },
-    {
-      "query": "iphone 15",
-      "search_volume": 100,
-      "increase": 50,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "ehGRzXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRm35NO5FWYmLQoMhfK3WFZ0QPgCyHxGR"
-    },
-    {
-      "query": "doomsday explained",
-      "search_volume": 100,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "NaaEMnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRq3qdX2LUvMWhQZD-etEApD5mvXtNsh8bXHnWyjyjm53UORZW06gmPfusxkKf6vxCggfAO72NMI"
+      "news_token": "mcz-s3ica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZGbd27oYtS8xaFBkP5AR8nIfM1a-q5UOQD185H4Xsp8qDwtf98RuGLaV9H5mtNmSGKwq9NXYzCr_lRjKLfwyAIRT40vAbVPX91Ufn1-ih837_TUfwzpZMXhf9ckQ_F_DsLNJD5Gm6iT1H4Un8qUfiWFs8gfACEM33f"
     }
   ]
 }
