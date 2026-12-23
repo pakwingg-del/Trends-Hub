@@ -10,58 +10,76 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 26,
+      "keywords_count": 29,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-22 21:31:00"
+      "last_updated_hkt": "2026-12-23 00:31:15"
     }
   },
   "trending_seeds": [
     {
-      "query": "mark cuban",
-      "search_volume": 10000,
+      "query": "impuesto",
+      "search_volume": 2000,
       "increase": 500,
+      "categories": [
+        "law_and_government",
+        "business_and_finance"
+      ],
+      "news_token": "Io2e4Xica1xTlFpYmlpcEp-SWJI4efJ5BgYGRm3N_sxFqcWLQoOhfL8bzih8ES1-CB8AAXwWkA"
+    },
+    {
+      "query": "twitter down",
+      "search_volume": 2000,
+      "increase": 500,
+      "categories": [
+        "other"
+      ],
+      "news_token": "d203anica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq2Ph04uKilaFBoMANl-DZw"
+    },
+    {
+      "query": "costco kirkland signature product changes",
+      "search_volume": 10000,
+      "increase": 400,
+      "categories": [
+        "business_and_finance",
+        "shopping"
+      ],
+      "news_token": "YXTt6Xica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq1ShaxFqXmLQoMhfO2IGd7IfK1XoZko_KIZz1HUu7XHQfgAsxkjQQ"
+    },
+    {
+      "query": "japan",
+      "search_volume": 5000,
+      "increase": 400,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "ghr43Hica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRm0dDeFFqXmLQoOhfMtXbMh8rZaYWhR5ryXlKHyjzpUo6nWbVkH4ALk6J6E"
+      "news_token": "1ksw9Hica1xTlFpYmlpcEp-SWJI4c_J5BgYGRi39kJ2LUvMWhQZD-Ye4lyLzNUOvrEPma0fyi6PwXeMdUPSX9W9F4U-L50bh38mxQNEfynoCwgcAF6M4uw"
     },
     {
       "query": "bank",
       "search_volume": 1000,
       "increase": 400,
       "categories": [
-        "business_and_finance"
+        "other"
       ],
-      "news_token": "h3_gXnica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZGrWfGlxal5i0KDYby5_hfROZrziuRR5EXm--LzNf2yjuJIv_odzGKvLTdUhT52qsKKPx3FgYo6jXlAlDNlzuHwtdZH46i_6lIC4p88MZFKPwAllso6hdofkGRV208i6qeiQFFPcsnVP8GT-RE4fsxiED4ACTwfDw"
+      "news_token": "IJ0p5Xica1xTlFpYmlpcEp-SWJJ4h0Fk8nkGBgZGLbH5votS8xaFBkP5z4wvIfO1A6xeoPC98k6i8EPjOpH5mvNK5FHMe_S7GIV_xPQaiv4w_Sso8rVXFVDtkzuHwtdZH47qPiYGVD7LLRS-x7pJKHw9gbMo_HCvwyh81UYUeU3te93IfI3VHVDzAIKiePo"
     },
     {
       "query": "social security",
-      "search_volume": 50000,
+      "search_volume": 100000,
       "increase": 200,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "hoT_4nica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRm055i2LUvMWhQZD-FpJtlOQ-drigg9Q5P-E3kKRl37UCeEDAJMiIwU"
+      "news_token": "3AkgGHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRm055i2LUvMWhQZD-FpJtlOQ-Zp3tBKQ-dpuv2NR-BrVV1D44oIPUPhaRVdRzH_RClUPAKr1NGk"
     },
     {
-      "query": "togo",
+      "query": "stock market",
       "search_volume": 5000,
       "increase": 200,
       "categories": [
-        "law_and_government",
         "business_and_finance"
       ],
-      "news_token": "RFBTinica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRm27WzcWpRUtCg2G8DXztNyR-Vpl6mEo_M0PtqLww-c_QOF3Wx1D4V9dfA6Zr2249QOEDwBY7DbY"
-    },
-    {
-      "query": "spacex starship flight 16 launch",
-      "search_volume": 5000,
-      "increase": 200,
-      "categories": [
-        "business_and_finance",
-        "science"
-      ],
-      "news_token": "OGes5nica1xTlFpYmlpcEp-SWJI4b_J5BgYGRg2X-JWLUvMWhQZD-Koy5ueR-Vq7DH-h8PMOaaPylX8j8zUrE5-hyHP_10LmazudakThu06KROari2a9QnGP9oFsFPnFs9hQ7Kthm4bM13CaygDhAwAZBlW-"
+      "news_token": "5cpNInica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZGzSN6Dxel5i0KDYbyi3V6kfla-QY2yHxtPUY7FPnr__hQ5PUbElH44UdMUPiu7-6j6J_x_x4yX82-5B-Kepspf1HcVy9SiszX4GCXQuarL1m3HEU_R-MMFPnmT89Q7M84exOFH_IdxXytYvFaFPNC2p1Q5Ks_PoHwAWLggMs"
     },
     {
       "query": "robert downey jr",
@@ -73,23 +91,13 @@
       "news_token": "6hj1f3ica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZGrXT5LYtS8xaFBkP42hz8H5H5mo5ud1DkbZ6yovBNroUh87WKbxegyPN6OKLId9-NQzH_kT2Kfk3xA3oo-s3-RqDwBa6qIPM1pMNeoeh_f2Q7Ct-ypRJF_UX16RA-ABLmYbg"
     },
     {
-      "query": "stock market",
+      "query": "corey lewandowski",
       "search_volume": 2000,
       "increase": 200,
       "categories": [
-        "business_and_finance"
+        "law_and_government"
       ],
-      "news_token": "NmHz5nica1xTlFpYmlpcEp-SWJJ4h0Fk8nkGBgZGzSN6Dxel5i0KDYbwtfUY7ZD5WsXitSj8BUcyUPhl_VtR9Guuj0CRv9P7HFU9swYyX9Nd3waF_zlFCMU8m4ZZKPwQDXcUvnPcPFT1U_6i8L3sK1Hsj_j7EsW-epFSZL76knXLkfkaHOxSKOZxNM6A8AE123bI"
-    },
-    {
-      "query": "stock market futures",
-      "search_volume": 1000,
-      "increase": 200,
-      "categories": [
-        "law_and_government",
-        "business_and_finance"
-      ],
-      "news_token": "oFDmwnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRm09RrtFqXmLQoMhfK1i8VpkvuYRvYfIfO2QdicU9dUfn0D4AHoFIvY"
+      "news_token": "OR2zGHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu3gjfGLUvMWhQZD-FprbldB-ADJCxK_"
     },
     {
       "query": "hims",
@@ -101,41 +109,52 @@
       "news_token": "K7sCvHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRs1m6UOLUvMWhQZD-U4FLMh8bUnuLggfAPuPFmo"
     },
     {
-      "query": "corey lewandowski",
-      "search_volume": 1000,
-      "increase": 200,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "cM6adnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu3gjfGLUvMWhQZD-Fprblch8zUic3WQ-Zqza2-j8A9czITwAeStJIE"
-    },
-    {
-      "query": "robinhood",
-      "search_volume": 2000,
+      "query": "togo",
+      "search_volume": 5000,
       "increase": 100,
       "categories": [
+        "law_and_government",
         "business_and_finance"
       ],
-      "news_token": "Wu0I43ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRq085d-LUlIXhQZD-bt-PkTh190TQuZrB1ofR5EvLmtGkXcW0EORVxOYh8Kf9z8RhQ-yPzUPod9esx-Zr3byfw6EDwC13UYV"
+      "news_token": "RFBTinica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRm27WzcWpRUtCg2G8DXztNyR-Vpl6mEo_M0PtqLww-c_QOF3Wx1D4V9dfA6Zr2249QOEDwBY7DbY"
     },
     {
-      "query": "moon",
-      "search_volume": 1000,
+      "query": "spcx",
+      "search_volume": 5000,
       "increase": 100,
       "categories": [
         "business_and_finance",
         "science"
       ],
-      "news_token": "yNulU3ica1xTlFpYmlpcEp-SWJI4d_J5BgYGRq1ptxsWpeYtCg2G8DWC2XOR-dr681mQ-VpXBZxR5D3ePkLh6-TcR-Zrnn-0FUX_u32iKOo16vRR5Ldootin4bdZDpmvbpjRj2L--qajED4A1vZQ_g"
+      "news_token": "LBlV8Hica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRg2X-JWLUvMWhQZD-Koy5ueR-Vq7DH-h8Ln_ayHztSO2hKHI5x3SRuUr_0bhy_3bjqLf6VQjMl9dNOsVMl-zhm0aMl_DaSoDhA8A85ZK2Q"
     },
     {
-      "query": "oppenheimer",
-      "search_volume": 500,
+      "query": "robinhood",
+      "search_volume": 1000,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "r3_3b3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq0rGrWLUvMWhQZD-BpJZzKR-Vo-lrkQPgAXZRen"
+      "news_token": "xygUQ3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu1wzqpFKamLQoMhfC01gXnIfO2Qzzko_EDr4yjq6-4JofB3_XyIwi8ua0bR7yyghyI_738ihA8AEq45wA"
+    },
+    {
+      "query": "nasdaq composite",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "Tfm0dHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRq2y_q2LUvMWhQZD-JpH9B6i8MWyNiHztX3WdSHztbasSkRRX8v1B0W--uMTFPlb--IgfABzPjbw"
+    },
+    {
+      "query": "vuelo",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "business_and_finance",
+        "science"
+      ],
+      "news_token": "4kVC43ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRq3NKmsWpRYvCg2G8DWsP79A5mubSzai8D11TVD4-hlLkflaO91Q1YcpFaDITzpRh8L3ZpREsT_xWwOEDwD-mz7A"
     },
     {
       "query": "gen x",
@@ -153,7 +172,17 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "LcuyZHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRu3APf6LUvMWhQZD-FoPLu9C4fvEpaLwm56mI_PVrhV-QuZrrPnVAeEDAIKPK5Y"
+      "news_token": "oBbFI3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu3APf6LUvMWhQZD-FoPLu9C4fvEpaLwm56mI_PVrhV-QuZrrPnVgSL_4pgjhA8AbeQxzg"
+    },
+    {
+      "query": "ibuprofen",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "business_and_finance",
+        "health"
+      ],
+      "news_token": "r2UBinica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu0QKdlFKamLQoMhfK2PJ7Yj87WDn8gj89Wbeg9C-AC1mh3s"
     },
     {
       "query": "widows bay",
@@ -162,7 +191,17 @@
       "categories": [
         "entertainment"
       ],
-      "news_token": "JX40-Hica1xTlFpYmlpcEp-SWJI4c_J5BgYGRs0J-rGLUvMWhQZD-NrmfCbIfK2c7a0o8nKPPqPwvZxmoKhXMy9D5su_kexGUa_fsAKZrx6uEAjhAwDrDDhA"
+      "news_token": "OTqs73ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRs0J-rGLUvMWhQZD-NpeTjOQ-Vo521tR-GrmZSjqzflMkPnybyS7kfnq4QqBKOrlHn2G8AFt1TKb"
+    },
+    {
+      "query": "moon",
+      "search_volume": 2000,
+      "increase": 75,
+      "categories": [
+        "business_and_finance",
+        "science"
+      ],
+      "news_token": "XvyYI3ica1xTlFpYmlpcEp-SWJI4f_J5BgYGRq1ptxsWpeYtCg2G8DWC2XOR-dr681mQ-VoPjqDIa10VcEZR7_H2EQpfJ-c-Ml_z_KOtKPIadfoo5m3RRLXv95V-FP67faIo7vXbLIfMVzfMQFGvub7pKIQPAD9jXgc"
     },
     {
       "query": "hugging face",
@@ -171,7 +210,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "78Mrinica1xTlFpYmlpcEp-SWJI4efJ5BgYGRi3pNINFqXmLQoMhfO2g-XuR-VphXNMhfAD5xBb-"
+      "news_token": "I6_hMHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRi3pNINFqXmLQoMhfO2Iq54o_KD5e5H5WmFc0yF8AJusHMI"
     },
     {
       "query": "len blavatnik",
@@ -189,16 +228,25 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "3eNbCXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq0om5BFqXmLQoOh_G8hO5D52u7zklDkv7zhQuZrHtF7COEDAM7vJDE"
+      "news_token": "m1NPc3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq0om5BFqXmLQoOh_G8hO5D52u7zklDkvTnOosgHr58N4QMAuMwjMw"
     },
     {
       "query": "stay at home parent pay",
-      "search_volume": 10000,
+      "search_volume": 2000,
       "increase": 50,
       "categories": [
         "law_and_government"
       ],
-      "news_token": "3LgoLHica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZGbYnvTItS8xaFBkP5-vkqKHzmid9Q-Fq3PqDwA61_oPCDlOyQ-VrvZiagyHtM7UfhGzP5oKjXib-NIu-WVofCl368FEX90fnzUPjanKjqJW_PR-HzFZWhunf-YxS-Uy2a-67sReEHb7BD1X9IH8IHAObXfaM"
+      "news_token": "TCTem3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm2J70yLUvMWhQYDAM3DDB8"
+    },
+    {
+      "query": "how to get spacex shares for kids",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "U3seJ3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq085d-LUvMWhQZD-Nr2mv3IfLWT_3OQ-ZqJktNR5O--3YrMV21doQ_hAwBKxSok"
     },
     {
       "query": "jarrod agen",
@@ -211,22 +259,13 @@
       "news_token": "85ph7nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2ADWGLUvMWhQYDAM_PDGQ"
     },
     {
-      "query": "nvidia news",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "j2UHFnica1xTlFpYmlpcEp-SWJI4f_J5BgYGRm3N9RGLUvMWhQZD-FplzBoo_NlrtqPwpdMMUPh3ep-j6u_fiszXPKL3EEV-wZEMFP63kB0o6u_z2CLzNXxyclHkxVw_I_O1Q2akIfPVdp9iQ9GfpeUN4QMA-aRcvA"
-    },
-    {
       "query": "rare stock market warning signal",
       "search_volume": 200,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "E4cJPHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRjX7kn-LUvMWhQZD-FrX__Eh8zXFX8Yg87VdznxH4et2NaPwfQTvoJiXvOE2Cl8yXg_CBwBqfjUk"
+      "news_token": "A9s9hnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq3r__gWpeYtCg2G8NXsS_4h8zXFX8Yg87Uk4_WQ-do-gndQ-C5nvkP4AEKWKWE"
     },
     {
       "query": "cars.com",
@@ -246,15 +285,6 @@
         "business_and_finance"
       ],
       "news_token": "jRJGT3ica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRm3rPVMWpeYtCg2G8DXdSqWR-dq-KxagyPtqfETma8l11qGodxJC4Wst5BdGkXc30kXhewh1ofAdn89G4esJhqPw7bxuQ_gA1CpHvg"
-    },
-    {
-      "query": "is",
-      "search_volume": 100,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "NkzkjHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRq2tTacXpeYtCg2G8mdscEPma3PetELma-7r-o6invV2GIp6jZprKHyfZlYU_T6XH0L4AGQaNZg"
     }
   ]
 }
