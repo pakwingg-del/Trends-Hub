@@ -10,30 +10,38 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 23,
+      "keywords_count": 24,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-23 03:31:14"
+      "last_updated_hkt": "2026-12-23 06:31:05"
     }
   },
   "trending_seeds": [
     {
-      "query": "impuesto",
-      "search_volume": 2000,
-      "increase": 500,
+      "query": "japan",
+      "search_volume": 10000,
+      "increase": 400,
       "categories": [
-        "law_and_government",
         "business_and_finance"
       ],
-      "news_token": "KOu9u3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRm2_G86LUosXhQZD-SJa_BA-ALxnERw"
+      "news_token": "-WgSdnica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRi1Bl6OLUvMWhQZD-JqhV9Yh87WjnpSi8BN19iHztQ5xL0WRlxB6iyIfffgFCr-sfyuK-tgvoSjyZxzvo_Dv5Fig8JuqWyF8AHOCTSs"
     },
     {
       "query": "bank",
       "search_volume": 1000,
       "increase": 400,
       "categories": [
-        "other"
+        "law_and_government"
       ],
-      "news_token": "3tFNZHica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZGLbH5votS8xaFBkP5Ed58KPxnxpeQ-dqhcZ0o_ACrFyh8r7yTKHwj4Q0ofJ314Sj8mGtrUOw7YnoNRT5M_woKP0opG0W9b-IbFL6Nx0xU9zExIPM1te91Q_gADkBgYg"
+      "news_token": "SseSk3ica1xTlFpYmlpcEp-SWJI4f_J5BgYGRq0Ib75FqXmLQoOh_COm15D52mH6V1DkbTxmosh7yZ1Dka-9qoDCf2Z8CUW9zvpwFPnSh-4o8glzc1D58VNR-HFtMqj8kjko_ACWWyh8j3WTIHwAH0lbhQ"
+    },
+    {
+      "query": "social security",
+      "search_volume": 200000,
+      "increase": 300,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "3AkgGHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRm055i2LUvMWhQZD-FpJtlOQ-Zp3tBKQ-dpuv2NR-BrVV1D44oIPUPhaRVdRzH_RClUPAKr1NGk"
     },
     {
       "query": "costco kirkland signature product changes",
@@ -46,22 +54,13 @@
       "news_token": "lDuNInica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq1ShaxFqXmLQoOh_Fehmch8bbf2OBR-xAxvCB8Aq3cdAw"
     },
     {
-      "query": "social security",
-      "search_volume": 100000,
+      "query": "stock market",
+      "search_volume": 5000,
       "increase": 200,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "3AkgGHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRm055i2LUvMWhQZD-FpJtlOQ-Zp3tBKQ-dpuv2NR-BrVV1D44oIPUPhaRVdRzH_RClUPAKr1NGk"
-    },
-    {
-      "query": "stock market futures",
-      "search_volume": 1000,
-      "increase": 200,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "s7UrKnica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq2MszcXpeYtCg2G8LVjXl5F4Ucvc0Dh6zHaIfO1isVrUfgh30tR-NUfn0D4ACKYL8s"
+      "news_token": "GL-ho3ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRq2MszcXpeYtCg2G8sv6t6LwV0nvQeZrMrMko8jzFM1E5mvrMdqh8GNeXkVR_zK7EoVfLF6Lwg_5XorCr_74BMIHAG1hRkU"
     },
     {
       "query": "togo",
@@ -81,7 +80,7 @@
         "business_and_finance",
         "science"
       ],
-      "news_token": "wLHR_Xica1xTlFpYmlpcEp-SWJI4b_J5BgYGRg2X-JWLUvMWhQZD-Koy5ueR-doRW8KQ-Vp5h7RR-B_cuVHllX-j6Hc61YjMVxfNeoWiPuGMLIr92geyUdQvnsWGzNfQk0MxT7OGbRqKvNNUBggfAHx8VG4"
+      "news_token": "AiFgwXica1xTlFpYmlpcEp-SWJI4e_J5BgYGRg2X-JWLUvMWhQZD-FoJZ2SR-aoy5udR5HcZ_kLma0dsCUPhx7y8iqI-T_k3irzTqUZkvrpo1itkvmYN2zRkvobTVAYIHwCVakWO"
     },
     {
       "query": "corey lewandowski",
@@ -99,16 +98,16 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "SiwpYXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu1wzqpFKamLQoMhfK26e0Io_Hn_E5H52p7zxFD4zgJ6KPxA6-Mo_JDPOSjmqQnMQ-EXlzWj8Hf9fAjhAwCa2D8B"
+      "news_token": "99QZtHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu1wzqpFKamLQoMhfC01gXnIfO2Qzzko8rt-PkSRjz3gg8rf5ITCD7Q-jqK_uKwZRd5ZQA_CBwA-9TkQ"
     },
     {
-      "query": "gen x",
-      "search_volume": 200,
+      "query": "nasdaq composite",
+      "search_volume": 1000,
       "increase": 100,
       "categories": [
-        "business_and_finance"
+        "other"
       ],
-      "news_token": "APJw7Xica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq3NX7QWpeYtCg2G8LWdtViQ-VqTv1ih8J-b3UHma-YyKaPIv0s7iSK_SewahA8A5VsvIw"
+      "news_token": "4fwdOnica1xTlFpYmlpcEp-SWJI4e_J5BgYGRq2y_q2LUvMWhQZD-VtWJaLws_YcReZrimVtQuZr-6zrQuZrCHy_i6J_fdkjFP21XH9Q5Ks_PkHRL7hJCUX9rX1xED4AgWhIvA"
     },
     {
       "query": "jay clayton",
@@ -136,26 +135,25 @@
       "categories": [
         "entertainment"
       ],
-      "news_token": "7PqfoHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRs0J-rGLUvMWhQZD-NpeTjOQ-Vpq5mUo_JztrSjqzflMkPnybyS7UeT1G1Yg89XDFQJR5OUefYbwAbYMOEA"
+      "news_token": "ne5B3Hica1xTlFpYmlpcEp-SWJI4c_J5BgYGRs0J-rGLUvMWhQZD-Fpq5mXIfG0vpxko8jnbW1HkzflMkPnybyS7UeT1G1Yg89XDFQJR5OUefYbwAbDsOEA"
     },
     {
-      "query": "moon",
+      "query": "snap",
       "search_volume": 2000,
       "increase": 75,
       "categories": [
-        "business_and_finance",
-        "science"
+        "business_and_finance"
       ],
-      "news_token": "gJq-vnica1xTlFpYmlpcEp-SWJI4b_J5BgYGRq1ptxsWpeYtCg2G8DWC2XOR-dr681mQ-VpXBZxR-A-OoKrXybmPzNc8_2grivqZTOEo6jXq9FHkt2ii2rdMOw3FfX6b5ZD56oYZ_Sj2rW86CuEDALJuVaw"
+      "news_token": "b5u7IHica1xTlFpYmlpcEp-SWJI4f_J5BgYGRm3W6OOLUvMWhQZD-Fpl_VtR-Kf-PUHhq32VQ-ZrczzJQeU_ZULhM9SKIPM1Z4evRJFnXyaAYn68z38Uec_52ijyRZwo5mnV1-xAMf_zhPnIfPWlOm0QPgCHv1uy"
     },
     {
       "query": "spcx stock price",
       "search_volume": 500,
       "increase": 75,
       "categories": [
-        "other"
+        "business_and_finance"
       ],
-      "news_token": "JBBx93ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq085d-LUvMWhQbD-Ie0kfkaLvErkfnaEVvCkPlqJ__nIPM1EyWnQ_gAN8UpYg"
+      "news_token": "RBWS-nica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu1IBfdFqXmLQoMhfK085d_IfO3YudtQ-BFbwpD5Gi7xKyF8AKbsIuw"
     },
     {
       "query": "hugging face",
@@ -185,6 +183,16 @@
       "news_token": "EukT6Xica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq0om5BFqXmLQoOh_G8hO5D52u7zklD4MS-vovCD18-G8AHQXyQu"
     },
     {
+      "query": "new irs retirement bill",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "law_and_government",
+        "business_and_finance"
+      ],
+      "news_token": "C3E3pnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRk2JpMeLUvMWhQYDAM8uDGk"
+    },
+    {
       "query": "jarrod agen",
       "search_volume": 500,
       "increase": 50,
@@ -201,7 +209,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "IqjvPHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRm2fI6KLUvMWhQbD-IJ3kPla1__xIfPV7Ev-IfM1xV_GoOh3OfMdRb9kvB6EDwDwni7U"
+      "news_token": "ls5wgHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRu3YR4sXpeYtCg2G8n2OiCLzNcVfxqDKC95B4buc-Y7CT7i7DMIHAEWyKhg"
     },
     {
       "query": "artificial intelligence financial institution hacks",
@@ -210,7 +218,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "z-4wFHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq1nxpcWpeYtCg2G8sXm-6Lwg2a9QOFr5tqg8Of4X4TwAdgwI5A"
+      "news_token": "sV0GuHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq1nxpcWpeYtCg2G8LUTOvSR-VpBs14g8zXnlcijyGvm2qDwxeb7QvgAOwMoaQ"
     },
     {
       "query": "cars.com",
