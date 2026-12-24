@@ -10,194 +10,261 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 20,
+      "keywords_count": 27,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-23 21:31:17"
+      "last_updated_hkt": "2026-12-24 21:31:07"
     }
   },
   "trending_seeds": [
     {
-      "query": "colossal biosciences dire wolf project",
+      "query": "finnish air force",
+      "search_volume": 50000,
+      "increase": 700,
+      "categories": [
+        "law_and_government",
+        "business_and_finance"
+      ],
+      "news_token": "G1FT9nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2c1y8WpeYtCg0GANahDU0"
+    },
+    {
+      "query": "aircraft lavatory",
       "search_volume": 10000,
-      "increase": 800,
+      "increase": 500,
       "categories": [
         "other"
       ],
-      "news_token": "cnXF_3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq3EqxGLUvMWhQZD-Nq1dU3IfE2XjZ3IfI0AzwIIHwDJNR2E"
+      "news_token": "bQqhDHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRq2D2_gWpeYtCg2G8LXnBdag8Cv3KKLwQ_P6UPj1UhdR-F3356Dw5069i8KfKRMB4QMAJqo1UQ"
     },
     {
-      "query": "alisha wainwright",
-      "search_volume": 20000,
-      "increase": 600,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "-j3flHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2YeXyLUvMWhQYDAM2zDBY"
-    },
-    {
-      "query": "centerpoint outage",
-      "search_volume": 2000,
-      "increase": 300,
+      "query": "superintelligence",
+      "search_volume": 5000,
+      "increase": 500,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "Y02WEXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq1DPAyLUvMWhQYDAMxNC9s"
+      "news_token": "EAeDFnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu2mrQWLUvMWhQZD-VU7GpH5Wun_F6PIz9zVjyIfWsqNws95aI-ivm2ZOwq_PjQNwgcAeUU1gA"
     },
     {
-      "query": "happy festivus",
-      "search_volume": 10000,
-      "increase": 200,
+      "query": "spotify outage",
+      "search_volume": 200,
+      "increase": 400,
       "categories": [
         "other"
       ],
-      "news_token": "8iKpNnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRi2taUcWpeYtCg2G8LULLMtR-PomkSh8TWd1FH7sw2xkvuaiNDNkvno4VwiK_OI1wSh8zRAoHwC8pDd0"
+      "news_token": "DGXUw3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRs2CzbmLUvMWhQYDANGUDJw"
     },
     {
-      "query": "apple security flaw",
-      "search_volume": 5000,
+      "query": "king movie review",
+      "search_volume": 10000,
       "increase": 200,
       "categories": [
-        "technology"
+        "entertainment"
       ],
-      "news_token": "o_k8bXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRm2P63WLUvMWhQZD-bpnpJH5WqtyPCF8ABSrF7k"
+      "news_token": "h8qyB3ica1xTlFpYmlpcEp-SWJJ4h0Fi8nkGBgZG7Tqrp4tS8xaFBkP4Gkc3myHzNUuNWZH52q1XU1H5yv4ofP11L1D4xaUKKPySK5NQ-IVzu1HsOyK1HUW-4WMAiryGOCOKfHLsAmS-1jqtaSjyvGlLUeQvlb5Hke9pvYvCLxO-jBIeWdn1KPa_fI1ivsbEJQtR5Fd91EDmq5lt6ULmq__6oAzhAwBJx5MA"
+    },
+    {
+      "query": "paige spiranac",
+      "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "4ww003ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq3qMo1FqXmLQoMhfM2JmhOR-dpdp34h87X8Jj-B8AHAzx5r"
     },
     {
       "query": "power outage near me",
-      "search_volume": 200,
+      "search_volume": 1000,
       "increase": 200,
       "categories": [
-        "climate"
+        "other"
       ],
-      "news_token": "Xw6BGHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq0e2w2LUvMWhQZD-Yd4GCB8AMHhEaE"
+      "news_token": "FseZH3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq0_c0MXpeYtCg0GANUyDPs"
     },
     {
-      "query": "craig melvin",
-      "search_volume": 5000,
+      "query": "rdu airport",
+      "search_volume": 10000,
       "increase": 100,
       "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "z2a9QHica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZG7WaLmYtS8xaFBkP5M7h-IfO15givRZFflPoQRX5y7XYU-cbgzyj8KdVNKOo3SD5Hka--FI2qXt8H1T0zjFH4nHyPkfnqD0R1UORnXjVF4WuHaaPY_-fQNQgfAPtvY_8"
+    },
+    {
+      "query": "princess lilibet new hair clip",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "law_and_government",
         "entertainment"
       ],
-      "news_token": "KHbUDnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRu3A1c8XpeYtCg2G8pXSlJH5Wvvvl6HIGwu6ofClvl5C4ftZlkD4ACaqKJs"
+      "news_token": "duV47nica1xTlFpYmlpcEp-SWJI4d_J5BgYGRu3Z1n6LUvMWhQZD-Fp3GkJQ-NP_8CPzNU1FUPjaEX7dKOp9LyigyKfMq0ThT6lbiKL-3orNKPJRKjtR5APmPkDma1xafxSF_4Y1HMIHAJuVUd4"
     },
     {
-      "query": "iphone duo 2 leaks",
+      "query": "missing cash portsmouth east main",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
-        "technology"
+        "law_and_government"
       ],
-      "news_token": "IboBI3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2SNXMWpeYtCg0GANLdDMo"
+      "news_token": "icX8KHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3qveWLUvMWhQYDANKhDL0"
     },
     {
-      "query": "sciencedaily",
+      "query": "kai trump",
       "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "hobbies_and_leisure",
-        "pets_and_animals"
-      ],
-      "news_token": "60V59nica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRm1_x9mLUvMWhQZD-d6hd1D4xluZUfhi00NR-PoLSlD4eaq5ED4A5Ywnaw"
-    },
-    {
-      "query": "jared mccain",
-      "search_volume": 1000,
       "increase": 100,
       "categories": [
         "other"
       ],
-      "news_token": "e-2A_nica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRu1gyZ5FqXmLQoMhfI1vl-8g87UrLYtR-DmyC5H5WqW8PCjyHE9nQfgALYwokQ"
+      "news_token": "ZsV-bXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2SvRMWpeYtCg2G8LVKVwdC-ADNPRKN"
     },
     {
-      "query": "cyberattack",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "7jppS3ica1xTlFpYmlpcEp-SWJJ4h0Fk8nkGBgZGrTn-Fxel5i0KDYbwNeeVyCPztZmfr0ORT-u7hczXStP3ReFP9lFF4T9a0oZiXu3jHBT5Z8aXUOSl7ZaiyPett0eRZ3p8FkX-UL47Cp-R8yCKet0QVP2859hR-CYqbCj6g2a9QJH3VDqJ4v-PdlD9AK5ad74"
-    },
-    {
-      "query": "apple tv flagship series concluding",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "LDEcAnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu14k3eLUvMWhQZD-JplX7SR-Vo33LRQ-EsvJCHztS1cN0D4ANn4I6Q"
-    },
-    {
-      "query": "news leak",
-      "search_volume": 10000,
-      "increase": 75,
-      "categories": [
-        "autos_and_vehicles"
-      ],
-      "news_token": "XEOTc3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRq2G5M2LUvMWhQZD-TdNPyLztWtm7EDhe69oQ-Gnri9C4Rc-Oo_CL3Lai2K-wqEGZL5G_sc6ZL7muZpjED4AMLpDBw"
-    },
-    {
-      "query": "american airlines flight aa127 compensation",
-      "search_volume": 1000,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "YUVE3nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu1aYZtFqXmLQoMBy8YL2g"
-    },
-    {
-      "query": "ea",
-      "search_volume": 100,
-      "increase": 75,
-      "categories": [
-        "games",
-        "technology"
-      ],
-      "news_token": "X4gEeXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRm3FGYKLUvMWhQZD-Foupz4g87Vr9t9H5mv6ffdGkc_7eAWFz_UPqh8AXdUrLg"
-    },
-    {
-      "query": "vimm's lair",
+      "query": "météo demain",
       "search_volume": 2000,
-      "increase": 50,
+      "increase": 100,
       "categories": [
-        "technology"
+        "climate",
+        "hobbies_and_leisure"
       ],
-      "news_token": "hkvy9nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm2nRrZFqXmLQoMBy6kL1w"
+      "news_token": "ZxIQ6Hica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3zu_UXpRUtCg2G8DUvsftA-ADLkRJB"
     },
     {
-      "query": "xerox stock",
-      "search_volume": 500,
-      "increase": 50,
+      "query": "nvidia 2030 outlook",
+      "search_volume": 2000,
+      "increase": 75,
       "categories": [
         "business_and_finance",
         "technology"
       ],
-      "news_token": "dYzydXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm3dEPtFqXmLQoMByxMLzg"
+      "news_token": "e4taBHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq0fdrMWpeYtCg2G8NU3cQYg87VrrIpR-HV-YhA-AL3hHNk"
     },
     {
-      "query": "russian military losses ukraine putin",
-      "search_volume": 500,
-      "increase": 50,
+      "query": "is there mail delivery on christmas eve",
+      "search_volume": 2000,
+      "increase": 75,
+      "categories": [
+        "hobbies_and_leisure"
+      ],
+      "news_token": "1Xoaj3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq2PKz4sSs1bFBoM4Wtryi1E5mttbymC8AE3QhjG"
+    },
+    {
+      "query": "ice warrant procedures detainee release",
+      "search_volume": 1000,
+      "increase": 75,
       "categories": [
         "law_and_government"
       ],
-      "news_token": "I_75Lnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRs2_sp6LUvMWhQZD-Frzd4ig8Fu7TiDztf2dhJH5mgefFaDwZaLfI_PVtdXdkfkaXZ6WED4A-hEzjA"
+      "news_token": "OtO1hXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu3GFNZFqXmLQoOh_Pkf_CB8AL1EEiM"
     },
     {
-      "query": "tesla driver assistance safety litigation",
+      "query": "nvidia news",
+      "search_volume": 1000,
+      "increase": 75,
+      "categories": [
+        "other"
+      ],
+      "news_token": "bbPpBnica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZGrRVRuxal5i0KDYbwNXdKsyPztev8xFD4-SlOyHytYvFaFP4zh-Uo6md1bUGRP_1nIop8UfdWFL7GihoU99znsUXR7xOXiqK-iUUDRb6sH8U8rdYoFPVaE-7LIPM1fHJyIXwA62tnTg"
+    },
+    {
+      "query": "spacex starlink ukraine",
       "search_volume": 500,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "BLSal3ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRq0rHpWLUvMWhQZD-UK-U1D4TwzvI_O1c7IyUPheEcdQ-Gm5Ush8zS_7wlDkJ6zzR-HX6hqi8PkSryHzNZ7M7ITwAXFpRdw"
+    },
+    {
+      "query": "t-mobile 2026 recap news",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "business_and_finance",
+        "technology",
+        "science"
+      ],
+      "news_token": "ooZ9i3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRm2Pa6WLUvMWhQZD-ROdL0D4AMobEpM"
+    },
+    {
+      "query": "openai rogue ai story debunked",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "other"
+      ],
+      "news_token": "7EFuYnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3dRqmLUvMWhQZD-Nocj7dC-ADD3hJN"
+    },
+    {
+      "query": "tesla cybercab",
+      "search_volume": 2000,
       "increase": 50,
       "categories": [
         "autos_and_vehicles"
       ],
-      "news_token": "Ta3ZiHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm2tyNBFqXmLQoMBy7oL5g"
+      "news_token": "krASB3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq3uCbGLUvMWhQZD-BruR4OR-dpKH-SR-Vr_X8Wj8G1Oosiri2a9QjFPa404hA8A-eounw"
     },
     {
-      "query": "hbo harry potter series villain",
+      "query": "artificial intelligence labor market data",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "science"
+      ],
+      "news_token": "e93DkHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRi0PA8dFqXmLQoMhfO35e92R-Vo5D-1R-L9tRVD42ds0kfkad3d_hvABBwQplg"
+    },
+    {
+      "query": "national grid power outage",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "climate"
+      ],
+      "news_token": "-rmpFHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu0w5vpFqXmLQoOh_FkcEij8xuDPKPwp-j7IfK0cZy8IHwB6yiGm"
+    },
+    {
+      "query": "zohran mamdani",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "XJJtKHica1xTlFpYmlpcEp-SWJI4f_J5BgYGRi3dI2GLUvMWhQZD-Noehqwo_LzQ3ch8raZJ9SjyEVrrUPgL8hpR-M3rUNRr8C5IR5GX-sKJYv5Ri0gUvvqpQBT1pS21KPzolweR-ZqzVKNQ7NNfwg7hAwDFulq8"
+    },
+    {
+      "query": "trump medicaid work requirement appeal",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "nW604nica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu2IZV6LUvMWhQZD-SkGkih8NQVzCB8A9rEWHA"
+    },
+    {
+      "query": "tom hiddleston apple tv series",
       "search_volume": 500,
       "increase": 50,
       "categories": [
         "entertainment"
       ],
-      "news_token": "kgHs_Xica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq3bn0QXpeYtCg2G8LVZnHuR-VpLN2yC8AEefBhl"
+      "news_token": "rtrndHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm1OVblFqXmLQoMBx3ALWg"
+    },
+    {
+      "query": "apple emergency iphone security update",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "iUIiXnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm2P63WLUlIXhQYDANGuDKE"
+    },
+    {
+      "query": "lego incredibles steam delisting",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "games",
+        "shopping"
+      ],
+      "news_token": "AVpSkXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu26KS6LUvMWhQYDANAPDGQ"
     }
   ]
 }
