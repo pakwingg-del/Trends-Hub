@@ -10,21 +10,12 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 31,
+      "keywords_count": 30,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-24 03:31:11"
+      "last_updated_hkt": "2026-12-24 06:31:07"
     }
   },
   "trending_seeds": [
-    {
-      "query": "won currency",
-      "search_volume": 20000,
-      "increase": 1000,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "x0RzLHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2YpJhFqXmLQoMhfK3iVmcIHwC8DRGw"
-    },
     {
       "query": "finnish air force",
       "search_volume": 20000,
@@ -33,25 +24,7 @@
         "law_and_government",
         "business_and_finance"
       ],
-      "news_token": "IBMQNnica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu2c1y8WpeYtCg2G8u01tiDztXi896PI1-5oQpFPZ3VF5mu-C2RGkV8fK4jMV5d-noki3yneB-WfK7AJjoSwAUWBPr0"
-    },
-    {
-      "query": "yen",
-      "search_volume": 20000,
-      "increase": 800,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "CcjEiHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRq1l8byLUvMWhQZD-YIuR1H4ua1hKPyCVA5kvnYYczeK_DLtayjyQjtWofBj4r-h8l-JIvM10vYYQ_gAjFI-dQ"
-    },
-    {
-      "query": "gsw",
-      "search_volume": 2000,
-      "increase": 500,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "aEYaAnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRu0anuRFqXmLQoMhfK0rDAYo_FJeHmS-NsfTLSh8vz-5KOqP9W-H8AHGmChy"
+      "news_token": "PAucJ3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu2c1y8WpeYtCg2G8mt3NCHztdJZXVHk7TW2IPM13wUyo6hfHyuIzFeXfp6JIt8p3gflnyuwCY6EsAGtMzla"
     },
     {
       "query": "mastercard",
@@ -69,7 +42,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "sAKhU3ica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZGrX1ymxal5i0KDYbyi8VrkfnahXk7kfmalTL8KPLRSx-h6C9d-wpV_uVBZL7Gmiv3UPh3nVYj89V-ux1FMc8h2wDF_nmvviPz1ZfrvkCxL3fWXhR-idViFPPiZy5Akc_edxxFvqx_K4p8qwAqX7erGYXfdOwuhA8AUxKEYQ"
+      "news_token": "-tlYDHica1xTlFpYmlpcEp-SWJI4f_J5BgYGRq19cpsWpeYtCg2G8ovFa5H52oV5O1H4NVaSKPzkKcoo_OiXB5H5Gmuu3EMx3yHbAEX-rtNqZL7ab7ejKOblztqLwi-xWoxiXln_VhT-snheFPXZ-45D-AAVpF43"
     },
     {
       "query": "centerpoint outage",
@@ -81,15 +54,6 @@
       "news_token": "Y02WEXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq1DPAyLUvMWhQYDAMxNC9s"
     },
     {
-      "query": "us ambassador belgium f-35 deal",
-      "search_volume": 2000,
-      "increase": 300,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "INbbcHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq1tX-cvSs1bFBoMANeCDVc"
-    },
-    {
       "query": "is the stock market open on christmas eve",
       "search_volume": 10000,
       "increase": 200,
@@ -99,6 +63,15 @@
       "news_token": "OIS6QXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo0bpucXpeYtCg2G8LU15Rai8EOXfkTma21vKULmq101roTwAeTPJBo"
     },
     {
+      "query": "us ambassador belgium f-35 deal",
+      "search_volume": 5000,
+      "increase": 200,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "INbbcHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq1tX-cvSs1bFBoMANeCDVc"
+    },
+    {
       "query": "wage",
       "search_volume": 2000,
       "increase": 200,
@@ -106,7 +79,7 @@
         "law_and_government",
         "business_and_finance"
       ],
-      "news_token": "u2opCHica1xTlFpYmlpcEp-SWJI4f_J5BgYGRu382oWLUvMWhQZD-YyCoch8rQNcyij8342_UdUveYgir8CJol5be28_Cr983X4UfisDBwq_us0LhR8uJ4rCrxV5gmre-gko9q_vjkbmq7EemgzhAwB0flpK"
+      "news_token": "0B8_nnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu382oWLUvMWhQZD-YyCoch8rQNcyqjySx6iyP9u_I3CV-BEVa-9tx-FX75uP4QPAJemM7I"
     },
     {
       "query": "brad gerstner",
@@ -115,7 +88,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "5JCgYnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu0qIcFFqXmLQoOh_OJSXhR-jVUxMl8rT_k3hA8AfIscPg"
+      "news_token": "0jDZ1nica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu0qIcFFqXmLQoMhfK30_4uR-drFpbwo_BqrYhT1ecq_IXwAmTYilA"
     },
     {
       "query": "schd dividend growth slowing",
@@ -127,22 +100,13 @@
       "news_token": "Ie2iaXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq3_L40WpeYtCg0GANa4DSc"
     },
     {
-      "query": "corey lewandowski dhs badge hotel",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "Hf4WXXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3gjfGLUvMWhQYDANAxDHE"
-    },
-    {
       "query": "rdu airport",
-      "search_volume": 1000,
+      "search_volume": 2000,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "U1jiK3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu1mi5mLUvMWhQZD-dph2sh8rbs3tFD4p3WlIXwAp1sc6A"
+      "news_token": "Hm9-enica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu1mi5mLUvMWhQZD-X796Sh87TBtCB8AB8kW7g"
     },
     {
       "query": "midamerican energy",
@@ -152,15 +116,6 @@
         "business_and_finance"
       ],
       "news_token": "pPNgm3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq0DH_wWpeYtCg2G8LVrDb2R-Zp6wswo8hkb70P4ALf0HSg"
-    },
-    {
-      "query": "anthropic shadow company ai",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "other"
-      ],
-      "news_token": "_MlFdXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRs0K1QmLUvMWhQZD-Nocj7dC-AC_3hIn"
     },
     {
       "query": "costco holiday hours",
@@ -178,7 +133,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "_zJjzHica1xTlFpYmlpcEp-SWJJ4h0Fq8nkGBgZGrWLx2kWpeYtCg6H81qhUFP4Pu1ko_I41B5D52nmHxFHkZ6_ZjiIf8_IqCr9EJRiFX-cnhqJ_n9wmZL6GS_xKFPUFcQ4o_JxMVPOEtzGg8KuEBFHML-vfiiJf1I3Kr7-WjWK_T04uMl9t9yk2ZL4mZ8gHFPVZWt4ofLcUWVTz16P6p9TtCIp6ge93IXwA3mualQ"
+      "news_token": "gdn3fnica1xTlFpYmlpcEp-SWJJ4h0Fs8nkGBgZG7To_sUWpeYtCgyF8rdaoVBT-D7tZyHztvEPiKPLF4rUo8u1PV6HwY15eRVE_e812FPkSLlFkvoZL_EoU-YI4BxR-TmYwCr-JRQOFXyUkiGJfmeQUFHkFvfMo8rueWqOq79-Kor6oG4Wv4ZOTi6J-RdQuZL4mZ8gHCB8APuiDNg"
     },
     {
       "query": "american airlines flight aa127 compensation",
@@ -192,13 +147,22 @@
       "news_token": "aS7mWHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRi21s1KLUvMWhQZD-Nq1wjYQPgC3ahE0"
     },
     {
+      "query": "anthropic shadow company ai",
+      "search_volume": 1000,
+      "increase": 75,
+      "categories": [
+        "other"
+      ],
+      "news_token": "_MlFdXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRs0K1QmLUvMWhQZD-Nocj7dC-AC_3hIn"
+    },
+    {
       "query": "buffett advice during market downturn",
       "search_volume": 500,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "kDs4vXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRm3Fx98WpeYtCg2G8LWUcwxR-FM8NVD4907Oh_ABwkQd-g"
+      "news_token": "qL4yKXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRm3Fx98WpeYtCg2G8LWUcwxR-PdOzkfhT_HUgPAB1lQd-g"
     },
     {
       "query": "spacex starlink ukraine",
@@ -207,7 +171,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "fdA0YHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRq0rHpWLUvMWhQZD-Notd6OQ-VofbqqiyKflSqHIlzYrI_M1v-wLQ1HPq7kVha_Xm4TCr9U1hPABrK05qg"
+      "news_token": "wUp2wXica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRq0rHpWLUvMWhQZD-aXNysh87dYD5Sh8p1p1FH5XxysUvl5vEgo_LVcKma_5ZV8YinytriEqv0YbxT2_Y3-g8Fv3h0D4AOb6S6k"
     },
     {
       "query": "voyager 1",
@@ -220,15 +184,6 @@
       "news_token": "1jfm1nica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu3QHRqLUvMWhQZD-Ko7X3Ij87XMen8h8zUTGayQ-eqLZ7FB-AC-rCK2"
     },
     {
-      "query": "economic calendar",
-      "search_volume": 200,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "5WOiR3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRm0v-8pFqXmLQoOh_LrA9yj87MrrKPyYLT4o_FT12xA-AMaJI4Q"
-    },
-    {
       "query": "jay leno",
       "search_volume": 200,
       "increase": 75,
@@ -237,6 +192,15 @@
         "business_and_finance"
       ],
       "news_token": "RQgUU3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu28W2aLUvMWhQZD-V6LVkH4AMf3EnA"
+    },
+    {
+      "query": "economic calendar",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "NEf64Hica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRm0v-8pFqXmLQoOh_LrA9yj8xhXcKPzsyuso_JgtPij8VPXbED4AHLcpBg"
     },
     {
       "query": "discord downdetector",
@@ -262,11 +226,19 @@
       "search_volume": 2000,
       "increase": 50,
       "categories": [
-        "entertainment",
         "technology",
-        "hobbies_and_leisure"
+        "business_and_finance"
       ],
-      "news_token": "QG_I2Xica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu2W5e8XpeYtCg2G8gPXzEbma03VKEOR1w09COEDAOZ-Hh8"
+      "news_token": "WZ3hqXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu2W5e8XpeYtCg2G8LWmapQh87V1Qw-i8APXzIbwAdrOHh8"
+    },
+    {
+      "query": "tom selleck",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "O-yyGnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi3f7WcWpeYtCg0GANMcDN0"
     },
     {
       "query": "spacex stock for kids",
@@ -275,16 +247,35 @@
       "categories": [
         "other"
       ],
-      "news_token": "gRpDc3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq085d-LUvMWhQZD-cW6D5D5momS05H5anffbkXmq7au0Efma7z8MxnCBwBYMyry"
+      "news_token": "boCIRXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq085d-LUvMWhQZD-cW6D5D5anffbkXmq29TYUDmq7au0Efma7z8MxnCBwBm4yq5"
     },
     {
-      "query": "tom selleck",
+      "query": "nasdaq composite",
       "search_volume": 1000,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "O-yyGnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi3f7WcWpeYtCg0GANMcDN0"
+      "news_token": "6_OS3nica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq1i8dpFqXmLQoMhfO1StyPIfK2y_q0o_H1ym1D4s1d_hPABxSkkRw"
+    },
+    {
+      "query": "artificial intelligence labor market data",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "science"
+      ],
+      "news_token": "kELP0Xica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRi0PA8dFqXmLQoMhfO3c48tQ-CWq-ij8KjdZZL7G3d2fIXwAkMUjBQ"
+    },
+    {
+      "query": "retirement savings upper middle class",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "business_and_finance",
+        "law_and_government"
+      ],
+      "news_token": "Tv8GHHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu36P2GLUvMWhQZD-FqN_WIQPgDM8RJS"
     },
     {
       "query": "forex factory",
