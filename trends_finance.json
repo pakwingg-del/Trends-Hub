@@ -10,16 +10,16 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 26,
+      "keywords_count": 29,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-23 21:31:15"
+      "last_updated_hkt": "2026-12-24 00:31:04"
     }
   },
   "trending_seeds": [
     {
       "query": "yen",
       "search_volume": 20000,
-      "increase": 1000,
+      "increase": 900,
       "categories": [
         "business_and_finance"
       ],
@@ -45,15 +45,6 @@
       "news_token": "aEYaAnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRu0anuRFqXmLQoMhfK0rDAYo_FJeHmS-NsfTLSh8vz-5KOqP9W-H8AHGmChy"
     },
     {
-      "query": "impuesto",
-      "search_volume": 2000,
-      "increase": 500,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "CKux5nica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq1Ytw-LUosXhQZD-Np-N5whfADIhRJh"
-    },
-    {
       "query": "mastercard",
       "search_volume": 200,
       "increase": 400,
@@ -69,7 +60,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "r9iWHHica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZGrX1ymxal5i0KDYbwtQvzdqLwQ1ZyIfO1isVrUfhl_VuR-Zrbixaj6K_5ZIDCl460RNFvuvofMl9jzZV7KPIO2Sj61X67HUVRf9dpNYr5ubP2ovBLrFDdE1uvhcKPXvoIxb5l8bwo8io6s1H4maU8KPwU_QsQPgA1Gn-S"
+      "news_token": "-J8FWnica1xTlFpYmlpcEp-SWJI4d_J5BgYGRq19cpsWpeYtCg2G8ovFa5H52oV5O1H4je8ZUPjRSx-h8HNn7UXma6y5cg-Ff9dpNTJf7bfbURT7HbINUPhl_VtRzC-xWowi76LGB-EDAM-vUnU"
     },
     {
       "query": "centerpoint outage",
@@ -81,13 +72,42 @@
       "news_token": "Y02WEXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq1DPAyLUvMWhQYDAMxNC9s"
     },
     {
+      "query": "is the stock market open on christmas eve",
+      "search_volume": 10000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "RCo_qXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo0bpucXpeYtCg2G8LU15Rai8EOXfkTmaxWL16Lwt7cUIfPVrhpXQvgAPsspbg"
+    },
+    {
       "query": "united arab emirates",
       "search_volume": 2000,
       "increase": 200,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "A5kSpnica1xTlFpYmlpcEp-SWJI4d_J5BgYGRu2s0rpFqXmLQoMhfC0FbkVkvrbHjUgU-U_h21H4L6K_oKj325qJzNc8oCqDzFc_PlsBRT_rRiNkvkb-nHoU-fcRG1H0f0m5jaL-fTsLhA8AwPpSAA"
+      "news_token": "osvft3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu2s0rpFqXmLQoMhfK0X0V-Q-dp-WzOR-ZoHVGWQ-erHZyug6GfdaITM18ifU48i_z5iI4r-Lym3UdS_b2eB8AGWiUFT"
+    },
+    {
+      "query": "wage",
+      "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "law_and_government",
+        "business_and_finance"
+      ],
+      "news_token": "9RQe9Xica1xTlFpYmlpcEp-SWJI4b_J5BgYGRu382oWLUvMWhQZD-YyCoch8rQNcyij8342_UfgKnCjy2tp7-1H41W1eKPw6a31U-5Y8ROE3Jl1C4Zevn4DCD5cTRearsR6ajOKeSdmaED4A6g5URA"
+    },
+    {
+      "query": "mcdonnell douglas f/a-18 hornet",
+      "search_volume": 1000,
+      "increase": 200,
+      "categories": [
+        "law_and_government",
+        "business_and_finance"
+      ],
+      "news_token": "IdJzVHica1xTlFpYmlpcEp-SWJI4e_J5BgYGRu2c1y8WpeYtCg2G8mt3NCHztXi896PI22tsQeZrvgtkRlG_PlYQma8u_TwTRb5TvA_KP1dgExyJYtYqvhnIfI2GmUYQPgC_DkTx"
     },
     {
       "query": "brad gerstner",
@@ -96,20 +116,11 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "ZJLXrnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu0qIcFFqXmLQoOh_OJSXmS-VmD9ahR-nvJvCB8Ag74cjw"
-    },
-    {
-      "query": "is the stock market open on christmas eve",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "8GGC83ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRo0bpucXpeYtCg2G8LW2txQh87U15Rai8EOXfoTwAdoUHlA"
+      "news_token": "5JCgYnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu0qIcFFqXmLQoOh_OJSXhR-jVUxMl8rT_k3hA8AfIscPg"
     },
     {
       "query": "schd dividend growth slowing",
-      "search_volume": 2000,
+      "search_volume": 5000,
       "increase": 100,
       "categories": [
         "business_and_finance"
@@ -133,16 +144,25 @@
       "categories": [
         "law_and_government"
       ],
-      "news_token": "B4FMz3ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRu3gjfGLUvMWhQZD-dHu0sh8remHzqDI1-6UReFXezeiqC-NckWR18ndi6q-TQqFr6s3C0X_DI1LKPLeIlD9AA2zRB4"
+      "news_token": "Hf4WXXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3gjfGLUvMWhQYDANAxDHE"
+    },
+    {
+      "query": "buffett advice during market downturn",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "kDs4vXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRm3Fx98WpeYtCg2G8LWUcwxR-FM8NVD4907Oh_ABwkQd-g"
     },
     {
       "query": "american airlines flight aa127 compensation",
-      "search_volume": 1000,
+      "search_volume": 2000,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "YUVE3nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu1aYZtFqXmLQoMBy8YL2g"
+      "news_token": "3UXBnXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu1aYZtFqXmLQoMhfC21s1IQPgCzahE0"
     },
     {
       "query": "cramer christmas stock gift ideas",
@@ -152,6 +172,15 @@
         "business_and_finance"
       ],
       "news_token": "hFIA9Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu1IBfdFqXmLQoMByzcLzg"
+    },
+    {
+      "query": "spacex starlink ukraine",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "Ri8OVXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq0rHpWLUvMWhQZD-BpPZnZC-ADORRLz"
     },
     {
       "query": "voyager 1",
@@ -170,7 +199,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "_nk0YXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq3rr7UWpeYtCg2G8LW97CtR-Knqt1H4MVt8IHwAy8gdqA"
+      "news_token": "5WOiR3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRm0v-8pFqXmLQoOh_LrA9yj87MrrKPyYLT4o_FT12xA-AMaJI4Q"
     },
     {
       "query": "jay leno",
@@ -180,7 +209,7 @@
         "entertainment",
         "business_and_finance"
       ],
-      "news_token": "rKfZfHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu28W2aLUvMWhQZD-V6LViHzNUK3ckP4ABmEF9A"
+      "news_token": "RQgUU3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu28W2aLUvMWhQZD-V6LVkH4AMf3EnA"
     },
     {
       "query": "discord downdetector",
@@ -202,6 +231,36 @@
       "news_token": "r2UBinica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu0QKdlFKamLQoMhfK2PJ7Yj87WDn8gj89Wbeg9C-AC1mh3s"
     },
     {
+      "query": "spacex stock for kids",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "other"
+      ],
+      "news_token": "hhwPXHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq085d-LUvMWhQZD-cW6D5D5momS05H5anffbkXmq29TYUDmq7au0Efma7z8MxnCBwAOyTAW"
+    },
+    {
+      "query": "gopro stock",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance",
+        "technology",
+        "hobbies_and_leisure",
+        "entertainment"
+      ],
+      "news_token": "fWpCPHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq2pGmWLUvMWhQZD-Nq6oQchfAC98BHR"
+    },
+    {
+      "query": "nasdaq composite",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "FSsN0nica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq1i8dpFqXmLQoMhfO369SuR-Vpl_VtR5EvdjiDzNQS-34XwAdPCJDw"
+    },
+    {
       "query": "tom selleck",
       "search_volume": 1000,
       "increase": 50,
@@ -211,43 +270,6 @@
       "news_token": "f-Y-pHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRi3f7WcWpeYtCg2G8LXDfqpB-ADOXhKg"
     },
     {
-      "query": "stephanie ruhle",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "VVXfA3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq2y_q2LUvMWhQZD-NoK15mQ-VpbViUi8zXFsjahyGftOYqiP-blVWS-hsD3uxA-ABMIMGc"
-    },
-    {
-      "query": "spacex stock for kids",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "other"
-      ],
-      "news_token": "hhwPXHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq085d-LUvMWhQZD-cW6D5D5momS05H5anffbkXmq29TYUDmq7au0Efma7z8MxnCBwAOyTAW"
-    },
-    {
-      "query": "xerox stock",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "business_and_finance",
-        "technology"
-      ],
-      "news_token": "dYzydXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm3dEPtFqXmLQoMByxMLzg"
-    },
-    {
-      "query": "gopro stock",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "other"
-      ],
-      "news_token": "UizuBnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm3d0IOLUvMWhQYDAM6pDFE"
-    },
-    {
       "query": "forex factory",
       "search_volume": 200,
       "increase": 50,
@@ -255,6 +277,15 @@
         "business_and_finance"
       ],
       "news_token": "TWml0Hica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu3CvJ2LUvMWhQZD-Fr75DZB-ADKCRKB"
+    },
+    {
+      "query": "stephanie ruhle",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "mEdGVHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq2y_q2LUvMWhQYDANKsDMc"
     }
   ]
 }
