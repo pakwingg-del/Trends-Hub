@@ -10,21 +10,12 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 23,
+      "keywords_count": 30,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-25 03:31:01"
+      "last_updated_hkt": "2026-12-25 06:31:01"
     }
   },
   "trending_seeds": [
-    {
-      "query": "finnish air force shot down",
-      "search_volume": 5000,
-      "increase": 900,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "G1FT9nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2c1y8WpeYtCg0GANahDU0"
-    },
     {
       "query": "pizza",
       "search_volume": 50000,
@@ -32,7 +23,27 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "CKE9uXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu0Qi9BFqXmLQoOh_IUKN1H4tbFGKPxlwc2o_OfXUPiTGOcg8zV_di5E5muVXrwB4QMA_oY2Aw"
+      "news_token": "CmBTl3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu0Qi9BFqXmLQoMhfM2fnQuR-doLFW6i8JfEqKHwa2ONUPjLgptR-JWyR1D4kxjnIPO1lvw7CeEDAGs-Ors"
+    },
+    {
+      "query": "feliz noche buena",
+      "search_volume": 10000,
+      "increase": 400,
+      "categories": [
+        "hobbies_and_leisure",
+        "shopping",
+        "business_and_finance"
+      ],
+      "news_token": "rDgMzHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu156tqLUosXhQZD-FqTf1gh87WX1xRB-AANyxgC"
+    },
+    {
+      "query": "countdown to christmas",
+      "search_volume": 1000,
+      "increase": 400,
+      "categories": [
+        "shopping"
+      ],
+      "news_token": "HhmD7Xica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq2nV0sXpeYtCg2G8LVXTFuMwp87zQWF7zehCIU__d5jFH5vlToyX009fwGEDwB9QjBv"
     },
     {
       "query": "is the stock market open today",
@@ -41,7 +52,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "6W_dTnica1xTlFpYmlpcEp-SWJI4d_J5BgYGRo0bpucXpeYtCg2G8LU15RYi85Unb3iHzFdv_vQMma_pb7UGhb_g-2EU82Yuk0Xma21vKULhbyrIRlG_tMkPma921bgSRX6WWD2KfW-ve0D4AFeKVEA"
+      "news_token": "hnSE8nica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRo0bpucXpeYtCg2G8LU15RYi85Unb3iHzFdv_vQMma_pb7UGhb_g-2EU82Yuk0Xma21vKULhbyrIRlG_tMkPma921bgSRX6WWD2EDwBFk03o"
     },
     {
       "query": "superintelligence",
@@ -54,12 +65,31 @@
     },
     {
       "query": "dow jones industrial average",
-      "search_volume": 5000,
+      "search_volume": 10000,
       "increase": 200,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "fHgQLnica1xTlFpYmlpcEp-SWJI4d_J5BgYGRu1ZYvWLUvMWhQZD-d79Tch8rWLxWhR5j-TNKPx6A3dkvobA97vIfE3560wo_O2zpqCoT-LtQ-HfMD2PzFfdv98Rma_-9PRSZL7aVeNKCB8AcM1Rrg"
+      "news_token": "hfQwFXica1xTlFpYmlpcEp-SWJI4d_J5BgYGRu1ZYvWLUvMWhQZD-BoC3-8i87W9-5uQ-VrF4rUo8v0vElH49QbuKOqPpGxH5mvKX2dCsS-Jtw9FfvusKSjyN0zPI_NV9-93ROarXTWuhPAB5KFRtQ"
+    },
+    {
+      "query": "wendy's",
+      "search_volume": 5000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance",
+        "food_and_drink"
+      ],
+      "news_token": "jXuQIHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRm3lM1mLUvMWhQZD-FoTfkyF8AHIiRLR"
+    },
+    {
+      "query": "christmas countdown",
+      "search_volume": 5000,
+      "increase": 200,
+      "categories": [
+        "games"
+      ],
+      "news_token": "ImuOV3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu3Zl5sXpeYtCg2G8r1vSyDzNS4lRiHzNb_YF0P4AN0kHlU"
     },
     {
       "query": "mortgage rates today",
@@ -68,39 +98,16 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "tGpDOnica1xTlFpYmlpcEp-SWJJ4h0F88nkGBgZG7e6nZxel5i0KDYbyG0-wI_M1GH8aI_O1vtxrRVHfHPkOma--oLEahb9c9wWK-jm7j6PwJy6_gsKfLjUHhe8x6TAKP_14NIp7dkyVQJGvu1GLwp81LwaZrzlTfyIKX87RD8W97FvWIfPVLk1egBIe-ZvjUNRvitmGYl5z6B4U9WIzX0L4AFShj2g"
+      "news_token": "qj5PLXica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRu3up2cXpeYtCg2G8htPsCPzNRh_GqPIT1x-BYXvMekwMl-rcZEXinynTSUyX-3S5AXIfHX2LetQ-JtitiHzNZtD96C4R2zmSwgfAPfdTb4"
     },
     {
-      "query": "wendys",
-      "search_volume": 20000,
-      "increase": 100,
+      "query": "month",
+      "search_volume": 1000,
+      "increase": 200,
       "categories": [
-        "business_and_finance",
-        "food_and_drink"
+        "business_and_finance"
       ],
-      "news_token": "UYZUjXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRm3lM1mLUvMWhQZD-FoTfkxF5qvX8QtD-AAclRe7"
-    },
-    {
-      "query": "aldis",
-      "search_volume": 10000,
-      "increase": 100,
-      "categories": [
-        "food_and_drink",
-        "business_and_finance",
-        "shopping",
-        "hobbies_and_leisure"
-      ],
-      "news_token": "Udn4Vnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu2Zy2QXpeYtCg2G8LW2txSh8N20BFDlm41R-GyLFJD52itW3ETh5x3yQ-E730pA4TekVEL4ADJ1Obk"
-    },
-    {
-      "query": "retirement savings upper middle class",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance",
-        "law_and_government"
-      ],
-      "news_token": "4Vvk7Hica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu36P2GLUvMWhQZD-Fq2PxogfADQuxLh"
+      "news_token": "hxR5Jnica1xTlFpYmlpcEp-SWJI4d_J5BgYGRu1gbZdFqXmLQoOh_GbXtyj8WWL1KPw5uwxQ-BOrRFD4K5aJo_DrN5gj87Uq-VhQ5JdV6aHwQ74yIfPVuYO-ofANM_pRzJstcRjCBwDtu07X"
     },
     {
       "query": "bitcoin zcash price rally anthropic",
@@ -121,6 +128,24 @@
       "news_token": "KxICfnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm3LDTcXpeYtCg0GANKVDNA"
     },
     {
+      "query": "mortgage interest rates",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "IXuBeHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq0v91oXpeYtCg2G8LUbT7Cj8LufnkXmqy9orEbhL9d9gcxX-9DfCeEDALZ5K8o"
+    },
+    {
+      "query": "power outage nyc",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "aGTbj3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu3Z3nMXpeYtCg2G8gN8DkD4AMZVEjs"
+    },
+    {
       "query": "microsoft windows 11 native nvme",
       "search_volume": 200,
       "increase": 100,
@@ -128,6 +153,18 @@
         "technology"
       ],
       "news_token": "92d9oXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu1pKTsWpeYtCg0GANKTDMA"
+    },
+    {
+      "query": "giant eagle christmas eve hours",
+      "search_volume": 1000,
+      "increase": 75,
+      "categories": [
+        "food_and_drink",
+        "business_and_finance",
+        "shopping",
+        "hobbies_and_leisure"
+      ],
+      "news_token": "gLUMCnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu2Zy2QXpeYtCg2G8LW2txSh8N20BCB8ABKDFzE"
     },
     {
       "query": "shadow bald eagle mating attempt",
@@ -148,6 +185,15 @@
         "entertainment"
       ],
       "news_token": "WGfzMXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3qyuhFqXmLQoMBz70MXQ"
+    },
+    {
+      "query": "musk criticizes panetta over starlink",
+      "search_volume": 500,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "SJsPn3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq0rHpWLUvMWhQYDANIeDKI"
     },
     {
       "query": "nvidia 2030 outlook",
@@ -182,13 +228,22 @@
       "news_token": "3m-Tqnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu2a1rWLUvMWhQZD-FrbW4qQ-drhnXNQ5P9VuEL4AN5WHog"
     },
     {
+      "query": "cmp power outages",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "Yn7tOXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu1VZZsWpeYtCg2G8LUm125H4ffYbkDh_5kbCuEDAOtLHvU"
+    },
+    {
       "query": "market close today",
       "search_volume": 2000,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "6DhzGnica1xTlFpYmlpcEp-SWJI4e_J5BgYGRs32PI1FqXmLQoMhfO1ZYvXIfI0bpudR5LufnkXmaxWL1yLzweZlliD4qlvNkPna5TzVKHxVPk8UfvSUJhTzuyfEQvgALS9EMw"
+      "news_token": "7v6hn3ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRs32PI1FqXmLQoMhfO1ZYvXIfI0bpudR5C02eaLwu5-eReaDzcssQfBVt5oh87XLeapR-Kp8nsh8La8FB5HN0yrr3wrhAwA1e0Tb"
     },
     {
       "query": "ai chip stocks beyond nvidia",
@@ -197,7 +252,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "zm4LaXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu1ZXVsWpeYtCg2G8jt4VVD4C9Z-ROHXzKhD4UdeWoDM1yrr34oi3_koEcIHADYqMJM"
+      "news_token": "Jdxcfnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu1ZXVsWpeYtCg2G8it_-6HwO3hVkPma93lsUeRrZtSh8Bes_YjM1yrr34oiH3lpAQq_81EihA8AzwM8Fw"
     },
     {
       "query": "jim cramer",
@@ -206,16 +261,26 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "ZYWKenica1xTlFpYmlpcEp-SWJI4c_J5BgYGRq3Js5oXpeYtCg2G8LV9Tyoh87Uq-VhQ5AviHFD4cbvvoPAD18xG4ZfkiaHwIxXcUcxv3nIGwgcAHxQ5RA"
+      "news_token": "wQyDxnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu1FRdcWpeYtCg2G8LUq-ViQ-dq-J5VQ-AVxDij8uN13UPgleWIo_EgFdxR-4JrZKPaJvf4A4QMAGqk5bQ"
     },
     {
-      "query": "christmas countdown",
-      "search_volume": 1000,
+      "query": "meijer near me",
+      "search_volume": 500,
       "increase": 50,
       "categories": [
-        "games"
+        "business_and_finance"
       ],
-      "news_token": "ImuOV3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu3Zl5sXpeYtCg2G8r1vSyDzNS4lRiHzNb_YF0P4AN0kHlU"
+      "news_token": "R8GaHXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3teXsXpeYtCg2G8VuKIHwA0lIS6Q"
+    },
+    {
+      "query": "countdown",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "hobbies_and_leisure",
+        "entertainment"
+      ],
+      "news_token": "dLtxHXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu0V0xYvSs1bFBoM5ftNKELhL74uh8zX2jkrEoVf7v8TRf3sy80o8k-vlqLwD_fpoPCz2p6h6J87xQzCBwAtzULV"
     },
     {
       "query": "mta",
@@ -225,7 +290,7 @@
         "business_and_finance",
         "travel_and_transportation"
       ],
-      "news_token": "LfWv6Hica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu0lWRqLUvMWhQZD-c373yLzNfeU6qPIz-94isIvyd6OzNcS_vAERX_XlEco6if1uKDwF7E1o-hfLAU1HwAbNUJD"
+      "news_token": "rpNc9Xica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu0lWRqLUvMWhQZD-c373yLzNfeU6qPIz-94isIvyd6OzNcS_vAERX_XlEco6if1uKCoXyyFat4itmYIHwAilUJD"
     },
     {
       "query": "mstr stock",
@@ -234,7 +299,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "Pg2PCXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu10De1FqXmLQoOh_JlL7qLwFx3jQ-GXrGdE5muYSAdD-ACybSJT"
+      "news_token": "6j8m1Hica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu10De1FqXmLQoOh_JlL7qLwFx3jQ-FPeP0Yma9hIh0M4QMAzxcjjQ"
     }
   ]
 }
