@@ -10,20 +10,20 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 27,
+      "keywords_count": 23,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-25 00:31:05"
+      "last_updated_hkt": "2026-12-25 03:31:01"
     }
   },
   "trending_seeds": [
     {
-      "query": "standard deduction changes 2027",
-      "search_volume": 20000,
-      "increase": 1000,
+      "query": "finnish air force shot down",
+      "search_volume": 5000,
+      "increase": 900,
       "categories": [
-        "business_and_finance"
+        "law_and_government"
       ],
-      "news_token": "lMAQmnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2erasWpeYtCg2G8hfP-QbhAwDW3hN8"
+      "news_token": "G1FT9nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2c1y8WpeYtCg0GANahDU0"
     },
     {
       "query": "pizza",
@@ -32,54 +32,34 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "_mLDH3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu0Qi9BFqXmLQoOh_GXBzSj8JXo6yHzNn50LUeVj1FD4kxjnoPAXxFai8Oc8EITwAcQ4NAQ"
+      "news_token": "CKE9uXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu0Qi9BFqXmLQoOh_IUKN1H4tbFGKPxlwc2o_OfXUPiTGOcg8zV_di5E5muVXrwB4QMA_oY2Aw"
     },
     {
-      "query": "finnish air force",
+      "query": "is the stock market open today",
       "search_volume": 20000,
-      "increase": 600,
+      "increase": 300,
       "categories": [
-        "law_and_government",
         "business_and_finance"
       ],
-      "news_token": "G1FT9nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2c1y8WpeYtCg0GANahDU0"
+      "news_token": "6W_dTnica1xTlFpYmlpcEp-SWJI4d_J5BgYGRo0bpucXpeYtCg2G8LU15RYi85Unb3iHzFdv_vQMma_pb7UGhb_g-2EU82Yuk0Xma21vKULhbyrIRlG_tMkPma921bgSRX6WWD2KfW-ve0D4AFeKVEA"
     },
     {
       "query": "superintelligence",
       "search_volume": 10000,
-      "increase": 400,
+      "increase": 300,
       "categories": [
         "business_and_finance"
       ],
       "news_token": "movm6Hica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu2mrQWLUvMWhQZD-VU7GlH4Cxn_ovAXqT5C5mul_1-MIj9zVz-KfGgpNwo_56E9ivq2Ze4QPgAYhzvc"
     },
     {
-      "query": "is the stock market open today",
-      "search_volume": 10000,
-      "increase": 300,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "_uYpdnica1xTlFpYmlpcEp-SWJJ4h0F48nkGBgZG7Vli9YtS8xaFBkP4GgLf7yLztfMOiSPztYrFa1Hk6w3cUfgeyZuR-Zry15lQ-NtnTUGxL4m3D4V_w_Q8Ml91_35HZL7609NLkflqV40rUeyfGh6Kwp_xsxzF_LUH36KqV3yN4r8YjY0o7vVWugbhAwBQynVw"
-    },
-    {
-      "query": "what time does the stock market close on christmas eve",
-      "search_volume": 20000,
-      "increase": 200,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "Mf9Rc3ica1xTlFpYmlpcEp-SWJI4b_J5BgYGRo0bpucXpeYtCg2G8LU15RYi85Unb3iHzFdv_vQMma_pb7UGhb_g-2EU82Yuk0Xma21vKULhbyrIRuarXTWuRNE_S6weRf3-E6dQ-BcW3EKx_-11DwgfAPIwW7I"
-    },
-    {
-      "query": "what time does target close today",
+      "query": "dow jones industrial average",
       "search_volume": 5000,
       "increase": 200,
       "categories": [
-        "hobbies_and_leisure",
-        "shopping"
+        "business_and_finance"
       ],
-      "news_token": "8NLEWXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2qV1cXpeYtCg2G8LW2txRB-ADaPxNB"
+      "news_token": "fHgQLnica1xTlFpYmlpcEp-SWJI4d_J5BgYGRu1ZYvWLUvMWhQZD-d79Tch8rWLxWhR5j-TNKPx6A3dkvobA97vIfE3560wo_O2zpqCoT-LtQ-HfMD2PzFfdv98Rma_-9PRSZL7aVeNKCB8AcM1Rrg"
     },
     {
       "query": "mortgage rates today",
@@ -88,25 +68,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "tCAtmnica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZG7e6nZxel5i0KDYbyG0-wI_M1GH8ao8hHZaOo1_pyrxVF3mPSYRT-xOVXUPh1N2pR-OWvU1D4nTaVyHzNmfoTkflqlyYvQOars29Zh-Le_M1xKPKbYrahmNccugdFvdjMlxA-AO1abHk"
-    },
-    {
-      "query": "month",
-      "search_volume": 1000,
-      "increase": 200,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "hyytHnica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRu1gbZdFqXmLQoOh_GbXtyj8ObsMkPlaG6s7UOTzKl6g8CdWiaDw6zeYo_BDvjKh8P18uFH4VVd0kfnq3EHfUPiGGf0QPgDHJEpJ"
-    },
-    {
-      "query": "walmart",
-      "search_volume": 1000000,
-      "increase": 100,
-      "categories": [
-        "hobbies_and_leisure"
-      ],
-      "news_token": "LJXozXicXdRdSJNhFMDx1zD1znSwRFCCcuo7A7_Si3U1KJAXBsNZiJAf7CXRqXNzlqNQqTG6aFhTQ01acxpO60LCQaGCuHDinAiCpEKkIhjsohsVRLrQi_ff5Y9znvN8HM7TO22T2x2yvaPWXN9RvyM88MYEQUgQQy9tfrnVX1V56fviNaW1zpYgPDSRBRfVDMDG9ELYfXKqtOYkOxlxg0GAVaOsP_7pFdy6bYTfPGmER93z8Dv1FBxougJLwd-4_-SeBfFh8SbPXzbL84U_KJ23dSeGuM_XyXrXD7Hfuu8nPGNtRn7b5hzqW0P9yF9YXkF-qTUTnvC4kf91fwTxQpn7OY82lc4frNuF2-I-1AuEHVhv02vgrvkw-9XHepEMWOvNjXN9FBbPn96Dk_w3kP_M9VnpnMSVOdZ_G4Xzsz8y3uBiv9Td7Pf6bbg54Sp8q6AG96t4_R39q0xuwfn79L-w3mMuRzz0ogTW_bEjf_DxXc7HogEekc7gHnMX3D_A-dIZNzg_xTLu89fO_-F9aho89vz4v_kVaQvf_-GXb5zfnCXma1I4T9IM95vqgXs7TeyfvZr1f3Beug_WmK9X4b7u1TK8f-QR38u7KCEumZou_A8S8Pss"
+      "news_token": "tGpDOnica1xTlFpYmlpcEp-SWJJ4h0F88nkGBgZG7e6nZxel5i0KDYbyG0-wI_M1GH8aI_O1vtxrRVHfHPkOma--oLEahb9c9wWK-jm7j6PwJy6_gsKfLjUHhe8x6TAKP_14NIp7dkyVQJGvu1GLwp81LwaZrzlTfyIKX87RD8W97FvWIfPVLk1egBIe-ZvjUNRvitmGYl5z6B4U9WIzX0L4AFShj2g"
     },
     {
       "query": "wendys",
@@ -116,7 +78,7 @@
         "business_and_finance",
         "food_and_drink"
       ],
-      "news_token": "mcv9Dnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRm3lM1mLUvMWhQZD-FpuWgIo_Ak_piLztRuVQ5H56nX8whA-AJqoIc8"
+      "news_token": "UYZUjXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRm3lM1mLUvMWhQZD-FoTfkxF5qvX8QtD-AAclRe7"
     },
     {
       "query": "aldis",
@@ -128,16 +90,7 @@
         "shopping",
         "hobbies_and_leisure"
       ],
-      "news_token": "viYyQHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu2Zy2QXpeYtCg2G8LW2txSh8puNUfhsixSQ-dp5h_xQ-LO9_6DwG1IqUfhTpnai8K0DL0H4AHz6OoY"
-    },
-    {
-      "query": "rdu airport",
-      "search_volume": 10000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "2XmUV3ica1xTlFpYmlpcEp-SWJJ4h0Fs8nkGBgZG7WaLmYtS8xaFBkP4Wuyt0sh87epL0SjyPbYbUOSnt3mhyKtr_UKRnyuyAkX-P9MqFPkw5noUfsvUOSjqJ9duR5GfUt2Ewl88pweFr_yQCYW_ZLU4qvkqjijmb5B8jsxXfyCqg8zX-HXBAUX_zKumKHztMG0U8_4cugbhAwDM2YVH"
+      "news_token": "Udn4Vnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu2Zy2QXpeYtCg2G8LW2txSh8N20BFDlm41R-GyLFJD52itW3ETh5x3yQ-E730pA4TekVEL4ADJ1Obk"
     },
     {
       "query": "retirement savings upper middle class",
@@ -168,14 +121,13 @@
       "news_token": "KxICfnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm3LDTcXpeYtCg0GANKVDNA"
     },
     {
-      "query": "nvidia 2030 outlook",
-      "search_volume": 2000,
-      "increase": 75,
+      "query": "microsoft windows 11 native nvme",
+      "search_volume": 200,
+      "increase": 100,
       "categories": [
-        "business_and_finance",
         "technology"
       ],
-      "news_token": "e4taBHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq0fdrMWpeYtCg2G8NU3cQYg87VrrIpR-HV-YhA-AL3hHNk"
+      "news_token": "92d9oXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu1pKTsWpeYtCg0GANKTDMA"
     },
     {
       "query": "shadow bald eagle mating attempt",
@@ -198,6 +150,16 @@
       "news_token": "WGfzMXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3qyuhFqXmLQoMBz70MXQ"
     },
     {
+      "query": "nvidia 2030 outlook",
+      "search_volume": 500,
+      "increase": 75,
+      "categories": [
+        "business_and_finance",
+        "technology"
+      ],
+      "news_token": "_sG0pHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq0fdrMWpeYtCg2G8NU3cQZA-ADL9RIy"
+    },
+    {
       "query": "t-mobile 2026 recap news",
       "search_volume": 200,
       "increase": 75,
@@ -209,25 +171,15 @@
       "news_token": "ooZ9i3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRm2Pa6WLUvMWhQZD-ROdL0D4AMobEpM"
     },
     {
-      "query": "target",
-      "search_volume": 500000,
-      "increase": 50,
-      "categories": [
-        "shopping"
-      ],
-      "news_token": "NQdPBXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRm0lmfBFqXmLQoOh_Lq3Z5D5mn8r3yLzteTFfqGoz7PkQ5FXyLRH4d8W24-ivlkwAUVebfJuFP6pt7cgfAAsKUBJ"
-    },
-    {
-      "query": "stop and shop christmas eve hours",
+      "query": "stop and shop hours christmas eve",
       "search_volume": 2000,
       "increase": 50,
       "categories": [
+        "hobbies_and_leisure",
         "food_and_drink",
-        "business_and_finance",
-        "shopping",
-        "hobbies_and_leisure"
+        "business_and_finance"
       ],
-      "news_token": "UpuIEXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq1_Fa6LUvMWhQZD-dtbipD52uGdc1D4Na1rUfgTyzMgfAD2mCRG"
+      "news_token": "3m-Tqnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu2a1rWLUvMWhQZD-FrbW4qQ-drhnXNQ5P9VuEL4AN5WHog"
     },
     {
       "query": "market close today",
@@ -236,16 +188,34 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "Qd2WSnica1xTlFpYmlpcEp-SWJI4a_J5BgYGRs32PI1FqXmLQoMhfO1ZYvXIfI0bpudR5LufnkXmg_VnliD4qlvNkPnahbauKPxynmoUviqfJwp_qcoiiPkAGTo-Xw"
+      "news_token": "6DhzGnica1xTlFpYmlpcEp-SWJI4e_J5BgYGRs32PI1FqXmLQoMhfO1ZYvXIfI0bpudR5LufnkXmaxWL1yLzweZlliD4qlvNkPna5TzVKHxVPk8UfvSUJhTzuyfEQvgALS9EMw"
     },
     {
-      "query": "artificial intelligence labor market data",
-      "search_volume": 2000,
+      "query": "ai chip stocks beyond nvidia",
+      "search_volume": 1000,
       "increase": 50,
       "categories": [
-        "science"
+        "business_and_finance"
       ],
-      "news_token": "Fv7U3Xica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRi0PA8dFqXmLQoOh_JyH9ij837YiyHyNu7s_Q_gApaseDg"
+      "news_token": "zm4LaXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu1ZXVsWpeYtCg2G8jt4VVD4C9Z-ROHXzKhD4UdeWoDM1yrr34oi3_koEcIHADYqMJM"
+    },
+    {
+      "query": "jim cramer",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "ZYWKenica1xTlFpYmlpcEp-SWJI4c_J5BgYGRq3Js5oXpeYtCg2G8LV9Tyoh87Uq-VhQ5AviHFD4cbvvoPAD18xG4ZfkiaHwIxXcUcxv3nIGwgcAHxQ5RA"
+    },
+    {
+      "query": "christmas countdown",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "games"
+      ],
+      "news_token": "ImuOV3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu3Zl5sXpeYtCg2G8r1vSyDzNS4lRiHzNb_YF0P4AN0kHlU"
     },
     {
       "query": "mta",
@@ -255,16 +225,7 @@
         "business_and_finance",
         "travel_and_transportation"
       ],
-      "news_token": "wrCwvnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu0lWRqLUvMWhQZD-c373yLzNfeU6qPIz-94isJ3OHAchV-SvR2ZryX84QmKeV1THqGon9TjAuEDAC8kPPA"
-    },
-    {
-      "query": "local news",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "D9h0Gnica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq11a9QXpeYtCg2G8LXn37-Pwo-dvQOFn7VVAYW_OEgAhb_0whUU_jJnGQgfAFKVMAE"
+      "news_token": "LfWv6Hica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu0lWRqLUvMWhQZD-c373yLzNfeU6qPIz-94isIvyd6OzNcS_vAERX_XlEco6if1uKDwF7E1o-hfLAU1HwAbNUJD"
     },
     {
       "query": "mstr stock",
@@ -273,7 +234,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "Wu-eK3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu10De1FqXmLQoOh_EXH-FD4M5fcReGXrGdE5muYSAdD-ACoLSJT"
+      "news_token": "Pg2PCXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu10De1FqXmLQoOh_JlL7qLwFx3jQ-GXrGdE5muYSAdD-ACybSJT"
     }
   ]
 }
