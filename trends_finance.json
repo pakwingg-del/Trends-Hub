@@ -10,67 +10,49 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 30,
+      "keywords_count": 21,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-25 06:31:01"
+      "last_updated_hkt": "2026-12-25 21:30:59"
     }
   },
   "trending_seeds": [
     {
-      "query": "pizza",
-      "search_volume": 50000,
-      "increase": 800,
+      "query": "grocery stores open on christmas",
+      "search_volume": 1000000,
+      "increase": 1000,
       "categories": [
-        "business_and_finance"
+        "hobbies_and_leisure"
       ],
-      "news_token": "CmBTl3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu0Qi9BFqXmLQoMhfM2fnQuR-doLFW6i8JfEqKHwa2ONUPjLgptR-JWyR1D4kxjnIPO1lvw7CeEDAGs-Ors"
-    },
-    {
-      "query": "feliz noche buena",
-      "search_volume": 10000,
-      "increase": 400,
-      "categories": [
-        "hobbies_and_leisure",
-        "shopping",
-        "business_and_finance"
-      ],
-      "news_token": "rDgMzHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu156tqLUosXhQZD-FqTf1gh87WX1xRB-AANyxgC"
+      "news_token": "41DmY3icVdRdSFNhHMfx44UaGJImMwUtfFluShmoYNCFS6MQBtNCdIJKLoTS5nZ8SSkxYioKOXKJljonWqgI6thw5utFiPgahKXOG0UlwYtMMYrhRV2c7-WH3zn_5__8z3Oe2kGDrrRMZxTzCgvEgk1B-2ZZEAQvpfOVwaYrsT3I_O87ygtSx44ZveHhwBq47XILPDr0B_U2LOvINTWLsLnZDdfOXYKfLR7C7cpIrt8XBjsTpqRW_DRyP67VJTgtdhOOec5-zBVFsHzLifrB09eQz5ga4OTZY8xDdW8fuengOnx37YXUUW5ZitTRspsDUl_t_1IutXypKwfrVRZ9RP2LHZyXJjAeNqjkcII-FPVPw32R39BaMI-3-ZxfVsN75E8PrcjVaoHziHBzvSQH8pINDeyouAVXFfdj_9XiODy9jv4V5u3XeN-ezfmMio_gnpQQ1BvRP4Z9bFdgT2Uaz0e0C3mj_ypyi-c--hv6pUVenLEAd3rOo5595x3ybGs3XHf6m_9T8B48viZi_i9b7MgnmvzgTzPn4N4PPP-K8G7299eE_Mn3HeRTc_Psb-Q28r2HQZxnUpzUMd8Sl5G3ygb4_TLUqOc4buX9cMTvMRb5Gc-vWHmfufxxnynrd1XoR-_k_Zi6ncvz-uMr3FE3CaefBPzzGTAeHls"
     },
     {
       "query": "countdown to christmas",
-      "search_volume": 1000,
+      "search_volume": 2000,
       "increase": 400,
       "categories": [
         "shopping"
       ],
-      "news_token": "HhmD7Xica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq2nV0sXpeYtCg2G8LVXTFuMwp87zQWF7zehCIU__d5jFH5vlToyX009fwGEDwB9QjBv"
+      "news_token": "6JQBXnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq2nV0sXpeYtCg2G8LVXTFuMwp9-7zEyX009fwGEDwASJR-Q"
     },
     {
-      "query": "is the stock market open today",
+      "query": "nintendo",
       "search_volume": 20000,
-      "increase": 300,
+      "increase": 200,
       "categories": [
+        "technology",
+        "games",
         "business_and_finance"
       ],
-      "news_token": "hnSE8nica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRo0bpucXpeYtCg2G8LU15RYi85Unb3iHzFdv_vQMma_pb7UGhb_g-2EU82Yuk0Xma21vKULhbyrIRlG_tMkPma921bgSRX6WWD2EDwBFk03o"
+      "news_token": "K6QID3ica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZG7T5p90WpeYtCgyF8rep1m5H52p37Y1H48bfPoKjfk82Ewr_CuBGF_2CLEwr_6hUhZL7myffcKOb7CJ5G4TvcRFGvtdLHD4V_Z-FkFD5D3wYU81-trkLhu9c6oKgPclGF8AF8SGlX"
     },
     {
-      "query": "superintelligence",
-      "search_volume": 10000,
-      "increase": 300,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "movm6Hica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu2mrQWLUvMWhQZD-VU7GlH4Cxn_ovAXqT5C5mul_1-MIj9zVz-KfGgpNwo_56E9ivq2Ze4QPgAYhzvc"
-    },
-    {
-      "query": "dow jones industrial average",
-      "search_volume": 10000,
+      "query": "morgan stanley rating on spacex",
+      "search_volume": 5000,
       "increase": 200,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "hfQwFXica1xTlFpYmlpcEp-SWJI4d_J5BgYGRu1ZYvWLUvMWhQZD-BoC3-8i87W9-5uQ-VrF4rUo8v0vElH49QbuKOqPpGxH5mvKX2dCsS-Jtw9FfvusKSjyN0zPI_NV9-93ROarXTWuhPAB5KFRtQ"
+      "news_token": "Dn2QOHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2ILWGLUvMWhQZD-Bou8SshfADCrhIH"
     },
     {
       "query": "wendy's",
@@ -80,7 +62,16 @@
         "business_and_finance",
         "food_and_drink"
       ],
-      "news_token": "jXuQIHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRm3lM1mLUvMWhQZD-FoTfkyF8AHIiRLR"
+      "news_token": "dbB-DHica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRm3lM1mLUvMWhQZD-ds61iPztSTVJyHzNRvbbFDkGfo2oOhXncqHIv9sjhiKvHvbART5CT-moshv__UJRd5NSwBFfhfvUwgfANx_S9M"
+    },
+    {
+      "query": "dow jones industrial average",
+      "search_volume": 5000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "bvwd8Xica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu1ZYvWLUvMWhQZD-BoC3-8i87WOpGxH4ReL1yLztftfJKLw6w3cUcxL4u1D5mtunzUFwgcAIeU0zw"
     },
     {
       "query": "christmas countdown",
@@ -92,58 +83,60 @@
       "news_token": "ImuOV3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu3Zl5sXpeYtCg2G8r1vSyDzNS4lRiHzNb_YF0P4AN0kHlU"
     },
     {
-      "query": "mortgage rates today",
+      "query": "buc ee's",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "shopping",
+        "business_and_finance",
+        "food_and_drink"
+      ],
+      "news_token": "I2e_inica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu1ci6xFqXmLQoOh_H2hk1H4dVYhyHyt7S1FKHzOBXchfACzQCM4"
+    },
+    {
+      "query": "is meijer open on christmas",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "food_and_drink",
+        "business_and_finance",
+        "shopping",
+        "hobbies_and_leisure"
+      ],
+      "news_token": "-J4FWXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu2Zy2QXpeYtCg2G8LW2txQh87Urz76D8AEfghjm"
+    },
+    {
+      "query": "liquor stores open on christmas day",
       "search_volume": 2000,
-      "increase": 200,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "qj5PLXica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRu3up2cXpeYtCg2G8htPsCPzNRh_GqPIT1x-BYXvMekwMl-rcZEXinynTSUyX-3S5AXIfHX2LetQ-JtitiHzNZtD96C4R2zmSwgfAPfdTb4"
-    },
-    {
-      "query": "month",
-      "search_volume": 1000,
-      "increase": 200,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "hxR5Jnica1xTlFpYmlpcEp-SWJI4d_J5BgYGRu1gbZdFqXmLQoOh_GbXtyj8WWL1KPw5uwxQ-BOrRFD4K5aJo_DrN5gj87Uq-VhQ5JdV6aHwQ74yIfPVuYO-ofANM_pRzJstcRjCBwDtu07X"
-    },
-    {
-      "query": "bitcoin zcash price rally anthropic",
-      "search_volume": 1000,
       "increase": 100,
       "categories": [
+        "hobbies_and_leisure",
+        "shopping",
+        "food_and_drink",
         "business_and_finance"
       ],
-      "news_token": "EaBXT3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3gCV8WpeYtCg0GANM8DOU"
+      "news_token": "XD3aWnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRq1N-cKLUvMWhQZD-NqG0VOR-VrbW4pQ5CeWZ6DIbyrIRpHPux2Iws-Mmo3C33XxHArfX_QghA8AfEo68A"
     },
     {
-      "query": "xrp price projection 2030",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "KxICfnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm3LDTcXpeYtCg0GANKVDNA"
-    },
-    {
-      "query": "mortgage interest rates",
+      "query": "countdown",
       "search_volume": 500,
       "increase": 100,
       "categories": [
-        "business_and_finance"
+        "hobbies_and_leisure",
+        "entertainment",
+        "travel_and_transportation"
       ],
-      "news_token": "IXuBeHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq0v91oXpeYtCg2G8LUbT7Cj8LufnkXmqy9orEbhL9d9gcxX-9DfCeEDALZ5K8o"
+      "news_token": "kHKqOnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu2DyxwWpeYtCg2G8DXe9nxA5muvKrNG4W_YHIDCX3xdDoVv6fgSma8VuPsLqn6VORA-AKymNrU"
     },
     {
-      "query": "power outage nyc",
+      "query": "giada de laurentiis",
       "search_volume": 200,
       "increase": 100,
       "categories": [
-        "business_and_finance"
+        "food_and_drink",
+        "entertainment"
       ],
-      "news_token": "aGTbj3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu3Z3nMXpeYtCg2G8gN8DkD4AMZVEjs"
+      "news_token": "b_lXfHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu1577YvSs1bFBoM5Rd734DwAdoZEzU"
     },
     {
       "query": "microsoft windows 11 native nvme",
@@ -155,8 +148,17 @@
       "news_token": "92d9oXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu1pKTsWpeYtCg0GANKTDMA"
     },
     {
-      "query": "giant eagle christmas eve hours",
-      "search_volume": 1000,
+      "query": "microsoft",
+      "search_volume": 5000,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "H3juqXica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZG7STDl4tS8xaFBkP501J2oPCzrzGg8EvCfqPw-y2voPA3WT9D4a_8-B2Fr-PNg8LfKRCOwt-rYYrM19og_gNFXuKqCArf0f4iCn_zpVwUftiEGyj8DdKo-rdt2ADhAwBbq2ng"
+    },
+    {
+      "query": "is shoprite open on christmas",
+      "search_volume": 2000,
       "increase": 75,
       "categories": [
         "food_and_drink",
@@ -164,86 +166,35 @@
         "shopping",
         "hobbies_and_leisure"
       ],
-      "news_token": "gLUMCnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu2Zy2QXpeYtCg2G8LW2txSh8N20BCB8ABKDFzE"
+      "news_token": "ET8w3Xica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq1_Fa6LUvMWhQZD-dtbiiB8AM9pEsI"
     },
     {
-      "query": "shadow bald eagle mating attempt",
-      "search_volume": 1000,
+      "query": "gas stations open on christmas",
+      "search_volume": 2000,
       "increase": 75,
       "categories": [
-        "entertainment",
-        "hobbies_and_leisure",
-        "pets_and_animals"
+        "hobbies_and_leisure"
       ],
-      "news_token": "QdTgynica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRo0zXeWLUvMWhQYDANPEDNg"
+      "news_token": "TJIFqHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu3wzjmLUvMWhQZD-FrbW4ogfADInRKE"
     },
     {
-      "query": "james o'halloran price is right",
-      "search_volume": 1000,
-      "increase": 75,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "WGfzMXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3qyuhFqXmLQoMBz70MXQ"
-    },
-    {
-      "query": "musk criticizes panetta over starlink",
-      "search_volume": 500,
+      "query": "stake",
+      "search_volume": 100,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "SJsPn3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq0rHpWLUvMWhQYDANIeDKI"
+      "news_token": "i-Ttc3ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRu2s0rpFqXmLQoOh_A0ZhSh8vd4kFP7W7yYo_GlX5VD4sts8Ufiz2uNQ-Mbhdih8B5NtKPw-aXdkviaf3gwIHwBIaUPV"
     },
     {
-      "query": "nvidia 2030 outlook",
-      "search_volume": 500,
-      "increase": 75,
-      "categories": [
-        "business_and_finance",
-        "technology"
-      ],
-      "news_token": "_sG0pHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq0fdrMWpeYtCg2G8NU3cQZA-ADL9RIy"
-    },
-    {
-      "query": "t-mobile 2026 recap news",
-      "search_volume": 200,
-      "increase": 75,
-      "categories": [
-        "business_and_finance",
-        "technology",
-        "science"
-      ],
-      "news_token": "ooZ9i3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRm2Pa6WLUvMWhQZD-ROdL0D4AMobEpM"
-    },
-    {
-      "query": "stop and shop hours christmas eve",
-      "search_volume": 2000,
+      "query": "is price chopper open on christmas day",
+      "search_volume": 1000,
       "increase": 50,
       "categories": [
-        "hobbies_and_leisure",
         "food_and_drink",
         "business_and_finance"
       ],
-      "news_token": "3m-Tqnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu2a1rWLUvMWhQZD-FrbW4qQ-drhnXNQ5P9VuEL4AN5WHog"
-    },
-    {
-      "query": "cmp power outages",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "Yn7tOXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu1VZZsWpeYtCg2G8LUm125H4ffYbkDh_5kbCuEDAOtLHvU"
-    },
-    {
-      "query": "market close today",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "7v6hn3ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRs32PI1FqXmLQoMhfO1ZYvXIfI0bpudR5C02eaLwu5-eReaDzcssQfBVt5oh87XLeapR-Kp8nsh8La8FB5HN0yrr3wrhAwA1e0Tb"
+      "news_token": "vYycVHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu3GExKLUvMWhQZD-FrbW4pQ-JvyhZH52t7fBCF8AMRlHYo"
     },
     {
       "query": "ai chip stocks beyond nvidia",
@@ -252,16 +203,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "Jdxcfnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu1ZXVsWpeYtCg2G8it_-6HwO3hVkPma93lsUeRrZtSh8Bes_YjM1yrr34oiH3lpAQq_81EihA8AzwM8Fw"
-    },
-    {
-      "query": "jim cramer",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "wQyDxnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu1FRdcWpeYtCg2G8LUq-ViQ-dq-J5VQ-AVxDij8uN13UPgleWIo_EgFdxR-4JrZKPaJvf4A4QMAGqk5bQ"
+      "news_token": "vMBnrnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu1ZXVsWpeYtCg2G8LXK-rei8B8t4UDma8-ap4jCr5lRh8JfsPYjCj_y0gIUfuejRAgfAJQXNw4"
     },
     {
       "query": "meijer near me",
@@ -273,33 +215,13 @@
       "news_token": "R8GaHXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3teXsXpeYtCg2G8VuKIHwA0lIS6Q"
     },
     {
-      "query": "countdown",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "hobbies_and_leisure",
-        "entertainment"
-      ],
-      "news_token": "dLtxHXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu0V0xYvSs1bFBoM5ftNKELhL74uh8zX2jkrEoVf7v8TRf3sy80o8k-vlqLwD_fpoPCz2p6h6J87xQzCBwAtzULV"
-    },
-    {
-      "query": "mta",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance",
-        "travel_and_transportation"
-      ],
-      "news_token": "rpNc9Xica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu0lWRqLUvMWhQZD-c373yLzNfeU6qPIz-94isIvyd6OzNcS_vAERX_XlEco6if1uKCoXyyFat4itmYIHwAilUJD"
-    },
-    {
-      "query": "mstr stock",
+      "query": "shell",
       "search_volume": 200,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "6j8m1Hica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu10De1FqXmLQoOh_JlL7qLwFx3jQ-FPeP0Yma9hIh0M4QMAzxcjjQ"
+      "news_token": "h_ipXXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRq036X2LUlIXhQZD-NpBf8pQ-CV736Dwd81XQuFvNrZD4Wd8EEXhJ6sfQOZrKZh-QpF37jeB8AH5EDqH"
     }
   ]
 }
