@@ -10,20 +10,30 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 21,
+      "keywords_count": 18,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-25 21:30:59"
+      "last_updated_hkt": "2026-12-26 00:31:00"
     }
   },
   "trending_seeds": [
     {
-      "query": "grocery stores open on christmas",
-      "search_volume": 1000000,
+      "query": "home run inn pizza recall",
+      "search_volume": 5000,
       "increase": 1000,
       "categories": [
-        "hobbies_and_leisure"
+        "business_and_finance",
+        "food_and_drink"
       ],
-      "news_token": "41DmY3icVdRdSFNhHMfx44UaGJImMwUtfFluShmoYNCFS6MQBtNCdIJKLoTS5nZ8SSkxYioKOXKJljonWqgI6thw5utFiPgahKXOG0UlwYtMMYrhRV2c7-WH3zn_5__8z3Oe2kGDrrRMZxTzCgvEgk1B-2ZZEAQvpfOVwaYrsT3I_O87ygtSx44ZveHhwBq47XILPDr0B_U2LOvINTWLsLnZDdfOXYKfLR7C7cpIrt8XBjsTpqRW_DRyP67VJTgtdhOOec5-zBVFsHzLifrB09eQz5ga4OTZY8xDdW8fuengOnx37YXUUW5ZitTRspsDUl_t_1IutXypKwfrVRZ9RP2LHZyXJjAeNqjkcII-FPVPw32R39BaMI-3-ZxfVsN75E8PrcjVaoHziHBzvSQH8pINDeyouAVXFfdj_9XiODy9jv4V5u3XeN-ezfmMio_gnpQQ1BvRP4Z9bFdgT2Uaz0e0C3mj_ypyi-c--hv6pUVenLEAd3rOo5595x3ybGs3XHf6m_9T8B48viZi_i9b7MgnmvzgTzPn4N4PPP-K8G7299eE_Mn3HeRTc_Psb-Q28r2HQZxnUpzUMd8Sl5G3ygb4_TLUqOc4buX9cMTvMRb5Gc-vWHmfufxxnynrd1XoR-_k_Zi6ncvz-uMr3FE3CaefBPzzGTAeHls"
+      "news_token": "-CBzMnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu0lMWqLUvMWhQYDAM7TDDQ"
+    },
+    {
+      "query": "sr-71 parts hunt nasa response",
+      "search_volume": 5000,
+      "increase": 500,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "zLuOgHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu06bYdFqXmLQoMhfK18MQtkvvYCmwgUfo-GEQq_RKkGRf_eG_9Q5PcVWqLIR2-cg8I_kfAVhd9_F2oeAKTJQEE"
     },
     {
       "query": "countdown to christmas",
@@ -55,59 +65,8 @@
       "news_token": "Dn2QOHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2ILWGLUvMWhQZD-Bou8SshfADCrhIH"
     },
     {
-      "query": "wendy's",
-      "search_volume": 5000,
-      "increase": 200,
-      "categories": [
-        "business_and_finance",
-        "food_and_drink"
-      ],
-      "news_token": "dbB-DHica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRm3lM1mLUvMWhQZD-ds61iPztSTVJyHzNRvbbFDkGfo2oOhXncqHIv9sjhiKvHvbART5CT-moshv__UJRd5NSwBFfhfvUwgfANx_S9M"
-    },
-    {
-      "query": "dow jones industrial average",
-      "search_volume": 5000,
-      "increase": 200,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "bvwd8Xica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu1ZYvWLUvMWhQZD-BoC3-8i87WOpGxH4ReL1yLztftfJKLw6w3cUcxL4u1D5mtunzUFwgcAIeU0zw"
-    },
-    {
-      "query": "christmas countdown",
-      "search_volume": 5000,
-      "increase": 200,
-      "categories": [
-        "games"
-      ],
-      "news_token": "ImuOV3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu3Zl5sXpeYtCg2G8r1vSyDzNS4lRiHzNb_YF0P4AN0kHlU"
-    },
-    {
-      "query": "buc ee's",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "shopping",
-        "business_and_finance",
-        "food_and_drink"
-      ],
-      "news_token": "I2e_inica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu1ci6xFqXmLQoOh_H2hk1H4dVYhyHyt7S1FKHzOBXchfACzQCM4"
-    },
-    {
-      "query": "is meijer open on christmas",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "food_and_drink",
-        "business_and_finance",
-        "shopping",
-        "hobbies_and_leisure"
-      ],
-      "news_token": "-J4FWXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu2Zy2QXpeYtCg2G8LW2txQh87Urz76D8AEfghjm"
-    },
-    {
       "query": "liquor stores open on christmas day",
-      "search_volume": 2000,
+      "search_volume": 5000,
       "increase": 100,
       "categories": [
         "hobbies_and_leisure",
@@ -122,11 +81,9 @@
       "search_volume": 500,
       "increase": 100,
       "categories": [
-        "hobbies_and_leisure",
-        "entertainment",
-        "travel_and_transportation"
+        "hobbies_and_leisure"
       ],
-      "news_token": "kHKqOnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu2DyxwWpeYtCg2G8DXe9nxA5muvKrNG4W_YHIDCX3xdDoVv6fgSma8VuPsLqn6VORA-AKymNrU"
+      "news_token": "lcaln3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo23PR8WpeYtCg2G8LUPLnNA4S--LofC37A5AIW_qswahW_p-BKFfyjCD1W_yhwIHwCzJzYe"
     },
     {
       "query": "giada de laurentiis",
@@ -184,7 +141,28 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "i-Ttc3ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRu2s0rpFqXmLQoOh_A0ZhSh8vd4kFP7W7yYo_GlX5VD4sts8Ufiz2uNQ-Mbhdih8B5NtKPw-aXdkviaf3gwIHwBIaUPV"
+      "news_token": "MxzpB3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu2s0rpFqXmLQoOhfL3eJBT-1u8mKHzZbZ4o_GlX5VD4s9rjUPgOJtuQ-Zp8ejMgfADu4TOq"
+    },
+    {
+      "query": "is giant eagle open on christmas",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "food_and_drink",
+        "business_and_finance",
+        "shopping",
+        "hobbies_and_leisure"
+      ],
+      "news_token": "ycXWlXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu2Zy2QXpeYtCg2G8qtyVyHztdy0BFD421uKIHwAsEUdEA"
+    },
+    {
+      "query": "adebayo ogunlesi",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "NmpQY3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu0drUsWpeYtCg2G8LVa32yC8AHVrBNf"
     },
     {
       "query": "is price chopper open on christmas day",
@@ -206,22 +184,13 @@
       "news_token": "vMBnrnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu1ZXVsWpeYtCg2G8LXK-rei8B8t4UDma8-ap4jCr5lRh8JfsPYjCj_y0gIUfuejRAgfAJQXNw4"
     },
     {
-      "query": "meijer near me",
+      "query": "shell",
       "search_volume": 500,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "R8GaHXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3teXsXpeYtCg2G8VuKIHwA0lIS6Q"
-    },
-    {
-      "query": "shell",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "h_ipXXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRq036X2LUlIXhQZD-NpBf8pQ-CV736Dwd81XQuFvNrZD4Wd8EEXhJ6sfQOZrKZh-QpF37jeB8AH5EDqH"
+      "news_token": "X22zHHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRq036X2LUlIXhQZD-NpBf8pQ-CV736Dwd81XQuFnfBBF4SerH0Dma23jEEaRd-43QZFXMP0E4QMA7ww6Mw"
     }
   ]
 }
