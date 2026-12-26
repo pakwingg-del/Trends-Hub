@@ -10,15 +10,15 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 18,
+      "keywords_count": 21,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-26 00:31:00"
+      "last_updated_hkt": "2026-12-26 03:31:01"
     }
   },
   "trending_seeds": [
     {
       "query": "home run inn pizza recall",
-      "search_volume": 5000,
+      "search_volume": 10000,
       "increase": 1000,
       "categories": [
         "business_and_finance",
@@ -27,13 +27,22 @@
       "news_token": "-CBzMnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu0lMWqLUvMWhQYDAM7TDDQ"
     },
     {
-      "query": "sr-71 parts hunt nasa response",
-      "search_volume": 5000,
+      "query": "jared isaacman",
+      "search_volume": 10000,
       "increase": 500,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "zLuOgHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu06bYdFqXmLQoMhfK18MQtkvvYCmwgUfo-GEQq_RKkGRf_eG_9Q5PcVWqLIR2-cg8I_kfAVhd9_F2oeAKTJQEE"
+      "news_token": "5wEOSXica1xTlFpYmlpcEp-SWJI4d_J5BgYGRu06bYdFqXmLQoMhfK18MQtkvvYCmwgU_iT3WSj8Hg0jFH6JUg0KPycbVf2-QksU-_be-IfCj944B4V_IuErCn_a7QYU84wCciB8APpIUQY"
+    },
+    {
+      "query": "peso mexicano",
+      "search_volume": 2000,
+      "increase": 400,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "QMlNfHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3GC-WLUosXhQYDANODDNs"
     },
     {
       "query": "countdown to christmas",
@@ -45,17 +54,6 @@
       "news_token": "6JQBXnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq2nV0sXpeYtCg2G8LVXTFuMwp9-7zEyX009fwGEDwASJR-Q"
     },
     {
-      "query": "nintendo",
-      "search_volume": 20000,
-      "increase": 200,
-      "categories": [
-        "technology",
-        "games",
-        "business_and_finance"
-      ],
-      "news_token": "K6QID3ica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZG7T5p90WpeYtCgyF8rep1m5H52p37Y1H48bfPoKjfk82Ewr_CuBGF_2CLEwr_6hUhZL7myffcKOb7CJ5G4TvcRFGvtdLHD4V_Z-FkFD5D3wYU81-trkLhu9c6oKgPclGF8AF8SGlX"
-    },
-    {
       "query": "morgan stanley rating on spacex",
       "search_volume": 5000,
       "increase": 200,
@@ -65,16 +63,45 @@
       "news_token": "Dn2QOHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2ILWGLUvMWhQZD-Bou8SshfADCrhIH"
     },
     {
-      "query": "liquor stores open on christmas day",
+      "query": "nintendo",
+      "search_volume": 20000,
+      "increase": 100,
+      "categories": [
+        "technology",
+        "games",
+        "business_and_finance"
+      ],
+      "news_token": "K6QID3ica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZG7T5p90WpeYtCgyF8rep1m5H52p37Y1H48bfPoKjfk82Ewr_CuBGF_2CLEwr_6hUhZL7myffcKOb7CJ5G4TvcRFGvtdLHD4V_Z-FkFD5D3wYU81-trkLhu9c6oKgPclGF8AF8SGlX"
+    },
+    {
+      "query": "elon musk",
       "search_volume": 5000,
       "increase": 100,
       "categories": [
-        "hobbies_and_leisure",
-        "shopping",
-        "food_and_drink",
         "business_and_finance"
       ],
-      "news_token": "XD3aWnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRq1N-cKLUvMWhQZD-NqG0VOR-VrbW4pQ5CeWZ6DIbyrIRpHPux2Iws-Mmo3C33XxHArfX_QghA8AfEo68A"
+      "news_token": "0w1mOHica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZGrSselYtS8xaFBkP53RNikfnaR90eovCl_2igqGe4_QZFXi74FYp8a1QqCv9msweKer3uJhT5POXfKPJq98yQ-Wp3325FUb_9vCOK-iVd8ij8gx_9kfmaV5vjUOSP7fyPYt6ipV4QPgChnnIV"
+    },
+    {
+      "query": "meijer christmas hours",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "food_and_drink",
+        "business_and_finance",
+        "shopping",
+        "hobbies_and_leisure"
+      ],
+      "news_token": "3ITGJHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu2Zy2QXpeYtCg2G8qtyVyHztdy0BFD421uKUNRXnn0H4QMAtEkjkg"
+    },
+    {
+      "query": "greg abel buying cyclical stocks",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "5u8meHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq2zZ4QWpeYtCg2G8jdLhCLztaO8bCB8ABTDF1M"
     },
     {
       "query": "countdown",
@@ -96,15 +123,6 @@
       "news_token": "b_lXfHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu1577YvSs1bFBoM5Rd734DwAdoZEzU"
     },
     {
-      "query": "microsoft windows 11 native nvme",
-      "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "92d9oXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu1pKTsWpeYtCg0GANKTDMA"
-    },
-    {
       "query": "microsoft",
       "search_volume": 5000,
       "increase": 75,
@@ -112,6 +130,15 @@
         "business_and_finance"
       ],
       "news_token": "H3juqXica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZG7STDl4tS8xaFBkP501J2oPCzrzGg8EvCfqPw-y2voPA3WT9D4a_8-B2Fr-PNg8LfKRCOwt-rYYrM19og_gNFXuKqCArf0f4iCn_zpVwUftiEGyj8DdKo-rdt2ADhAwBbq2ng"
+    },
+    {
+      "query": "adebayo ogunlesi",
+      "search_volume": 2000,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "NmpQY3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu0drUsWpeYtCg2G8LVa32yC8AHVrBNf"
     },
     {
       "query": "is shoprite open on christmas",
@@ -126,13 +153,13 @@
       "news_token": "ET8w3Xica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq1_Fa6LUvMWhQZD-dtbiiB8AM9pEsI"
     },
     {
-      "query": "gas stations open on christmas",
-      "search_volume": 2000,
+      "query": "retirement benefits social security",
+      "search_volume": 1000,
       "increase": 75,
       "categories": [
-        "hobbies_and_leisure"
+        "business_and_finance"
       ],
-      "news_token": "TJIFqHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu3wzjmLUvMWhQZD-FrbW4ogfADInRKE"
+      "news_token": "4JKEw3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRm055i2LUvMWhQZD-OqqwVOR-dpMWZsgfADwWxam"
     },
     {
       "query": "stake",
@@ -144,25 +171,34 @@
       "news_token": "MxzpB3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu2s0rpFqXmLQoOhfL3eJBT-1u8mKHzZbZ4o_GlX5VD4s9rjUPgOJtuQ-Zp8ejMgfADu4TOq"
     },
     {
-      "query": "is giant eagle open on christmas",
+      "query": "shark cryoglow mask",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "WZyuknica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2AM28XpeYtCg0GANTQDRc"
+    },
+    {
+      "query": "is winco open on christmas",
       "search_volume": 2000,
       "increase": 50,
       "categories": [
         "food_and_drink",
         "business_and_finance",
-        "shopping",
-        "hobbies_and_leisure"
+        "hobbies_and_leisure",
+        "shopping"
       ],
-      "news_token": "ycXWlXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu2Zy2QXpeYtCg2G8qtyVyHztdy0BFD421uKIHwAsEUdEA"
+      "news_token": "x6i5snica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2CSfsWpeYtCg2G8hf4dUD4AM0ZEpI"
     },
     {
-      "query": "adebayo ogunlesi",
-      "search_volume": 1000,
+      "query": "gas stations open on christmas",
+      "search_volume": 2000,
       "increase": 50,
       "categories": [
-        "business_and_finance"
+        "hobbies_and_leisure"
       ],
-      "news_token": "NmpQY3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu0drUsWpeYtCg2G8LVa32yC8AHVrBNf"
+      "news_token": "TJIFqHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu3wzjmLUvMWhQZD-FrbW4ogfADInRKE"
     },
     {
       "query": "is price chopper open on christmas day",
@@ -175,22 +211,13 @@
       "news_token": "vYycVHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu3GExKLUvMWhQZD-FrbW4pQ-JvyhZH52t7fBCF8AMRlHYo"
     },
     {
-      "query": "ai chip stocks beyond nvidia",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "vMBnrnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu1ZXVsWpeYtCg2G8LXK-rei8B8t4UDma8-ap4jCr5lRh8JfsPYjCj_y0gIUfuejRAgfAJQXNw4"
-    },
-    {
       "query": "shell",
       "search_volume": 500,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "X22zHHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRq036X2LUlIXhQZD-NpBf8pQ-CV736Dwd81XQuFnfBBF4SerH0Dma23jEEaRd-43QZFXMP0E4QMA7ww6Mw"
+      "news_token": "kNOnR3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq036X2LUlIXhQZD-NpBf8pQ-CV736Dwk9UPIPO1FEw_ofC3cQijqHfuN4HwATzDLsM"
     }
   ]
 }
