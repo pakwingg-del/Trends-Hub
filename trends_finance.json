@@ -10,16 +10,16 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 21,
+      "keywords_count": 22,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-26 03:31:01"
+      "last_updated_hkt": "2026-12-26 06:30:59"
     }
   },
   "trending_seeds": [
     {
       "query": "home run inn pizza recall",
-      "search_volume": 10000,
-      "increase": 1000,
+      "search_volume": 20000,
+      "increase": 800,
       "categories": [
         "business_and_finance",
         "food_and_drink"
@@ -27,13 +27,23 @@
       "news_token": "-CBzMnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu0lMWqLUvMWhQYDAM7TDDQ"
     },
     {
-      "query": "jared isaacman",
-      "search_volume": 10000,
+      "query": "public parking",
+      "search_volume": 5000,
       "increase": 500,
+      "categories": [
+        "travel_and_transportation",
+        "business_and_finance"
+      ],
+      "news_token": "S7xLK3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu0FdjyLUvMWhQZD-cFLhCB8ALasEU8"
+    },
+    {
+      "query": "sr-71 parts hunt nasa response",
+      "search_volume": 10000,
+      "increase": 400,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "5wEOSXica1xTlFpYmlpcEp-SWJI4d_J5BgYGRu06bYdFqXmLQoMhfK18MQtkvvYCmwgU_iT3WSj8Hg0jFH6JUg0KPycbVf2-QksU-_be-IfCj944B4V_IuErCn_a7QYU84wCciB8APpIUQY"
+      "news_token": "JoRG2Xica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu06bYdFqXmLQoMhfK18MQtkvvYCmwgUfo-GEQq_RKkGRX__XVR-9MY5KOpzsmeh8PcVWqKo33vjH4QPAG6CP5Y"
     },
     {
       "query": "peso mexicano",
@@ -45,15 +55,6 @@
       "news_token": "QMlNfHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3GC-WLUosXhQYDANODDNs"
     },
     {
-      "query": "countdown to christmas",
-      "search_volume": 2000,
-      "increase": 400,
-      "categories": [
-        "shopping"
-      ],
-      "news_token": "6JQBXnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq2nV0sXpeYtCg2G8LVXTFuMwp9-7zEyX009fwGEDwASJR-Q"
-    },
-    {
       "query": "morgan stanley rating on spacex",
       "search_volume": 5000,
       "increase": 200,
@@ -63,54 +64,22 @@
       "news_token": "Dn2QOHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2ILWGLUvMWhQZD-Bou8SshfADCrhIH"
     },
     {
-      "query": "nintendo",
-      "search_volume": 20000,
-      "increase": 100,
+      "query": "gas stations open on christmas day",
+      "search_volume": 5000,
+      "increase": 200,
       "categories": [
-        "technology",
-        "games",
-        "business_and_finance"
+        "hobbies_and_leisure"
       ],
-      "news_token": "K6QID3ica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZG7T5p90WpeYtCgyF8rep1m5H52p37Y1H48bfPoKjfk82Ewr_CuBGF_2CLEwr_6hUhZL7myffcKOb7CJ5G4TvcRFGvtdLHD4V_Z-FkFD5D3wYU81-trkLhu9c6oKgPclGF8AF8SGlX"
+      "news_token": "cGCunHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu3wzjmLUvMWhQZD-FrbW4qQ-dpFTmoo_InlGSj8wPqzED4AxrojVQ"
     },
     {
-      "query": "elon musk",
+      "query": "elon musk jimmy panetta dispute",
       "search_volume": 5000,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "0w1mOHica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZGrSselYtS8xaFBkP53RNikfnaR90eovCl_2igqGe4_QZFXi74FYp8a1QqCv9msweKer3uJhT5POXfKPJq98yQ-Wp3325FUb_9vCOK-iVd8ij8gx_9kfmaV5vjUOSP7fyPYt6ipV4QPgChnnIV"
-    },
-    {
-      "query": "meijer christmas hours",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "food_and_drink",
-        "business_and_finance",
-        "shopping",
-        "hobbies_and_leisure"
-      ],
-      "news_token": "3ITGJHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu2Zy2QXpeYtCg2G8qtyVyHztdy0BFD421uKUNRXnn0H4QMAtEkjkg"
-    },
-    {
-      "query": "greg abel buying cyclical stocks",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "5u8meHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq2zZ4QWpeYtCg2G8jdLhCLztaO8bCB8ABTDF1M"
-    },
-    {
-      "query": "countdown",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "hobbies_and_leisure"
-      ],
-      "news_token": "lcaln3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo23PR8WpeYtCg2G8LUPLnNA4S--LofC37A5AIW_qswahW_p-BKFfyjCD1W_yhwIHwCzJzYe"
+      "news_token": "hEiwL3ica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZGrSselYtS8xaFBkP42nrdTSh86T8ayHyt17O4UPjVos9Q1B-IOIoi3xqViiIvF_wKRf5mswcKP0_5Nwp_Tlsaiv6DH_1R5Lefd0SRX9Ilj8JnWG-IzNe82hwH4QMAmqlj1Q"
     },
     {
       "query": "giada de laurentiis",
@@ -130,6 +99,15 @@
         "business_and_finance"
       ],
       "news_token": "H3juqXica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZG7STDl4tS8xaFBkP501J2oPCzrzGg8EvCfqPw-y2voPA3WT9D4a_8-B2Fr-PNg8LfKRCOwt-rYYrM19og_gNFXuKqCArf0f4iCn_zpVwUftiEGyj8DdKo-rdt2ADhAwBbq2ng"
+    },
+    {
+      "query": "greg abel buying cyclical stocks",
+      "search_volume": 2000,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "5u8meHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq2zZ4QWpeYtCg2G8jdLhCLztaO8bCB8ABTDF1M"
     },
     {
       "query": "adebayo ogunlesi",
@@ -153,13 +131,23 @@
       "news_token": "ET8w3Xica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq1_Fa6LUvMWhQZD-dtbiiB8AM9pEsI"
     },
     {
+      "query": "aeropuerto internacional de miami",
+      "search_volume": 1000,
+      "increase": 75,
+      "categories": [
+        "travel_and_transportation",
+        "business_and_finance"
+      ],
+      "news_token": "RsSqeHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu0ZQT8XpRYvCg2G8uf2OSDztQ7tjEKRrwr1g_AB5VgeSw"
+    },
+    {
       "query": "retirement benefits social security",
       "search_volume": 1000,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "4JKEw3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRm055i2LUvMWhQZD-OqqwVOR-dpMWZsgfADwWxam"
+      "news_token": "_uW4A3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRm055i2LUvMWhQZD-Zm3SpH56qrBU1HkmbI2QfgAnsgcrA"
     },
     {
       "query": "stake",
@@ -172,7 +160,7 @@
     },
     {
       "query": "shark cryoglow mask",
-      "search_volume": 2000,
+      "search_volume": 5000,
       "increase": 50,
       "categories": [
         "business_and_finance"
@@ -192,13 +180,16 @@
       "news_token": "x6i5snica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2CSfsWpeYtCg2G8hf4dUD4AM0ZEpI"
     },
     {
-      "query": "gas stations open on christmas",
+      "query": "is giant eagle open on christmas",
       "search_volume": 2000,
       "increase": 50,
       "categories": [
+        "food_and_drink",
+        "business_and_finance",
+        "shopping",
         "hobbies_and_leisure"
       ],
-      "news_token": "TJIFqHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu3wzjmLUvMWhQZD-FrbW4ogfADInRKE"
+      "news_token": "ycXWlXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu2Zy2QXpeYtCg2G8qtyVyHztdy0BFD421uKIHwAsEUdEA"
     },
     {
       "query": "is price chopper open on christmas day",
@@ -217,7 +208,25 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "kNOnR3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq036X2LUlIXhQZD-NpBf8pQ-CV736Dwk9UPIPO1FEw_ofC3cQijqHfuN4HwATzDLsM"
+      "news_token": "XxPWknica1xTlFpYmlpcEp-SWJI4a_J5BgYGRi0F00-LUlIXhQZD-NpBf8pQ-CV736DwnftNUPjJ6gdQ-PsuoZintY1DGIX_Jr0PRb3Pmk0o8pcUZkL4AKuMQUU"
+    },
+    {
+      "query": "iren",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "uR140Xica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu22fLFFmSWLQoMhfK0Tky1Q-EHGfMh87QmvH6PIB2ZpofDnWNYi8zWmz9gF4QMAxGYu0A"
+    },
+    {
+      "query": "ashton kutcher",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "y6Ejynica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu2SptZFqXmLQoMhfK0E5gfIfM2ZjrbIfPXd3ysgfAC70h3w"
     }
   ]
 }
