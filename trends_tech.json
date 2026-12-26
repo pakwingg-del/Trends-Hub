@@ -10,263 +10,104 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 27,
+      "keywords_count": 10,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-25 21:31:00"
+      "last_updated_hkt": "2026-12-26 21:31:16"
     }
   },
   "trending_seeds": [
     {
-      "query": "new tesla models 2027",
+      "query": "hailee steinfeld",
       "search_volume": 20000,
-      "increase": 900,
-      "categories": [
-        "autos_and_vehicles"
-      ],
-      "news_token": "mOWCSnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm2lD_KLUvMWhQYDAM6wDD8"
-    },
-    {
-      "query": "nintendo",
-      "search_volume": 20000,
-      "increase": 200,
-      "categories": [
-        "technology",
-        "games",
-        "business_and_finance"
-      ],
-      "news_token": "K6QID3ica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZG7T5p90WpeYtCgyF8rep1m5H52p37Y1H48bfPoKjfk82Ewr_CuBGF_2CLEwr_6hUhZL7myffcKOb7CJ5G4TvcRFGvtdLHD4V_Z-FkFD5D3wYU81-trkLhu9c6oKgPclGF8AF8SGlX"
-    },
-    {
-      "query": "openai",
-      "search_volume": 5000,
-      "increase": 200,
-      "categories": [
-        "other"
-      ],
-      "news_token": "pXpDyXica1xTlFpYmlpcEp-SWJI4d_J5BgYGRq3dRqmLUvMWhQZD-en_F6PwS3ntkPmasxo4UOQdPjiiyP_gl0Lma-uZ1KHw5yrPQ-Ebhzag8NdHLkAx33pGAAqflzsYma8es0APwgcAFSZOHQ"
-    },
-    {
-      "query": "ice online detainee locator ruling",
-      "search_volume": 5000,
-      "increase": 200,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "li7b33ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu35H_wWpeYtCg2G8LXsYoVR-MW6D5D52is1lkH4AL6AHXg"
-    },
-    {
-      "query": "xbox",
-      "search_volume": 10000,
-      "increase": 100,
-      "categories": [
-        "games",
-        "technology"
-      ],
-      "news_token": "V6aMl3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRi2lAOlFqXmLQoMhfO1A4b8o_J1MCSh85_5cZL5W4mILFPm6KS4o_O1PGVH4ssKTUPiLV32A8AG8GTjy"
-    },
-    {
-      "query": "jon favreau",
-      "search_volume": 5000,
-      "increase": 100,
+      "increase": 1000,
       "categories": [
         "entertainment"
       ],
-      "news_token": "W-XFenica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu1dRzcuSs1bFBoMANauDT4"
+      "news_token": "cJfoBHica1xTlFpYmlpcEp-SWJI4d_J5BgYGRq3Xmp8WpeYtCg2G8LWrmo-h8PeqeaLw28_dQeZruahGI_M1b_fao6i_2NOLwj8sWo_MV3f-fhyF_2GFE4r6o249KPwTHNtR7PcRyYDwAR-rUzw"
     },
     {
-      "query": "playstation security warning ps5",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "technology",
-        "games"
-      ],
-      "news_token": "LUdqTnica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZGrQW37i9KzVsUGgzlz5Y4jMIvLZRA5mvvfh-Dwt8Zr4eivqc3D4W_Sa0FRf3GaYYofE9bVHmHm0Io_AX9_Sj8fcKrUfh1zftR-D52K1Hsb2P7iczXmPScC0W-Vl8UhT9VUwXCBwAZXm3-"
-    },
-    {
-      "query": "galaxy s27 pro specs leak",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "MmZh8Xica1xTlFpYmlpcEp-SWJI4efJ5BgYGRi2uwrOLUvMWhQZD-S-NtZH52qb1mhA-AAerFxQ"
-    },
-    {
-      "query": "seattle airport ice detention ruling",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "swaP_Xica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq1i3QeLUvMWhQZD-NrzP_gh87UEXY5C-AAfnBgf"
-    },
-    {
-      "query": "the hacker news",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "fmBb0Xica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu2mB1MWpeYtCg2G8jcXfkHma_Wtm40ivzh_Egp_o6oVCt_jeh0Kf7q4Hgrf0f4iCn8GlzoKf5M_1D0AAglAjA"
-    },
-    {
-      "query": "météo demain",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "climate"
-      ],
-      "news_token": "VX_6inica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu0Nf7csSitaFBoM4Wud360P4QMA34sTfw"
-    },
-    {
-      "query": "microsoft windows 11 native nvme",
-      "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "92d9oXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu1pKTsWpeYtCg0GANKTDMA"
-    },
-    {
-      "query": "power outage map",
-      "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "other"
-      ],
-      "news_token": "wE41Nnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu1VPE8XpeYtCg2G8DX3lOoj87WnVDeh8vV9UPhzb1Qg87V6bDegyBd-X47CT-faCeEDADT6NWc"
-    },
-    {
-      "query": "power outage nyc",
-      "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "other"
-      ],
-      "news_token": "Hiaxxnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu31aWcWpeYtCg2G8qfo-0D4AM1aEkw"
-    },
-    {
-      "query": "ipad",
-      "search_volume": 20000,
-      "increase": 75,
-      "categories": [
-        "technology"
-      ],
-      "news_token": "QoapP3ica1xTlFpYmlpcEp-SWJI4b_J5BgYGRm2P63WLUvMWhQZD-XsCH6LwM82-ofB3mumg8ZNR-BOmOiDzta50R6HwV_otQlHfv1UThb9xiSsKf_X2aSj82ZdfofC5HrujmF8TJQLhAwAQM1i6"
-    },
-    {
-      "query": "iphone 18",
+      "query": "xbox game pass game removals",
       "search_volume": 10000,
-      "increase": 75,
+      "increase": 600,
       "categories": [
+        "games",
         "technology"
       ],
-      "news_token": "YL19nnica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq2-N8WLshIXhQZD-Np7Opai8DvkLFD4QtsTUfgla-Yg8zWSnqihyHs94YbwARRELuU"
+      "news_token": "LDo4lHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm3FGYKLUvMWhQYDAMuFC9g"
     },
     {
-      "query": "universal studios",
+      "query": "air france boeing 777",
       "search_volume": 5000,
-      "increase": 75,
+      "increase": 500,
+      "categories": [
+        "travel_and_transportation",
+        "business_and_finance"
+      ],
+      "news_token": "I3NAVXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu3LGc6LUvMWhQZD-deS65H5Wkflf0D4ACOSGLs"
+    },
+    {
+      "query": "power outage",
+      "search_volume": 2000,
+      "increase": 300,
       "categories": [
         "other"
       ],
-      "news_token": "MkZOjnica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRm2PlOBFqXmLQoOhfPezRSj8JTceovCnhq1F4XuLcCHztb6X7EGR3_1uBgp_-vHfyHyNS4lRKPIbbgShmDfr_hpkvqrprOUQPgD3Y08D"
+      "news_token": "Ot38BXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRm1OvseLUvMWhQZD-Xf1p6Pw76RPQ-G7Saqj8BfP6UHh33wdjczX3FOqjyI_sVwTma-1QfI5hA8AdPk6og"
     },
     {
-      "query": "microsoft",
+      "query": "rhobh bozoma saint john fall",
       "search_volume": 5000,
-      "increase": 75,
+      "increase": 200,
       "categories": [
-        "business_and_finance"
+        "entertainment"
       ],
-      "news_token": "H3juqXica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZG7STDl4tS8xaFBkP501J2oPCzrzGg8EvCfqPw-y2voPA3WT9D4a_8-B2Fr-PNg8LfKRCOwt-rYYrM19og_gNFXuKqCArf0f4iCn_zpVwUftiEGyj8DdKo-rdt2ADhAwBbq2ng"
+      "news_token": "Wq4ianica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm3mxX8XpeYtCg0GANFDDLE"
     },
     {
-      "query": "ps5 games",
+      "query": "artificial intelligence",
       "search_volume": 5000,
-      "increase": 50,
-      "categories": [
-        "technology",
-        "games"
-      ],
-      "news_token": "70ddbHica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZGrXzm6YtS8xaFBkP5eSt2oPBTU7SR-dpODTtR-LsnuaKoX3DrPor8zng9FP5k98Uo6ludm1HkF6-ORlXvYYCifvqqEhT5PY7zUPg2R1NQ1D9a-BxF3pP1F4QPAH42ZD8"
-    },
-    {
-      "query": "tesla",
-      "search_volume": 5000,
-      "increase": 50,
-      "categories": [
-        "autos_and_vehicles"
-      ],
-      "news_token": "Q_FRbXica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZGrU0Ocxal5i0KDYbyuyfEIvO192ybjsIvDLNFUf94xlYU_mfNySjqA6wPocj_fxWPIq_0QR6Fz1JxF5mvqVucjCK_wmMHCl8rMhSFny3uhaI_YXcIMl9dNOsVhA8AIoBjFw"
-    },
-    {
-      "query": "iphone 15",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "technology",
-        "shopping"
-      ],
-      "news_token": "UvoZO3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu3S1ieLshIXhQZD-Zb_dSF8AM5-Eo8"
-    },
-    {
-      "query": "universal studios orlando",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "travel_and_transportation"
-      ],
-      "news_token": "hkOu9Hica1xTlFpYmlpcEp-SWJI4efJ5BgYGRm33s0WLUvMWhQZD-R4pwSj8JTceQvgAFmUYjA"
-    },
-    {
-      "query": "playstation 5",
-      "search_volume": 2000,
-      "increase": 50,
+      "increase": 100,
       "categories": [
         "law_and_government"
       ],
-      "news_token": "2qDFonica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu265v2LUvMWhQZD-Qv6-5H5WvnM01Hkd7-PQZFPTdFGlZ_kisKXe7ANRX3eih0QPgBNUjXC"
+      "news_token": "EqoQsHica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRu3ulX8XpeYtCg2G8DU9e3cj87WzZq1G4d9WrkThX1X-iszX2m2UiiI_dzo_Cn_by3ko6k9tX4sir_fBH4U_QakLxX03VXdC-ABf5U6X"
     },
     {
-      "query": "ai chip stocks beyond nvidia",
-      "search_volume": 1000,
-      "increase": 50,
+      "query": "boxing day 2026",
+      "search_volume": 2000,
+      "increase": 100,
       "categories": [
-        "business_and_finance"
+        "shopping",
+        "technology"
       ],
-      "news_token": "vMBnrnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu1ZXVsWpeYtCg2G8LXK-rei8B8t4UDma8-ap4jCr5lRh8JfsPYjCj_y0gIUfuejRAgfAJQXNw4"
+      "news_token": "YGTjIHica1xTlFpYmlpcEp-SWJI4b_J5BgYGRu2zz18tSs1bFBoM5c_hE0Lma16uf4oi33hnDQq_fXo4Cn9Dxg9kvpZNiRqK_F3Hxyh8Hz1zFP71ZaGo5m0NQeEbvl-EYr7cGQtkvkblVyMIHwDmC1mz"
     },
     {
-      "query": "google play",
+      "query": "anthony bourdain",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "food_and_drink"
+      ],
+      "news_token": "aJIKbHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu0LT1cuSs1bFBoM5Qspn4TwAdfPErg"
+    },
+    {
+      "query": "pointclickcare outage",
       "search_volume": 200,
       "increase": 50,
       "categories": [
         "technology"
       ],
-      "news_token": "Rrx_KHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu2EjiuLUvMWhQZD-bujUPmrTKpQ-DOX6qDwAxkuoPC9Wn-j8OOiniLz1e_poshr2u6qgPAB7KA73A"
+      "news_token": "I0-m4nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3t3BqLUvMWhQYDAM0EC_g"
     },
     {
-      "query": "democrats student loan borrower aid",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "politics",
-        "jobs_and_education",
-        "law_and_government"
-      ],
-      "news_token": "Aj1bpHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu2V5vcWpeYtCg2G8LVcbH4g87VL9p1F4c97_wnCBwDp4h-r"
-    },
-    {
-      "query": "the guardian",
+      "query": "chip",
       "search_volume": 100,
       "increase": 50,
       "categories": [
-        "science",
-        "technology"
+        "other"
       ],
-      "news_token": "bTnOX3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu01thsXpeYtCg2G8LWS9bRR-IF7YpH52nNTBFHkw5a9ROZr7inVR-Gv2mmKoj5RShLFvG1doSj8tVNzIXwA-zY_Sw"
+      "news_token": "Ij8IEHica1xTlFpYmlpcEp-SWJI4e_J5BgYGRq2y_q2LUvMWhQZD-Np3BZKQ-ZqVDxlQ5G_b5KDw8ypjUfjMKc0o_J3xx1D4V_Y8Q-ar7X7MhmLfBL4_KPwVk1dB-ADMxkeZ"
     }
   ]
 }

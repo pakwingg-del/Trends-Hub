@@ -10,16 +10,26 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 22,
+      "keywords_count": 20,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-26 06:30:59"
+      "last_updated_hkt": "2026-12-26 21:31:11"
     }
   },
   "trending_seeds": [
     {
+      "query": "impuesto",
+      "search_volume": 5000,
+      "increase": 900,
+      "categories": [
+        "business_and_finance",
+        "law_and_government"
+      ],
+      "news_token": "kmVEVXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu1zCu8WpRYvCg2G8q-r2qPwpzbvQeZruSY4ocifc_WA8AHldyOL"
+    },
+    {
       "query": "home run inn pizza recall",
       "search_volume": 20000,
-      "increase": 800,
+      "increase": 600,
       "categories": [
         "business_and_finance",
         "food_and_drink"
@@ -27,14 +37,14 @@
       "news_token": "-CBzMnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu0lMWqLUvMWhQYDAM7TDDQ"
     },
     {
-      "query": "public parking",
+      "query": "air france boeing 777",
       "search_volume": 5000,
       "increase": 500,
       "categories": [
         "travel_and_transportation",
         "business_and_finance"
       ],
-      "news_token": "S7xLK3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu0FdjyLUvMWhQZD-cFLhCB8ALasEU8"
+      "news_token": "I3NAVXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu3LGc6LUvMWhQZD-deS65H5Wkflf0D4ACOSGLs"
     },
     {
       "query": "sr-71 parts hunt nasa response",
@@ -43,7 +53,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "JoRG2Xica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu06bYdFqXmLQoMhfK18MQtkvvYCmwgUfo-GEQq_RKkGRX__XVR-9MY5KOpzsmeh8PcVWqKo33vjH4QPAG6CP5Y"
+      "news_token": "Nkc66nica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRu06bYdFqXmLQoMhfK18MQtkvvYk91ko_B4NIxT1VzwqUeS3zRVC4Zco1aCoj944B0V-X6ElCt8oIAeFv5PRFIWfkw11DwDV2UjO"
     },
     {
       "query": "peso mexicano",
@@ -55,50 +65,78 @@
       "news_token": "QMlNfHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3GC-WLUosXhQYDANODDNs"
     },
     {
-      "query": "morgan stanley rating on spacex",
-      "search_volume": 5000,
-      "increase": 200,
+      "query": "elon musk jimmy panetta dispute",
+      "search_volume": 10000,
+      "increase": 300,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "Dn2QOHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2ILWGLUvMWhQZD-Bou8SshfADCrhIH"
+      "news_token": "LoZZAHica1xTlFpYmlpcEp-SWJJ4h0Fk8nkGBgZGrSselYtS8xaFBkP42hfvnEHma20_74giH_M6A4W_pEsehX_woz-K_iVvelDkd9Y3o_B3p-9DUS_3bzuK_On5n1DkX8_iQpHX625Cke-eEIvC33OlEJmv-XJaKIp8nvJvFPPkgl-hyLdGpaLIX266AOEDAG0PgDg"
     },
     {
-      "query": "gas stations open on christmas day",
+      "query": "retirement benefits social security",
+      "search_volume": 2000,
+      "increase": 300,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "_uW4A3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRm055i2LUvMWhQZD-Zm3SpH56qrBU1HkmbI2QfgAnsgcrA"
+    },
+    {
+      "query": "is the stock market open today",
+      "search_volume": 1000,
+      "increase": 300,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "M1xWO3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu1DazcuSs1bFBoM4WvcMD0P4QMA2XsTVQ"
+    },
+    {
+      "query": "are banks open today",
       "search_volume": 5000,
-      "increase": 200,
+      "increase": 100,
       "categories": [
         "hobbies_and_leisure"
       ],
-      "news_token": "cGCunHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu3wzjmLUvMWhQZD-FrbW4qQ-dpFTmoo_InlGSj8wPqzED4AxrojVQ"
+      "news_token": "ftbpgXica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZGre0tRYtS8xaFBkP42mf-xKDwNeUWIvO1Pq74gCI_-5AoCn_X54so_CtnZ6Hwr5p2oJjnpiWAIl959h0Kf6b8FBR-kZMaCj-w_iwKX3iuLAp_lvhzFP7OYlYU_uZ1v1Hcc-AWO4QPAMqocY0"
     },
     {
-      "query": "elon musk jimmy panetta dispute",
-      "search_volume": 5000,
+      "query": "simple flying",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "travel_and_transportation",
+        "business_and_finance"
+      ],
+      "news_token": "-IoPAXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu1rIXMXpeYtCg2G8reeeg3hAwDVmhON"
+    },
+    {
+      "query": "principal financial restores account access",
+      "search_volume": 500,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "hEiwL3ica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZGrSselYtS8xaFBkP42nrdTSh86T8ayHyt17O4UPjVos9Q1B-IOIoi3xqViiIvF_wKRf5mswcKP0_5Nwp_Tlsaiv6DH_1R5Lefd0SRX9Ilj8JnWG-IzNe82hwH4QMAmqlj1Q"
+      "news_token": "7JEmQnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu1GE_9FqXmLQoOh_Nu2Rih8OeYtyHytOtt9KPLby3VR-GryD1D4y_bYoPBvOQdD-ACOQDNZ"
     },
     {
-      "query": "giada de laurentiis",
-      "search_volume": 200,
+      "query": "what time does walmart open the day after christmas",
+      "search_volume": 100,
       "increase": 100,
       "categories": [
-        "food_and_drink",
-        "entertainment"
+        "shopping",
+        "hobbies_and_leisure"
       ],
-      "news_token": "b_lXfHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu1577YvSs1bFBoM5Rd734DwAdoZEzU"
+      "news_token": "NXNpFXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu0rZ2ctSs1bFBoM4WttbymC8AHbBBND"
     },
     {
-      "query": "microsoft",
+      "query": "adebayo ogunlesi",
       "search_volume": 5000,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "H3juqXica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZG7STDl4tS8xaFBkP501J2oPCzrzGg8EvCfqPw-y2voPA3WT9D4a_8-B2Fr-PNg8LfKRCOwt-rYYrM19og_gNFXuKqCArf0f4iCn_zpVwUftiEGyj8DdKo-rdt2ADhAwBbq2ng"
+      "news_token": "81qIW3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu0drUsWpeYtCg0GANRBDO8"
     },
     {
       "query": "greg abel buying cyclical stocks",
@@ -107,108 +145,35 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "5u8meHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRq2zZ4QWpeYtCg2G8jdLhCLztaO8bCB8ABTDF1M"
+      "news_token": "u9cAPHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu3bsyQXpeYtCg2G8LU2S4Si8M-eEYLwARdXGAE"
     },
     {
-      "query": "adebayo ogunlesi",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "NmpQY3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu0drUsWpeYtCg2G8LVa32yC8AHVrBNf"
-    },
-    {
-      "query": "is shoprite open on christmas",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
-        "food_and_drink",
-        "business_and_finance",
-        "shopping",
-        "hobbies_and_leisure"
-      ],
-      "news_token": "ET8w3Xica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq1_Fa6LUvMWhQZD-dtbiiB8AM9pEsI"
-    },
-    {
-      "query": "aeropuerto internacional de miami",
-      "search_volume": 1000,
-      "increase": 75,
-      "categories": [
-        "travel_and_transportation",
-        "business_and_finance"
-      ],
-      "news_token": "RsSqeHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu0ZQT8XpRYvCg2G8uf2OSDztQ7tjEKRrwr1g_AB5VgeSw"
-    },
-    {
-      "query": "retirement benefits social security",
+      "query": "xrp ledger",
       "search_volume": 1000,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "_uW4A3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRm055i2LUvMWhQZD-Zm3SpH56qrBU1HkmbI2QfgAnsgcrA"
+      "news_token": "lktp-Xica1xTlFpYmlpcEp-SWJI4e_J5BgYGRu1Nz4sWpeYtCg2G8LU-9Lkj87UvHe9H4S_Uf4HC3_VEH4Wv18eFwr-ZE4vM1yyb04Yiv7JbBsX-meYSKPKXFztC-ACdYEeC"
     },
     {
-      "query": "stake",
-      "search_volume": 100,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "MxzpB3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu2s0rpFqXmLQoOhfL3eJBT-1u8mKHzZbZ4o_GlX5VD4s9rjUPgOJtuQ-Zp8ejMgfADu4TOq"
-    },
-    {
-      "query": "shark cryoglow mask",
-      "search_volume": 5000,
+      "query": "greg abel",
+      "search_volume": 200,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "WZyuknica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2AM28XpeYtCg0GANTQDRc"
+      "news_token": "-3M7VHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRq3NEqGLUvMWhQZD-Nq3Z0ki87XOnhFC5mskv_FFkXdcVADhAwDJwSOI"
     },
     {
-      "query": "is winco open on christmas",
-      "search_volume": 2000,
+      "query": "indonesia",
+      "search_volume": 200,
       "increase": 50,
       "categories": [
-        "food_and_drink",
-        "business_and_finance",
-        "hobbies_and_leisure",
-        "shopping"
-      ],
-      "news_token": "x6i5snica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2CSfsWpeYtCg2G8hf4dUD4AM0ZEpI"
-    },
-    {
-      "query": "is giant eagle open on christmas",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
-        "food_and_drink",
-        "business_and_finance",
-        "shopping",
-        "hobbies_and_leisure"
-      ],
-      "news_token": "ycXWlXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu2Zy2QXpeYtCg2G8qtyVyHztdy0BFD421uKIHwAsEUdEA"
-    },
-    {
-      "query": "is price chopper open on christmas day",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "food_and_drink",
+        "law_and_government",
         "business_and_finance"
       ],
-      "news_token": "vYycVHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu3GExKLUvMWhQZD-FrbW4pQ-JvyhZH52t7fBCF8AMRlHYo"
-    },
-    {
-      "query": "shell",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "XxPWknica1xTlFpYmlpcEp-SWJI4a_J5BgYGRi0F00-LUlIXhQZD-NpBf8pQ-CV736DwnftNUPjJ6gdQ-PsuoZintY1DGIX_Jr0PRb3Pmk0o8pcUZkL4AKuMQUU"
+      "news_token": "N0NNmHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu0WQZVFqXmLQoOh_CP6E5D5WtXzElDk_e_sQpHPWP8Ehb-2wxqZr_K1nAWZr2F78BsyX32W6ioIHwCL8zs_"
     },
     {
       "query": "iren",
@@ -217,7 +182,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "uR140Xica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu22fLFFmSWLQoMhfK0Tky1Q-EHGfMh87QmvH6PIB2ZpofDnWNYi8zWmz9gF4QMAxGYu0A"
+      "news_token": "DWQ7ZXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu22fLFFmSWLQoMhfK0Tky2Q-doTXj9G5mtMn7ELwgcA0ZwfAQ"
     },
     {
       "query": "ashton kutcher",
@@ -226,7 +191,16 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "y6Ejynica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu2SptZFqXmLQoMhfK0E5gfIfM2ZjrbIfPXd3ysgfAC70h3w"
+      "news_token": "tWmB7Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2SptZFqXmLQoMB0OwMiQ"
+    },
+    {
+      "query": "walmart.com",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "shopping"
+      ],
+      "news_token": "Mahp5Xica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu19O6cuSs1bFBoM4WttbymC8AHWixMU"
     }
   ]
 }
