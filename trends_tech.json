@@ -10,104 +10,159 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 10,
+      "keywords_count": 16,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-26 21:31:16"
+      "last_updated_hkt": "2026-12-27 21:31:03"
     }
   },
   "trending_seeds": [
     {
-      "query": "hailee steinfeld",
+      "query": "michael jai white",
       "search_volume": 20000,
       "increase": 1000,
       "categories": [
-        "entertainment"
+        "entertainment",
+        "games"
       ],
-      "news_token": "cJfoBHica1xTlFpYmlpcEp-SWJI4d_J5BgYGRq3Xmp8WpeYtCg2G8LWrmo-h8PeqeaLw28_dQeZruahGI_M1b_fao6i_2NOLwj8sWo_MV3f-fhyF_2GFE4r6o249KPwTHNtR7PcRyYDwAR-rUzw"
+      "news_token": "v8liD3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3bM3wWpeYtCg0GANOsDM0"
     },
     {
-      "query": "xbox game pass game removals",
-      "search_volume": 10000,
-      "increase": 600,
-      "categories": [
-        "games",
-        "technology"
-      ],
-      "news_token": "LDo4lHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm3FGYKLUvMWhQYDAMuFC9g"
-    },
-    {
-      "query": "air france boeing 777",
+      "query": "ukraine russia",
       "search_volume": 5000,
-      "increase": 500,
+      "increase": 700,
       "categories": [
-        "travel_and_transportation",
+        "law_and_government"
+      ],
+      "news_token": "fNJw1nica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZGrdti-xel5i0KDYby5-8QQeZrr-z2QeGf3_IdRX2B5XkU-fcm7ij8m5OdUfj-TsIo-j-8V0KRN4z8jcJ3cnVCUX_FoxJFXmg7inu0txu_QuF3WjxF0b_KaReKvNXCtRA-AM-waso"
+    },
+    {
+      "query": "nvidia stocks",
+      "search_volume": 2000,
+      "increase": 700,
+      "categories": [
         "business_and_finance"
       ],
-      "news_token": "I3NAVXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu3LGc6LUvMWhQZD-deS65H5Wkflf0D4ACOSGLs"
+      "news_token": "x2vKQHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu0aq-JFqXmLQoOh_KuLniLzte70PkeRr_MTQ5GfvWY7inzVn30o_FldW1D5bF0o_PanqyB8AFs3PX0"
     },
     {
-      "query": "power outage",
+      "query": "russia ukraine war",
       "search_volume": 2000,
       "increase": 300,
       "categories": [
         "other"
       ],
-      "news_token": "Ot38BXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRm1OvseLUvMWhQZD-Xf1p6Pw76RPQ-G7Saqj8BfP6UHh33wdjczX3FOqjyI_sVwTma-1QfI5hA8AdPk6og"
+      "news_token": "BjVE6nica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRu2HifMXpeYtCg2G8LVui-1H5muf3_IdRX7-DhEU-e3Gr1DkP7xXgvABsikr3A"
     },
     {
-      "query": "rhobh bozoma saint john fall",
-      "search_volume": 5000,
+      "query": "xbox game pass january 2027",
+      "search_volume": 10000,
       "increase": 200,
+      "categories": [
+        "games",
+        "technology"
+      ],
+      "news_token": "QL5nmHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRm3n_txFqXmLQoOhfE19PRT-VcVtyHwtpQBpFHnFGYLIfI3XthtQ1MuE8UH4AFTKK_0"
+    },
+    {
+      "query": "sydney airport curfew flight diverted",
+      "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "other"
+      ],
+      "news_token": "bMMI63ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu1Dv14uSs1bFBoMANomDbM"
+    },
+    {
+      "query": "ai mathematics",
+      "search_volume": 200,
+      "increase": 200,
+      "categories": [
+        "science"
+      ],
+      "news_token": "afmqxnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRm3jlJ2LUvMWhQbD-KENKPwPWROQ-Vq7yhpR-A6tv1DUC_BLIfM1dLvEkPnqTNFQ-wDdjDL1"
+    },
+    {
+      "query": "apple tv biggest show 2026",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "DuFX0Xica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu13ktGLUvMWhQZD-fd9b0D4AMmJEsI"
+    },
+    {
+      "query": "star trek picard sequel update",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "entertainment",
+        "hobbies_and_leisure"
+      ],
+      "news_token": "5uL-Nnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3tpssWpeYtCg0GANHGDKA"
+    },
+    {
+      "query": "website skimming attacks",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "V_jytHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq2-dbMXpeYtCg2G8LXP9EpC-ADP4xKk"
+    },
+    {
+      "query": "jonathan haight",
+      "search_volume": 2000,
+      "increase": 75,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "rz5yJ3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3LFpMXpeYtCg0GANJVDKw"
+    },
+    {
+      "query": "bozoma saint john honeymoon fall",
+      "search_volume": 1000,
+      "increase": 50,
       "categories": [
         "entertainment"
       ],
       "news_token": "Wq4ianica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm3mxX8XpeYtCg0GANFDDLE"
     },
     {
-      "query": "artificial intelligence",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "EqoQsHica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRu3ulX8XpeYtCg2G8DU9e3cj87WzZq1G4d9WrkThX1X-iszX2m2UiiI_dzo_Cn_by3ko6k9tX4sir_fBH4U_QakLxX03VXdC-ABf5U6X"
-    },
-    {
-      "query": "boxing day 2026",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "shopping",
-        "technology"
-      ],
-      "news_token": "YGTjIHica1xTlFpYmlpcEp-SWJI4b_J5BgYGRu2zz18tSs1bFBoM5c_hE0Lma16uf4oi33hnDQq_fXo4Cn9Dxg9kvpZNiRqK_F3Hxyh8Hz1zFP71ZaGo5m0NQeEbvl-EYr7cGQtkvkblVyMIHwDmC1mz"
-    },
-    {
-      "query": "anthony bourdain",
+      "query": "boston logan international airport",
       "search_volume": 500,
-      "increase": 100,
+      "increase": 50,
       "categories": [
-        "food_and_drink"
+        "travel_and_transportation"
       ],
-      "news_token": "aJIKbHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu0LT1cuSs1bFBoM5Qspn4TwAdfPErg"
+      "news_token": "L-sGZ3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu0Pd-8vSs1bFBoM4WvuKdVH5msvuHQAhX--tRvCBwAcNyAT"
     },
     {
-      "query": "pointclickcare outage",
+      "query": "tesla cybertruck",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "autos_and_vehicles"
+      ],
+      "news_token": "rHgs6Xica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu3KfVWLUvMWhQZD-FoMt9-g8J_PnYDCP5bagMzXVvogjyK_yWEOMl9z9vlTED4AYukxBg"
+    },
+    {
+      "query": "nintendo everything",
       "search_volume": 200,
       "increase": 50,
       "categories": [
+        "games",
         "technology"
       ],
-      "news_token": "I0-m4nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3t3BqLUvMWhQYDAM0EC_g"
+      "news_token": "iE6F4Xica1xTlFpYmlpcEp-SWJI4c_J5BgYGRs1Xq6sWpeYtCg2G8LXjb59B4fv9nojCvzsxEoW_-816FP5arkBU835lofCDRe8g87WmOlpC-ACaMDyl"
     },
     {
-      "query": "chip",
-      "search_volume": 100,
+      "query": "jonathan haidt",
+      "search_volume": 200,
       "increase": 50,
       "categories": [
         "other"
       ],
-      "news_token": "Ij8IEHica1xTlFpYmlpcEp-SWJI4e_J5BgYGRq2y_q2LUvMWhQZD-Np3BZKQ-ZqVDxlQ5G_b5KDw8ypjUfjMKc0o_J3xx1D4V_Y8Q-ar7X7MhmLfBL4_KPwVk1dB-ADMxkeZ"
+      "news_token": "Gss1TXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu15_q8XpeYtCg0GANOYDOY"
     }
   ]
 }
