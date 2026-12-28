@@ -10,30 +10,20 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 13,
+      "keywords_count": 12,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-27 21:31:00"
+      "last_updated_hkt": "2026-12-28 00:31:02"
     }
   },
   "trending_seeds": [
     {
-      "query": "musician",
-      "search_volume": 100000,
+      "query": "dólar estadounidense",
+      "search_volume": 5000,
       "increase": 1000,
       "categories": [
-        "entertainment",
         "business_and_finance"
       ],
-      "news_token": "u8e5x3ica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZGrX8pLxal5i0KDYbwtXd7v0Lh57yJQeGnc29H4b8_YYjCfxuSjMJf9k0Chf_y9icUfgCTMzJfc9HGeSjyP4o0UPmuqSj8B3bGKPxvtUdQ-PKnJ6G67_liZL7WOeNuFPurfXohfACfUnOk"
-    },
-    {
-      "query": "federal retirement match 2027",
-      "search_volume": 20000,
-      "increase": 900,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "YcpzjHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu3PeccWpeYtCg2G8LXqbPdB-ADW8hL7"
+      "news_token": "wClt1Hica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu3GC-WLUosXhQZD-bl99yB8ANE4Ewc"
     },
     {
       "query": "nvidia stocks",
@@ -42,12 +32,23 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "x2vKQHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu0aq-JFqXmLQoOh_KuLniLzte70PkeRr_MTQ5GfvWY7inzVn30o_FldW1D5bF0o_PanqyB8AFs3PX0"
+      "news_token": "jXCGPHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu0aq-JFqXmLQoOh_KuLnqLw75-5gszXOv1nIop81Z99KPJ3ep-jyNf5iaHIz16zHUV-VtcWVD5bF4QPAAzzRIs"
+    },
+    {
+      "query": "nvidia spacex frontier ai rivalry",
+      "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "technology",
+        "business_and_finance",
+        "science"
+      ],
+      "news_token": "9maWOHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq3Za7YvSs1bFBoMANTvDQs"
     },
     {
       "query": "irs tax penalty missed rmd",
       "search_volume": 5000,
-      "increase": 200,
+      "increase": 100,
       "categories": [
         "business_and_finance"
       ],
@@ -61,7 +62,7 @@
         "autos_and_vehicles",
         "business_and_finance"
       ],
-      "news_token": "CY9tyXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq1jqQ2LUvMWhQZD-Nrno2xQ-F-NOlH41QotKPwTuztQ-B_uskL4AFdQKk8"
+      "news_token": "Ke2Du3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq1jqQ2LUvMWhQZD-Nrno2xQ-F-NOlH41QotKPyLd86g8E_s7kDhf7jLCuEDAENlMRY"
     },
     {
       "query": "palantir ceo alex karp",
@@ -73,16 +74,6 @@
       "news_token": "XPyaJ3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu0js18vSs1bFBoM4asv3N2FzNcWqahF5mtlT9-FzNc8NekLhA8AH3olhA"
     },
     {
-      "query": "石油",
-      "search_volume": 200,
-      "increase": 75,
-      "categories": [
-        "business_and_finance",
-        "politics"
-      ],
-      "news_token": "AH0u1Hica1xTlFpYmlpcEp-SWJI4c_J5BgYGRi3fSfaLqjIWhQZD-No1dszIfM3O3SEo8k9d36HwnySFovAd2XtQ-NtDU5D5Wt9OsCLz1Z1zTkL4AGiBOqI"
-    },
-    {
       "query": "peter thiel",
       "search_volume": 200,
       "increase": 75,
@@ -92,6 +83,16 @@
       "news_token": "4o1ku3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRm1N56JFqXmLQoMhfK2PR4SR-RpXFe1R-Dsc1VDUZy5TROE_2NiAoj7f0gnCBwCzri37"
     },
     {
+      "query": "princess",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "travel_and_transportation",
+        "business_and_finance"
+      ],
+      "news_token": "5oYK-Hica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu0vB_wXpeYtCg2G8gPrXqHwFZPTUPh3RNag8HfJLkXhf-kyQOGf22yLwv-aeBmZr3V9-1sIHwAIjT1L"
+    },
+    {
       "query": "caltrans",
       "search_volume": 1000,
       "increase": 50,
@@ -99,15 +100,6 @@
         "business_and_finance"
       ],
       "news_token": "TML8HHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu2mB-cWpeYtCg2G8kvbCpH5WqW8PCjymrM-o_AfnmVF4V-PrULhv7i-BIV_qz0ewgcAX5g2kw"
-    },
-    {
-      "query": "principal financial retirement accounts back",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "7Ht9Enica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu1GE_9FqXmLQoMBzXcMEg"
     },
     {
       "query": "windsor",
@@ -127,17 +119,16 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "ieCrznica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu3P3ZcXpeYtCg2G8DXfXvdA5mtPenUDhX_HzgWFP4utC4Vf5yeGwo-e0gThAwCnnzBs"
+      "news_token": "ZQmf2Xica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu3P3ZcXpeYtCg2G8DXfXvdA5mtPenUDhT-LrQuF_8vgNAq_zk8MhR89pQnCBwC7jjED"
     },
     {
-      "query": "michael burry",
-      "search_volume": 200,
+      "query": "china bond market recession risk",
+      "search_volume": 100,
       "increase": 50,
       "categories": [
-        "entertainment",
         "business_and_finance"
       ],
-      "news_token": "ve47Knica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRu1rqZ2LUvMWhQZD-Jr3eWyR-VqlzcrIfO3bYTNQ5CP-vkSRT-b4jsLv-fwHhT-pixeZr-49LwzFfsm-f8h8jdLaEyjy2lwBED4Ave1MkA"
+      "news_token": "otssLnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2tCj8XpeYtCg2G8LW-heyA8AHS7xMr"
     }
   ]
 }
