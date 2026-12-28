@@ -10,159 +10,206 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 16,
+      "keywords_count": 21,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-27 21:31:03"
+      "last_updated_hkt": "2026-12-28 21:31:09"
     }
   },
   "trending_seeds": [
     {
-      "query": "michael jai white",
-      "search_volume": 20000,
-      "increase": 1000,
+      "query": "nancy guthrie disappearance",
+      "search_volume": 10000,
+      "increase": 600,
       "categories": [
-        "entertainment",
+        "other"
+      ],
+      "news_token": "J90Fw3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu0PxicWpeYtCg2G8LVKm7uQ-epvvIqQ-ZoH1kxH5mssPuuFIv9VMxiF7-b_GMIHAGQ7MI8"
+    },
+    {
+      "query": "ps6 price",
+      "search_volume": 2000,
+      "increase": 400,
+      "categories": [
+        "technology",
         "games"
       ],
-      "news_token": "v8liD3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3bM3wWpeYtCg0GANOsDM0"
+      "news_token": "QISrBnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu0PNamLUvMWhQZD-Opz6rSQ-VrTV5VA-AAkdhhv"
     },
     {
-      "query": "ukraine russia",
+      "query": "us cuban airspace closure",
       "search_volume": 5000,
-      "increase": 700,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "fNJw1nica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZGrdti-xel5i0KDYby5-8QQeZrr-z2QeGf3_IdRX2B5XkU-fcm7ij8m5OdUfj-TsIo-j-8V0KRN4z8jcJ3cnVCUX_FoxJFXmg7inu0txu_QuF3WjxF0b_KaReKvNXCtRA-AM-waso"
-    },
-    {
-      "query": "nvidia stocks",
-      "search_volume": 2000,
-      "increase": 700,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "x2vKQHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu0aq-JFqXmLQoOh_KuLniLzte70PkeRr_MTQ5GfvWY7inzVn30o_FldW1D5bF0o_PanqyB8AFs3PX0"
-    },
-    {
-      "query": "russia ukraine war",
-      "search_volume": 2000,
-      "increase": 300,
+      "increase": 200,
       "categories": [
         "other"
       ],
-      "news_token": "BjVE6nica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRu2HifMXpeYtCg2G8LVui-1H5muf3_IdRX7-DhEU-e3Gr1DkP7xXgvABsikr3A"
+      "news_token": "QUaNUHica1xTlFpYmlpcEp-SWJI4f_J5BgYGRu1H8a2LUvMWhQZD-JolCi-Q-drfNkqi8L_eUEHm6zAquqLIZ--XQZGXcGtDkX-z4jgK_9-FXSh8RaMJKPz3jzeh8GuFbVDcq968FMU-sT92KHzOmGoIHwCVDF1r"
     },
     {
-      "query": "xbox game pass january 2027",
-      "search_volume": 10000,
+      "query": "iphone duo",
+      "search_volume": 2000,
       "increase": 200,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "Z3QzLHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu2SNXMWZSUuCg2G8LWW2dxF5mvIx0og87UfnD6Nwr9U-xeFX9VTjcJ_FsiHYv6CTAsU-VMGSRA-APevO2U"
+    },
+    {
+      "query": "power outage near me",
+      "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "climate"
+      ],
+      "news_token": "pHiyb3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRh1Rb-FFqXmLQoMhfO2zdc4o_N-TziPzdUSPt6DIGx9zgPABrfsjPg"
+    },
+    {
+      "query": "taiwan",
+      "search_volume": 10000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "oSk5Q3ica1xTlFpYmlpcEp-SWJI4f_J5BgYGRq2y_q2LUvMWhQZD-JolCi-Q-dpZpadQ-M9fXULm64h_O4LM11ouxYPMV5_JFYCiXvK_C4p9lx0LUOT5I5RQzHsd8gjFPIeQYmS-hpLUKxT1PBurUcz_ZZwC4QMAi8dc0w"
+    },
+    {
+      "query": "pokemon winds and waves gameplay leaks",
+      "search_volume": 10000,
+      "increase": 100,
       "categories": [
         "games",
-        "technology"
+        "entertainment"
       ],
-      "news_token": "QL5nmHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRm3n_txFqXmLQoOhfE19PRT-VcVtyHwtpQBpFHnFGYLIfI3XthtQ1MuE8UH4AFTKK_0"
+      "news_token": "ZFFl3nica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRu1deu2LUvMWhQZD-cu6q1H4d_YfR-brCLPaofDFsnRR-OJafsh8rZZl51D4GyS2o_ArP65H5ms0RmxB5mvydnAj89XvbX0J4QMA0w1Lpw"
     },
     {
-      "query": "sydney airport curfew flight diverted",
+      "query": "nvidia spacex frontier ai rivalry",
       "search_volume": 2000,
-      "increase": 200,
+      "increase": 100,
       "categories": [
-        "other"
-      ],
-      "news_token": "bMMI63ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu1Dv14uSs1bFBoMANomDbM"
-    },
-    {
-      "query": "ai mathematics",
-      "search_volume": 200,
-      "increase": 200,
-      "categories": [
+        "technology",
+        "business_and_finance",
         "science"
       ],
-      "news_token": "afmqxnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRm3jlJ2LUvMWhQbD-KENKPwPWROQ-Vq7yhpR-A6tv1DUC_BLIfM1dLvEkPnqTNFQ-wDdjDL1"
+      "news_token": "9maWOHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq3Za7YvSs1bFBoMANTvDQs"
     },
     {
-      "query": "apple tv biggest show 2026",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "DuFX0Xica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu13ktGLUvMWhQZD-fd9b0D4AMmJEsI"
-    },
-    {
-      "query": "star trek picard sequel update",
+      "query": "happy new year",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
-        "entertainment",
         "hobbies_and_leisure"
       ],
-      "news_token": "5uL-Nnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3tpssWpeYtCg0GANHGDKA"
+      "news_token": "PpemkHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRh0Jk5mLUvMWhQZD-FrnjLuR-dr__l5B4U-zaUXhp-VOhfAB33EkRQ"
     },
     {
-      "query": "website skimming attacks",
-      "search_volume": 500,
+      "query": "trump approval rating",
+      "search_volume": 2000,
       "increase": 100,
       "categories": [
-        "technology"
-      ],
-      "news_token": "V_jytHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq2-dbMXpeYtCg2G8LXP9EpC-ADP4xKk"
-    },
-    {
-      "query": "jonathan haight",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
+        "politics",
         "law_and_government"
       ],
-      "news_token": "rz5yJ3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3LFpMXpeYtCg0GANJVDKw"
+      "news_token": "kgZRSXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu2Jyw4vSs1bFBoM4WueuvUema_xSoETRb7ZsB6Zrz5j9yMIHwAjsCVD"
     },
     {
-      "query": "bozoma saint john honeymoon fall",
-      "search_volume": 1000,
-      "increase": 50,
+      "query": "two season apple tv thriller",
+      "search_volume": 2000,
+      "increase": 100,
       "categories": [
         "entertainment"
       ],
-      "news_token": "Wq4ianica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm3mxX8XpeYtCg0GANFDDLE"
+      "news_token": "Ew6cF3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu15jV6LUvMWhQZD-DqiiY-Q-Vp_S_8h87V_7oKqBwDa1x8m"
     },
     {
-      "query": "boston logan international airport",
-      "search_volume": 500,
-      "increase": 50,
+      "query": "météo demain",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "climate"
+      ],
+      "news_token": "9-v3BXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu0Nf7csSitaFBoM5d_3FoHwAdvoEwU"
+    },
+    {
+      "query": "vancouver international airport",
+      "search_volume": 1000,
+      "increase": 100,
       "categories": [
         "travel_and_transportation"
       ],
-      "news_token": "L-sGZ3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu0Pd-8vSs1bFBoM4WvuKdVH5msvuHQAhX--tRvCBwAcNyAT"
+      "news_token": "7rwGhnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRm2XTM1FqXmLQoMhfB1-xhnIfO2u-3NQ-DaPN6Pw56--BuEDAJo_I7w"
     },
     {
-      "query": "tesla cybertruck",
+      "query": "elon musk optimus robotaxi bets",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "autos_and_vehicles",
+        "business_and_finance"
+      ],
+      "news_token": "9_v7W3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu1PcnsWpeYtCg2G8LW6J8Qi83WY-bqR-dr--VB5AMIIHPM"
+    },
+    {
+      "query": "quentin tarantino netflix release update",
       "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "2-yAJXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq1IvzmLUvMWhQZD-Non-UJR-JaO3ch8jRlXC5H5agVH-VDUvzflgvABAf4oTg"
+    },
+    {
+      "query": "montana millionaire drawing",
+      "search_volume": 2000,
+      "increase": 75,
+      "categories": [
+        "games"
+      ],
+      "news_token": "AVGpxnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2erYcWpeYtCg0GANUHDRE"
+    },
+    {
+      "query": "ai or human",
+      "search_volume": 1000,
+      "increase": 75,
+      "categories": [
+        "science"
+      ],
+      "news_token": "bgQwL3ica1xTlFpYmlpcEp-SWJJ4h0F48nkGBgZGHd4VpYtS8xaFBkP42v-NgpH5OuI_pFDk9_zLQpGXUSxAkV_39DSKvESMC6p5vV9R1Nf2dSLztXYbpaLI-0nzo-iX-sWBwud6-whF_bebfSjm7duxEJmvke8vicJXi3VC5qtPZz2HzNfkyIuB8AH-gHLF"
+    },
+    {
+      "query": "tesla cybercab first sale price",
+      "search_volume": 1000,
       "increase": 50,
       "categories": [
         "autos_and_vehicles"
       ],
-      "news_token": "rHgs6Xica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu3KfVWLUvMWhQZD-FoMt9-g8J_PnYDCP5bagMzXVvogjyK_yWEOMl9z9vlTED4AYukxBg"
+      "news_token": "Fr2h8nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq3uCbGLUvMWhQYDANEJDIU"
     },
     {
-      "query": "nintendo everything",
+      "query": "traitors",
       "search_volume": 200,
       "increase": 50,
       "categories": [
-        "games",
-        "technology"
+        "entertainment"
       ],
-      "news_token": "iE6F4Xica1xTlFpYmlpcEp-SWJI4c_J5BgYGRs1Xq6sWpeYtCg2G8LXjb59B4fv9nojCvzsxEoW_-816FP5arkBU835lofCDRe8g87WmOlpC-ACaMDyl"
+      "news_token": "LIG2kHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRu2T0hcWpeYtCg2G8q_oPEThr3Y6jczX4ZuViMqvcURRf0ZOH8IHAFXqKNA"
     },
     {
-      "query": "jonathan haidt",
-      "search_volume": 200,
+      "query": "computer",
+      "search_volume": 100,
+      "increase": 50,
+      "categories": [
+        "technology"
+      ],
+      "news_token": "bhIsr3ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRu3nB5oWpeYtCg2G8HX4kh8g87UvHJmKIs-6sh2FLyTXg8KX8fVB0b-0cTsKf7LmUhR-UfdWFP1iq8-iyKtuegPhAwDaiEap"
+    },
+    {
+      "query": "newark airport",
+      "search_volume": 100,
       "increase": 50,
       "categories": [
         "other"
       ],
-      "news_token": "Gss1TXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu15_q8XpeYtCg0GANOYDOY"
+      "news_token": "HdLZmnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu0jGyoXpeYtCg2G8HXEVnWg8AW27UPhC5qcQ-Zr7inVh_AB4AAjcw"
     }
   ]
 }
