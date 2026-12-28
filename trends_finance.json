@@ -10,16 +10,26 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 16,
+      "keywords_count": 17,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-28 03:31:07"
+      "last_updated_hkt": "2026-12-28 06:31:00"
     }
   },
   "trending_seeds": [
     {
-      "query": "dólar estadounidense",
-      "search_volume": 10000,
+      "query": "musician",
+      "search_volume": 100000,
       "increase": 1000,
+      "categories": [
+        "entertainment",
+        "business_and_finance"
+      ],
+      "news_token": "fkrWTHica1xTlFpYmlpcEp-SWJJ4h0Fg8nkGBgZGrX8pLxal5i0KDYbwtXd7v0Lhvz9hiMJP596Owl_2TQKF__L2J2S-1v2ffijyAUzOyHzNRRvnocg_sDNG0X_OuBtF_keRBgo_500MCl_-9CQU_tvni1Hsq_bphfABHLlnsA"
+    },
+    {
+      "query": "dólar estadounidense",
+      "search_volume": 20000,
+      "increase": 800,
       "categories": [
         "business_and_finance"
       ],
@@ -32,7 +42,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "ZNf7LXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu0aq-JFqXmLQoOh_PtnriDztcr6t6LIV_3ZhyJ_p_c5ivysri0o_Do_MRT-1UVPIXwA5oM4Kg"
+      "news_token": "Fh9zG3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu1ZXVsWpeYtCg2G8u-fuYLC32TdgMKv-rMPma91p_c5ivzVRU9R-DVWxSj8WWxdED4AME04Jg"
     },
     {
       "query": "byd stock",
@@ -41,7 +51,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "7UMdbnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu0gL7dFqXmLQoOh_De7RFH4y8_vQ-EvmbMDwgcAx3IewQ"
+      "news_token": "VMNB03ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu0gL7dFqXmLQoOh_De7RFH4S-bsgPABDH8YPw"
     },
     {
       "query": "ps6 price",
@@ -54,13 +64,22 @@
       "news_token": "QISrBnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu0PNamLUvMWhQZD-Opz6rSQ-VrTV5VA-AAkdhhv"
     },
     {
-      "query": "spacex investment news",
-      "search_volume": 2000,
+      "query": "alex karp",
+      "search_volume": 10000,
+      "increase": 300,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "EPDv9Hica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRu0js18vSs1bFBoM4asv3N2FzNcWqahF5mtlT9-FzNc8NekLivp449UQPgCjPysP"
+    },
+    {
+      "query": "truck",
+      "search_volume": 1000,
       "increase": 200,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "6vXa1Xica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu2ILWGLUvMWhQZD-bPYupD5WvvOvUTh5yn_RlG_s74ZwgcA5hckjA"
+      "news_token": "xW-TzXica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZGrenS1xel5i0KDYbwtf9dKEPhf_hzAIX_tUoNma91LLUBRT5PZTIK_xP_dBT-1p1XUfTvk7NDkZ9rUYfCj2bRR-H_r56Pwr9xvxiFf4tfGYUf_DQChd88ZycK_8fRHggfACfIbOs"
     },
     {
       "query": "irs tax penalty missed rmd",
@@ -70,6 +89,15 @@
         "business_and_finance"
       ],
       "news_token": "dYHWC3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu0ZTw4sSs1bFBoM5U8N-wHhAwDbzBN7"
+    },
+    {
+      "query": "spacex investment news",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "6vXa1Xica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu2ILWGLUvMWhQZD-bPYupD5WvvOvUTh5yn_RlG_s74ZwgcA5hckjA"
     },
     {
       "query": "nvidia spacex frontier ai rivalry",
@@ -90,25 +118,7 @@
         "autos_and_vehicles",
         "business_and_finance"
       ],
-      "news_token": "lbiPhHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq1jqQ2LUvMWhQZD-Nrno2xQ-F-NOlH41QotKPyLd86g8D_cZYXwAWFlKr0"
-    },
-    {
-      "query": "palantir ceo alex karp",
-      "search_volume": 200,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "XPyaJ3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu0js18vSs1bFBoM4asv3N2FzNcWqahF5mtlT9-FzNc8NekLhA8AH3olhA"
-    },
-    {
-      "query": "tesla cybercab first sale price",
-      "search_volume": 500,
-      "increase": 75,
-      "categories": [
-        "autos_and_vehicles"
-      ],
-      "news_token": "Fr2h8nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq3uCbGLUvMWhQYDANEJDIU"
+      "news_token": "wOzWVHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq1jqQ2LUvMWhQZD-Nrno2xQ-F-NOlH41QotKPwPd1mR-ZpSvAYQPgBFtiiZ"
     },
     {
       "query": "石油",
@@ -120,22 +130,13 @@
       "news_token": "U_C253ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu2YwgmLqjIWhQZD-Jqdu0OQ-do1dswofEf2HhT-9F5hFP6TpFAU_oeN3Mh8rW8nWJH56s45JyF8AEJYOj0"
     },
     {
-      "query": "peter thiel",
-      "search_volume": 200,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "DDCg8Xica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRm1N56JFqXmLQoMhfK2PR4SR-RpXFe1R-Dsc1VDUZy5TRJHPt3SC8AH0aCed"
-    },
-    {
-      "query": "caltrans",
+      "query": "tesla cybercab first sale price",
       "search_volume": 1000,
       "increase": 50,
       "categories": [
-        "business_and_finance"
+        "autos_and_vehicles"
       ],
-      "news_token": "TML8HHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu2mB-cWpeYtCg2G8kvbCpH5WqW8PCjymrM-o_AfnmVF4V-PrULhv7i-BIV_qz0ewgcAX5g2kw"
+      "news_token": "Fr2h8nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq3uCbGLUvMWhQYDANEJDIU"
     },
     {
       "query": "windsor",
@@ -149,13 +150,22 @@
       "news_token": "keBTuXica1xTlFpYmlpcEp-SWJI4d_J5BgYGRu03UyIWpeYtCg2G8m_mBKPwNW8noPBPTtmNzNd6vrsMRX670i4U_ukHc1DUT__DjyLv7rEKhX8raCsK_6J3Lwr_nlwDCp-rjQ3CBwCr1lQJ"
     },
     {
+      "query": "handels",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "Oy-GInica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu3j5msWpaQuCg2G8oPshCB8AMQIEZQ"
+    },
+    {
       "query": "marketwatch",
       "search_volume": 200,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "ZQmf2Xica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu3P3ZcXpeYtCg2G8DXfXvdA5mtPenUDhT-LrQuF_8vgNAq_zk8MhR89pQnCBwC7jjED"
+      "news_token": "u2JMUXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu3P3ZcXpeYtCg2G8DXfXvdA5mtPenUDhf_L4DQKfxZbFzJfK1d5H4p8nZ8YCj96ShOEDwAJGjae"
     },
     {
       "query": "china bond market recession risk",
