@@ -10,206 +10,254 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 21,
+      "keywords_count": 26,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-28 21:31:09"
+      "last_updated_hkt": "2026-12-29 21:31:12"
     }
   },
   "trending_seeds": [
     {
-      "query": "nancy guthrie disappearance",
-      "search_volume": 10000,
-      "increase": 600,
+      "query": "gta 6 update leak",
+      "search_volume": 20000,
+      "increase": 1000,
+      "categories": [
+        "games"
+      ],
+      "news_token": "M-DwFHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu3LGfcWpeYtCg2G8HWULIyQ-Zp-HibIfPWCvEko8gW3ZCB8AK9OIoQ"
+    },
+    {
+      "query": "delta air lines",
+      "search_volume": 5000,
+      "increase": 1000,
       "categories": [
         "other"
       ],
-      "news_token": "J90Fw3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu0PxicWpeYtCg2G8LVKm7uQ-epvvIqQ-ZoH1kxH5mssPuuFIv9VMxiF7-b_GMIHAGQ7MI8"
+      "news_token": "FYD2YXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu1vGyUXpeYtCg2G8h_FtyLzdcT2u6PI33D9iyKv8C8eRb5apw1FXqpBFZmvqTZrBTJf6-wZIWS-xqVfUhA-AKu0QOc"
     },
     {
-      "query": "ps6 price",
-      "search_volume": 2000,
-      "increase": 400,
+      "query": "the daily show",
+      "search_volume": 20000,
+      "increase": 500,
       "categories": [
-        "technology",
-        "games"
+        "entertainment"
       ],
-      "news_token": "QISrBnica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu0PNamLUvMWhQZD-Opz6rSQ-VrTV5VA-AAkdhhv"
+      "news_token": "BkQv3Hica1xTlFpYmlpcEp-SWJI4efJ5BgYGRk2D6ZGLUvMWhQZD-BpZWt7IfM2G5aoQPgD67Bbu"
     },
     {
-      "query": "us cuban airspace closure",
+      "query": "national grid power outage",
+      "search_volume": 20000,
+      "increase": 300,
+      "categories": [
+        "other"
+      ],
+      "news_token": "5YQtsnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh1ZtXWLUvMWhQZD-NphzPUQPgC0VxEm"
+    },
+    {
+      "query": "wcco on-air staff exits",
+      "search_volume": 5000,
+      "increase": 300,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "bsIu-Xica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh3paZsWpeYtCg0GAM-wDHI"
+    },
+    {
+      "query": "vancouver airport us customs refusal",
       "search_volume": 5000,
       "increase": 200,
       "categories": [
-        "other"
+        "law_and_government"
       ],
-      "news_token": "QUaNUHica1xTlFpYmlpcEp-SWJI4f_J5BgYGRu1H8a2LUvMWhQZD-JolCi-Q-drfNkqi8L_eUEHm6zAquqLIZ--XQZGXcGtDkX-z4jgK_9-FXSh8RaMJKPz3jzeh8GuFbVDcq968FMU-sT92KHzOmGoIHwCVDF1r"
+      "news_token": "tomNJHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRh1-xhmLUvMWhQZD-Nrrnkqj8K8fmgThAwADeRgs"
     },
     {
-      "query": "iphone duo",
-      "search_volume": 2000,
+      "query": "langlands program ai",
+      "search_volume": 1000,
       "increase": 200,
+      "categories": [
+        "science"
+      ],
+      "news_token": "dHbhGXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh2jq8qLUvMWhQYDAM6ODDk"
+    },
+    {
+      "query": "alexandr wang",
+      "search_volume": 500,
+      "increase": 200,
+      "categories": [
+        "science",
+        "business_and_finance",
+        "technology"
+      ],
+      "news_token": "lTL27Xica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh37Q3KLUvMWhQZD-NrP73yB8AHIbRMz"
+    },
+    {
+      "query": "samsung s27 ultra release timeline",
+      "search_volume": 2000,
+      "increase": 100,
       "categories": [
         "technology"
       ],
-      "news_token": "Z3QzLHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu2SNXMWZSUuCg2G8LWW2dxF5mvIx0og87UfnD6Nwr9U-xeFX9VTjcJ_FsiHYv6CTAsU-VMGSRA-APevO2U"
+      "news_token": "J4H_y3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRh2OYM5FqXmLQoMhfC2uwrPIfM3_8VoQPgDpthbc"
     },
     {
-      "query": "power outage near me",
-      "search_volume": 2000,
-      "increase": 200,
-      "categories": [
-        "climate"
-      ],
-      "news_token": "pHiyb3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRh1Rb-FFqXmLQoMhfO2zdc4o_N-TziPzdUSPt6DIGx9zgPABrfsjPg"
-    },
-    {
-      "query": "taiwan",
-      "search_volume": 10000,
-      "increase": 100,
-      "categories": [
-        "other"
-      ],
-      "news_token": "oSk5Q3ica1xTlFpYmlpcEp-SWJI4f_J5BgYGRq2y_q2LUvMWhQZD-JolCi-Q-dpZpadQ-M9fXULm64h_O4LM11ouxYPMV5_JFYCiXvK_C4p9lx0LUOT5I5RQzHsd8gjFPIeQYmS-hpLUKxT1PBurUcz_ZZwC4QMAi8dc0w"
-    },
-    {
-      "query": "pokemon winds and waves gameplay leaks",
-      "search_volume": 10000,
-      "increase": 100,
-      "categories": [
-        "games",
-        "entertainment"
-      ],
-      "news_token": "ZFFl3nica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRu1deu2LUvMWhQZD-cu6q1H4d_YfR-brCLPaofDFsnRR-OJafsh8rZZl51D4GyS2o_ArP65H5ms0RmxB5mvydnAj89XvbX0J4QMA0w1Lpw"
-    },
-    {
-      "query": "nvidia spacex frontier ai rivalry",
+      "query": "jonathan haight",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
-        "technology",
-        "business_and_finance",
-        "science"
-      ],
-      "news_token": "9maWOHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq3Za7YvSs1bFBoMANTvDQs"
-    },
-    {
-      "query": "happy new year",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "hobbies_and_leisure"
-      ],
-      "news_token": "PpemkHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRh0Jk5mLUvMWhQZD-FrnjLuR-dr__l5B4U-zaUXhp-VOhfAB33EkRQ"
-    },
-    {
-      "query": "trump approval rating",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "politics",
         "law_and_government"
       ],
-      "news_token": "kgZRSXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu2Jyw4vSs1bFBoM4WueuvUema_xSoETRb7ZsB6Zrz5j9yMIHwAjsCVD"
+      "news_token": "rz5yJ3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3LFpMXpeYtCg0GANJVDKw"
     },
     {
-      "query": "two season apple tv thriller",
-      "search_volume": 2000,
+      "query": "princess charlotte christmas hair nod",
+      "search_volume": 1000,
       "increase": 100,
       "categories": [
+        "law_and_government",
         "entertainment"
       ],
-      "news_token": "Ew6cF3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu15jV6LUvMWhQZD-DqiiY-Q-Vp_S_8h87V_7oKqBwDa1x8m"
+      "news_token": "0fRqSXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm3F5LRFqXmLQoMBzDAL-A"
     },
     {
-      "query": "météo demain",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "climate"
-      ],
-      "news_token": "9-v3BXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu0Nf7csSitaFBoM5d_3FoHwAdvoEwU"
-    },
-    {
-      "query": "vancouver international airport",
+      "query": "new southwest airlines routes list",
       "search_volume": 1000,
       "increase": 100,
       "categories": [
         "travel_and_transportation"
       ],
-      "news_token": "7rwGhnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRm2XTM1FqXmLQoMhfB1-xhnIfO2u-3NQ-DaPN6Pw56--BuEDAJo_I7w"
+      "news_token": "jzSqsnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm2LOU2LUvMWhQYDAM-LDGQ"
     },
     {
-      "query": "elon musk optimus robotaxi bets",
+      "query": "watch what happens live",
       "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "autos_and_vehicles",
-        "business_and_finance"
-      ],
-      "news_token": "9_v7W3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu1PcnsWpeYtCg2G8LW6J8Qi83WY-bqR-dr--VB5AMIIHPM"
-    },
-    {
-      "query": "quentin tarantino netflix release update",
-      "search_volume": 500,
       "increase": 100,
       "categories": [
         "entertainment"
       ],
-      "news_token": "2-yAJXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq1IvzmLUvMWhQZD-Non-UJR-JaO3ch8jRlXC5H5agVH-VDUvzflgvABAf4oTg"
+      "news_token": "qgliX3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu0wlr2LUvMWhQYDAM12DCU"
     },
     {
-      "query": "montana millionaire drawing",
+      "query": "elon musk spacex nvidia deal",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "business_and_finance",
+        "technology",
+        "science"
+      ],
+      "news_token": "ktofF3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3WqNRFqXmLQoMhfO1ZbF0QPgC_ZRHJ"
+    },
+    {
+      "query": "popular donut chain closes stores",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "food_and_drink"
+      ],
+      "news_token": "TLvnrXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2_uV6LUvMWhQYDANN4DMI"
+    },
+    {
+      "query": "trump approval rating",
+      "search_volume": 200,
+      "increase": 100,
+      "categories": [
+        "politics"
+      ],
+      "news_token": "aW1Zu3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu2Jyw4vSs1bFBoM4WuWKLxA5mu8UuBEkT916z0Kv9mwHsIHAP9zJIw"
+    },
+    {
+      "query": "ps plus january 2027",
       "search_volume": 2000,
       "increase": 75,
       "categories": [
-        "games"
+        "games",
+        "technology"
       ],
-      "news_token": "AVGpxnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2erYcWpeYtCg0GANUHDRE"
+      "news_token": "bYLSG3ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRh0jD9NFqXmLQoOhfKE1x5H5mnPN7yDztWZLHEbhtzo3o-g3881F5mv_492Owo9xmITCr5vigsL3sVuJYr-e81IIHwD9z0Q7"
     },
     {
-      "query": "ai or human",
-      "search_volume": 1000,
+      "query": "amd chip export law january",
+      "search_volume": 2000,
       "increase": 75,
       "categories": [
-        "science"
+        "business_and_finance"
       ],
-      "news_token": "bgQwL3ica1xTlFpYmlpcEp-SWJJ4h0F48nkGBgZGHd4VpYtS8xaFBkP42v-NgpH5OuI_pFDk9_zLQpGXUSxAkV_39DSKvESMC6p5vV9R1Nf2dSLztXYbpaLI-0nzo-iX-sWBwud6-whF_bebfSjm7duxEJmvke8vicJXi3VC5qtPZz2HzNfkyIuB8AH-gHLF"
+      "news_token": "zUkMe3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu3aM8KLUvMWhQZD-as0tyHztcr6t0L4ABg1GEg"
     },
     {
-      "query": "tesla cybercab first sale price",
+      "query": "miami airport",
+      "search_volume": 2000,
+      "increase": 75,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "q-7hf3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRh25a5mLUvMWhQZD-NqP4luR-Vpy3SoQPgAWxBea"
+    },
+    {
+      "query": "eversource power outage",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "other"
+      ],
+      "news_token": "nKaoD3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh2TbyaLUvMWhQZD-NrVl6IhfADF6RJj"
+    },
+    {
+      "query": "eric schmidt",
       "search_volume": 1000,
       "increase": 50,
       "categories": [
-        "autos_and_vehicles"
+        "science",
+        "technology",
+        "business_and_finance"
       ],
-      "news_token": "Fr2h8nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq3uCbGLUvMWhQYDANEJDIU"
+      "news_token": "amy40Xica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh3lix2LUvMWhQYDANCqDIs"
     },
     {
-      "query": "traitors",
+      "query": "michael c hall dexter update",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "2BTernica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2P3EWLUvMWhQYDANEUDHw"
+    },
+    {
+      "query": "states raising minimum wage 2027",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "law_and_government",
+        "business_and_finance"
+      ],
+      "news_token": "iOu_vXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu382oWLUvMWhQZD-Dpi-7Yj87UOcCkj87Wn1DxEUW--NAeFzzdzDTJfjfXQZGS--kGRFch8zR7RlxA-AISZOmc"
+    },
+    {
+      "query": "2027 haircut trends",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "beauty_and_fashion"
+      ],
+      "news_token": "DmBjb3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRu1L2zoWpeYtCg2G8HXEq8yR-Vqn44yQ-erb9eci8zX3-GqhyDMv2gjhAwAwiCjJ"
+    },
+    {
+      "query": "paige drummond gives sofia present",
       "search_volume": 200,
       "increase": 50,
       "categories": [
         "entertainment"
       ],
-      "news_token": "LIG2kHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRu2T0hcWpeYtCg2G8q_oPEThr3Y6jczX4ZuViMqvcURRf0ZOH8IHAFXqKNA"
+      "news_token": "LsdzS3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh3p4shFqXmLQoOhfJm_RRA-ALkvEdA"
     },
     {
-      "query": "computer",
+      "query": "medically frail medicaid exemption lawsuit",
       "search_volume": 100,
       "increase": 50,
       "categories": [
-        "technology"
+        "law_and_government"
       ],
-      "news_token": "bhIsr3ica1xTlFpYmlpcEp-SWJI4e_J5BgYGRu3nB5oWpeYtCg2G8HX4kh8g87UvHJmKIs-6sh2FLyTXg8KX8fVB0b-0cTsKf7LmUhR-UfdWFP1iq8-iyKtuegPhAwDaiEap"
-    },
-    {
-      "query": "newark airport",
-      "search_volume": 100,
-      "increase": 50,
-      "categories": [
-        "other"
-      ],
-      "news_token": "HdLZmnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu0jGyoXpeYtCg2G8HXEVnWg8AW27UPhC5qcQ-Zr7inVh_AB4AAjcw"
+      "news_token": "-_12cHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2IZV6LUvMWhQYDAM9zDFY"
     }
   ]
 }
