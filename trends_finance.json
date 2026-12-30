@@ -10,29 +10,29 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 31,
+      "keywords_count": 34,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-29 21:31:03"
+      "last_updated_hkt": "2026-12-30 00:31:04"
     }
   },
   "trending_seeds": [
     {
-      "query": "retirement",
+      "query": "electrical grid",
       "search_volume": 20000,
       "increase": 1000,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "uYVIzXica1xTlFpYmlpcEp-SWJJ4h0Fs8nkGBgZG7c95xxal5i0KDYbwdTjsE1D45rlKKHwbUytkvnbzg5Mo8przN6PwrayCkflajf1iKPK2R1-j8I2fZ6KYX6TtiyJvJDsPRf5DLxsKf73xNhT-VY9YFP32nKjutW3hRuWbl6HoL5j8GMX9vy_zIPM1plW-ReGfS2OF8AGis4Mu"
+      "news_token": "dtRYy3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRh3Z99WLUvMWhQZD-VIXdyHztX_ycqPwL03lQOZr3M14j8Kfu1QMma9ZIRyIIr9-QgWK_M4Xf5D5Whkzb0H4AJ6aQgM"
     },
     {
       "query": "fidelity investments",
-      "search_volume": 10000,
-      "increase": 1000,
+      "search_volume": 20000,
+      "increase": 800,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "rdrswHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq3GfrFFqXmLQoMhfB3NO2uQ-dpRLNoo_HVGN1D4N7POo-gXtfmBwldquwXhAwDNlC7Z"
+      "news_token": "-xHLfXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq3GfrFFqXmLQoMhfB3NO2uQ-dpRLNoo_HVGN1D4N7POo-hXarsF4QMAEawpQQ"
     },
     {
       "query": "warren buffett",
@@ -41,7 +41,26 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "pOPWh3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu2lKosWpeYtCg2G8HVsZ2kg87UOJlkg87WvzIlAUa8iyILCl94ehaJfOccQRb9-8hJU9Re2osjn7OGE8AGMkz2H"
+      "news_token": "YIddvnica1xTlFpYmlpcEp-SWJI4a_J5BgYGRq27immLUvMWhQZD-QeTLJD52ktVFiHzdVQEWVDkNbt4UeSlt0ehyOsnL0GRd-L5gMK3naWBoj5nDyeEDwBYZDzB"
+    },
+    {
+      "query": "frontier airlines bomb threat",
+      "search_volume": 10000,
+      "increase": 600,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "LLmm1Hica1xTlFpYmlpcEp-SWJI4f_J5BgYGRh37I0qLUvMWhQZD-Fpe-m3IfM09pfrIfO1H8a3IfB2JlQ0ofKfJL1D0lyig8HVsbmuh8OWuZaLwhXzVUfhi-92R-Rou8StR3KP94jkyX_3f4qko8lmlRyB8ACKfXHA"
+    },
+    {
+      "query": "alexandr wang",
+      "search_volume": 5000,
+      "increase": 400,
+      "categories": [
+        "business_and_finance",
+        "science"
+      ],
+      "news_token": "x18Mc3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRh1H0aBFqXmLQoOhfJWdZ1H4Tp8SUPgOdi3IfG2VBdtQ-FcF5iLzNdRinZD56tNZz6HI5_tLIvM1OfJiIHwAtYw9gA"
     },
     {
       "query": "cramer urges buying tech stock",
@@ -62,34 +81,33 @@
       "news_token": "MJB_bHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq2j8-ctSs1bFBoMANVSDQ8"
     },
     {
-      "query": "carretera",
-      "search_volume": 5000,
-      "increase": 200,
+      "query": "elon musk spacex nvidia deal",
+      "search_volume": 2000,
+      "increase": 300,
       "categories": [
         "business_and_finance",
-        "law_and_government"
+        "technology",
+        "science"
       ],
-      "news_token": "fi9mnXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRh3bBecWpRYvCg2G8sVn_UHh2y00Q-Hb7HJB5msevPsMRd4ybhoKX_H9L2S-NsuBuRA-AFvJNh8"
+      "news_token": "3oLTlXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq3WqNRFqXmLQoMBz1sMUQ"
     },
     {
-      "query": "alexandr wang",
-      "search_volume": 500,
-      "increase": 200,
+      "query": "ad",
+      "search_volume": 2000,
+      "increase": 300,
       "categories": [
-        "science",
-        "business_and_finance",
-        "technology"
+        "business_and_finance"
       ],
-      "news_token": "lTL27Xica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh37Q3KLUvMWhQZD-NrP73yB8AHIbRMz"
+      "news_token": "GZqz_Xica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu2LDKsWpeYtCg2G8HVsWz4i87VP9CmgyNt_S0bh20QKo8pnyaPwraw-o5jX_TgcRd7wqA4yX6PxFiuEDwAqJD8o"
     },
     {
-      "query": "trump administration electricity grid orders",
+      "query": "trump methane policy economic costs",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "L8eCOnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh3Z99WLUvMWhQZD-FoZM29B-ADKXxK-"
+      "news_token": "MRJAknica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3eV9cXpeYtCg0GANdLDVw"
     },
     {
       "query": "ionq stock",
@@ -98,7 +116,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "54U_ZHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu3WBe2LUvMWhQZD-DoWFVeQ-drTUnegyFvVHEKRn3BwMzJffUXaKmS-JjNLMop64YYEFPm7S0UhfADSpTqD"
+      "news_token": "s2OBH3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu3WBe2LUvMWhQZD-DoWFVeQ-drCDQko8lY1h1DkL139hcKfcHAzMl-TmSUZma--Im0VivzdpaIQPgDUXztx"
     },
     {
       "query": "jubilación",
@@ -107,7 +125,16 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "q-wTOXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRh3t1ORFqcWLQoMhfO0nrxYi83Usf9WhyJv_WYMiL_jKA0V-jacOCv_Dtuko6tnffYfwAXuWNts"
+      "news_token": "XeBL2nica1xTlFpYmlpcEp-SWJI4a_J5BgYGRh3t1ORFqcWLQoOhfKe-FmS-tvmfNSjygq88UPi6vxtQ1H_YNh2Fv8ZTB0W9Y5YqCt_yVx2K-ievFkL4AGXIQWM"
+    },
+    {
+      "query": "pl",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "gk6ZR3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRh3nhx6LCnIWhQZD-NrlAh-R-Tr6x1xQ-GzGmSh8s5JZyHytX6vmo5i3Jc4JVX0fDwpfTGwfhA8ATFg5KA"
     },
     {
       "query": "redeem costco citi rewards certificate",
@@ -130,6 +157,24 @@
       "news_token": "79qROHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh35nx8WpeYtCg0GANSeDRc"
     },
     {
+      "query": "x2 roller coaster tear down",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "other"
+      ],
+      "news_token": "yqS4Pnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm3nuHmLUvMWhQYDAM7CDE0"
+    },
+    {
+      "query": "ps5 exclusive shutting down 2027",
+      "search_volume": 1000,
+      "increase": 100,
+      "categories": [
+        "games"
+      ],
+      "news_token": "PF_mbnica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRq3UFO1FqXmLQoMhfB3hBkUUvsgvfmS-1myJwyj8p0fuoKg38jBF5mvf8TOD8AGCKS2x"
+    },
+    {
       "query": "new southwest airlines routes list",
       "search_volume": 1000,
       "increase": 100,
@@ -137,17 +182,6 @@
         "travel_and_transportation"
       ],
       "news_token": "jzSqsnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm2LOU2LUvMWhQYDAM-LDGQ"
-    },
-    {
-      "query": "elon musk spacex nvidia deal",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "business_and_finance",
-        "technology",
-        "science"
-      ],
-      "news_token": "ktofF3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRq3WqNRFqXmLQoMhfO1ZbF0QPgC_ZRHJ"
     },
     {
       "query": "starbucks upcoming food items 2027",
@@ -169,41 +203,13 @@
       "news_token": "xegewHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh3TxO2LUvMWhQYDAM8VDFw"
     },
     {
-      "query": "va",
-      "search_volume": 100,
-      "increase": 100,
-      "categories": [
-        "business_and_finance",
-        "law_and_government"
-      ],
-      "news_token": "yXo0hHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRh2zpgWLUvMWhQZD-VyX_FH49rWHUPg2Pg9Q-LYfnVHVG8sh87ULJj9G5msVSe5CkX9vfBzCBwA-fzoB"
-    },
-    {
       "query": "polymarket",
       "search_volume": 100,
       "increase": 100,
       "categories": [
         "other"
       ],
-      "news_token": "YjEWknica1xTlFpYmlpcEp-SWJI4e_J5BgYGRh0u445FqXmLQoMhfO0pF-uR-VrFSYzIfB0mr20ofIMj91H4ZheN0cwLRuHP5FdH5muKv9yJYl-a6CIU-QjH0xA-AOSZRGc"
-    },
-    {
-      "query": "amd chip export law january",
-      "search_volume": 2000,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "zUkMe3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu3aM8KLUvMWhQZD-as0tyHztcr6t0L4ABg1GEg"
-    },
-    {
-      "query": "wisconsin",
-      "search_volume": 1000,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "A9p4w3ica1xTlFpYmlpcEp-SWJI4d_J5BgYGRh0JL_FFqXmLQoOhfEm7YhS-XPRuZL62eqoyirz4Rj8UvsX-PBS-dQ-qeVYPM1H4pic1UeWnuKPaL2uJzNcsUXiBIm_0_jKEDwCiI00-"
+      "news_token": "q7Y2yHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRh0u445FqXmLQoMhfO0pF-tR-DmZwWjyKHxN8Zc7UfgRjqdR1M_kV0fma6WJLoLwAeQuM74"
     },
     {
       "query": "adjustable mortgage rate changes 2027",
@@ -215,22 +221,40 @@
       "news_token": "4bSqInica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu3up2cXpeYtCg2G8htPsCPzdYSu3UHh28iwQvgA6lsdqA"
     },
     {
+      "query": "micron stock rally january 1",
+      "search_volume": 500,
+      "increase": 75,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "uZp473ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2v-6UWpeYtCg2G8os_iED4AM_hEqE"
+    },
+    {
       "query": "石油",
       "search_volume": 200,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "R0b4u3ica1xTlFpYmlpcEp-SWJI4a_J5BgYGRh1Z61eLqjIWhQZD-NoxhRNQ-Lu7q5D5Oiqaz1DkU3U4UPj_VCuQ-Zqdu0OQ-Vo_7umi8L-dYEXmqzvnnITwAVt8QPg"
+      "news_token": "lU49TXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRh1Z61eLqjIWhQZD-c4LO5D52pv-bkCRV9F8hiKfqsOBwvdjX43C_6dagaKfzXw5Ml_r2wlWZL66c85JCB8AVTg_9A"
     },
     {
-      "query": "cboe volatility index",
-      "search_volume": 200,
-      "increase": 75,
+      "query": "uniuni",
+      "search_volume": 2000,
+      "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "AVHQaXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu0OxYxFqXmLQoMhfI2s2mcQPgC_JRI3"
+      "news_token": "5zRZI3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu1bVfKLUvMWhQZD-Fo_rtah8EuWr4DwAS8NGSk"
+    },
+    {
+      "query": "social security modifications 2027",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "ti0PgXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRh0O-4RFqXmLQoMhfG355x9R-G6_Y1H4gdPmIPM1fXJrUfjeb1mQ-eqqwVOR-aoa6-qQ-VrOT35B-ABIBDoj"
     },
     {
       "query": "insurance",
@@ -253,23 +277,33 @@
       "news_token": "amy40Xica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh3lix2LUvMWhQYDANCqDIs"
     },
     {
-      "query": "states raising minimum wage 2027",
+      "query": "chicago budget",
       "search_volume": 1000,
       "increase": 50,
       "categories": [
-        "law_and_government",
-        "business_and_finance"
+        "politics",
+        "law_and_government"
       ],
-      "news_token": "iOu_vXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu382oWLUvMWhQZD-Dpi-7Yj87UOcCkj87Wn1DxEUW--NAeFzzdzDTJfjfXQZGS--kGRFch8zR7RlxA-AISZOmc"
+      "news_token": "C3S80Hica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq1rRmKLUvMWhQYDAM7LDCs"
     },
     {
-      "query": "uniuni",
-      "search_volume": 500,
+      "query": "ray dalio",
+      "search_volume": 200,
+      "increase": 50,
+      "categories": [
+        "science",
+        "business_and_finance"
+      ],
+      "news_token": "0IJCQXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh2VnWcXpeYtCg0GANHWDLk"
+    },
+    {
+      "query": "2027",
+      "search_volume": 200,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "5zRZI3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu1bVfKLUvMWhQZD-Fo_rtah8EuWr4DwAS8NGSk"
+      "news_token": "BbQh0nica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZGHYc1hxel5i0KDYbwtUqblZH52mtKdyHzdRQ4OFD4mvM3o6ifWPYdhd9yIhuFP-dMPIp-I-PzKPIJNnNR-CkGkij8839yUfjND06i8Mse-aLw9cIsUOwzz1VC4TvY3UJRP-2QB0p4dKw2RFHPYZ-AwncOmQnhAwBUdn4c"
     },
     {
       "query": "usar stock",
@@ -278,7 +312,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "lw4iO3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRu1N1g2LUvMWhQZD-Dqy1q9Q-Mb_HqDwBfm3IPO1yvq3our3sYTwASzbKIc"
+      "news_token": "g1hSxHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu1N1g2LUvMWhQZD-Dqy1q-Q-Vpl_VshfAATVhgT"
     },
     {
       "query": "the wall street journal",
@@ -290,22 +324,13 @@
       "news_token": "HIml_nica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu2Yl1cXpeYtCg2G8DVLFF4g87UPbS9A4Wf-PI7CF968C5mvoxH6HIWvdO4tivqvIekQPgDLfzdJ"
     },
     {
-      "query": "x2 roller coaster tear down",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "other"
-      ],
-      "news_token": "yqS4Pnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRm3nuHmLUvMWhQYDAM7CDE0"
-    },
-    {
       "query": "10 year treasury yield",
       "search_volume": 100,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "ZQ1vqXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRh0TrfOLUvMWhQZD-XZOi5D52nPONqDwY15eRVFvG2WDzNeo6N-Bor7EajEyXzOirQXCBwAOMTTF"
+      "news_token": "4c9mlHica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRh0TrfOLUvMWhQZD-Nr5tQtR-DEvr6Lw55xtQObr2EbZoMiXWC1G5mtU9O9A5mtGtLVA-AA10TUv"
     }
   ]
 }
