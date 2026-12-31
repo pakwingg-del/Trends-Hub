@@ -10,194 +10,205 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 20,
+      "keywords_count": 21,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-30 21:31:04"
+      "last_updated_hkt": "2026-12-31 21:31:06"
     }
   },
   "trending_seeds": [
     {
-      "query": "frontier airlines bomb threat",
-      "search_volume": 10000,
-      "increase": 500,
+      "query": "happy new years eve",
+      "search_volume": 20000,
+      "increase": 900,
+      "categories": [
+        "entertainment",
+        "hobbies_and_leisure"
+      ],
+      "news_token": "i3rbIXica1xTlFpYmlpcEp-SWJI4b_J5BgYGRp3WMoVFqXmLQoMhfO1T_h0o_E-B61H4YbUnkPlaf0JrkPk6qfy8KPyMN-Yo-s_ZbEbhv_f8gaK-xvI8ivzdG_4o8i1zdVH4WQZFKO55nioM4QMA4ARYWA"
+    },
+    {
+      "query": "china invades taiwan",
+      "search_volume": 500,
+      "increase": 700,
       "categories": [
         "law_and_government"
       ],
-      "news_token": "WZnjuHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRh37I0qLUvMWhQZD-U6TmVD4Et-WofJXNqDwtUNOIPO1vPTbIHwA7BInzw"
+      "news_token": "yikPx3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRp0Q9g-LUvMWhQZD-cUc3sh8rdchj1DkXY9fQOarxUpIQPgAuvQi3g"
     },
     {
-      "query": "healthcare workers detained by ice",
-      "search_volume": 5000,
-      "increase": 500,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "HLp-XXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRh3HC5MXpeYtCg2G8LUD6-KR-ToSP0pR5GvOXEXhv3h1AkW99a55yHyta267UOQDgpci8zWz5lUi89W5ahohfAAlc0IQ"
-    },
-    {
-      "query": "kailum graves",
-      "search_volume": 5000,
-      "increase": 400,
-      "categories": [
-        "other"
-      ],
-      "news_token": "xx5g8nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh31tTKLUvMWhQYDAMy6C_8"
-    },
-    {
-      "query": "power outages sacramento",
+      "query": "hair salon",
       "search_volume": 200,
+      "increase": 700,
+      "categories": [
+        "beauty_and_fashion"
+      ],
+      "news_token": "IUSUEHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRp1M975FqXmLQoOhfMfeYhR-_SUhFH61py8yX3vuVHcUeYc9nyF8AAbUKPQ"
+    },
+    {
+      "query": "apple thriller beating ted lasso",
+      "search_volume": 20000,
+      "increase": 600,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "EtB56Hica1xTlFpYmlpcEp-SWJI4a_J5BgYGRp3MhRaLUvMWhQZD-RWlv1H4rjt4UPjGL7xR-OZtkij8xpK5KHxf-yfIfG25R5-R-erhCoGo9hffhfABKLA_xA"
+    },
+    {
+      "query": "parker mccollum whitetail buck",
+      "search_volume": 5000,
+      "increase": 600,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "Mb57Xnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRp2Eb5sWpeYtCg0GANUdDRc"
+    },
+    {
+      "query": "supermarket chain",
+      "search_volume": 10000,
       "increase": 300,
       "categories": [
         "other"
       ],
-      "news_token": "YilECHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh0b5rJFqXmLQoOh_HC9tRA-ALG7EUU"
+      "news_token": "6O9HcHica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRh0r_wWLUvMWhQZD-ZGJ6ch8zW9qD1H48q_EUNQnBaqg8NOM16CoPylxF0W-bXIDMl_7GQs3irzR21gUftNUVPvqLyVB-ACLgUqU"
     },
     {
-      "query": "arizona air national guard",
-      "search_volume": 5000,
+      "query": "hyundai kia 80 million settlement",
+      "search_volume": 2000,
       "increase": 200,
       "categories": [
-        "law_and_government"
+        "autos_and_vehicles"
       ],
-      "news_token": "QZA1xHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh37K2cWpeYtCg0GANOaDO4"
+      "news_token": "Y2YE63ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3jppyLUvMWhQYDAM4LDBM"
     },
     {
-      "query": "apple tv sci-fi series axed",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "rIyNYnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu15jV6LUvMWhQYDANDBDHc"
-    },
-    {
-      "query": "taiwán",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "eTSrSnica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRp0Q9g-LUvMWhQZD-fZXzqDwxb8dQeG7Hr-AwuePUELh6-hsR-Zrn_v8CcIHABdEMAo"
-    },
-    {
-      "query": "joanna gaines family christmas celebration",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "HSdHA3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2FO5wXpeYtCg0GANJjDKo"
-    },
-    {
-      "query": "ps5 exclusive shutting down 2027",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "games"
-      ],
-      "news_token": "-foVt3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRh2RX_yLUvMWhQZD-FqpKdrIfB0jD1MU-dkShyF8AIw2HC4"
-    },
-    {
-      "query": "free games playstation plus january 2027",
+      "query": "dubai",
       "search_volume": 1000,
+      "increase": 200,
+      "categories": [
+        "hobbies_and_leisure",
+        "entertainment"
+      ],
+      "news_token": "8ENAWnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRp1cwQWLUvMWhQZD-NoJGmuQ-Tot12pQ5Pf8fYMiH7l9GoQPANZNJLw"
+    },
+    {
+      "query": "lainey wilson husband",
+      "search_volume": 500,
+      "increase": 200,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "gI8xVXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRp3KNq1FqXmLQoMhfLVnohshfADBQxIt"
+    },
+    {
+      "query": "nvidia stock outlook 2027",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "VlZInHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRp1Y81OLUvMWhQZD-NprSnch87Vao1JR5L-4GyPzNe0LX0H4ANiqI8k"
+    },
+    {
+      "query": "playstation plus january 2027 games",
+      "search_volume": 2000,
       "increase": 100,
       "categories": [
         "games",
         "technology"
       ],
-      "news_token": "z8q2W3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh0jD9NFqXmLQoMByqQLvg"
+      "news_token": "MsiAE3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh0jD9NFqXmLQoMhfM255ncgfAC1SxG6"
     },
     {
-      "query": "meta ai chief",
-      "search_volume": 5000,
-      "increase": 75,
-      "categories": [
-        "science",
-        "business_and_finance"
-      ],
-      "news_token": "MYP73nica1xTlFpYmlpcEp-SWJI4a_J5BgYGRh1H0aBFqXmLQoOhfJm7TCh8lZ1nUfjaWQrIfO22nRbIfHWm6J3IfA21WCcU-ems51Dkl88OR-Hn-0tC-AA2djzt"
-    },
-    {
-      "query": "trump promenade construction plan review",
+      "query": "jeff bezos artificial intelligence startup",
       "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "science"
+      ],
+      "news_token": "KExMcnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRp1ol7-LUvMWhQYDANFtDKs"
+    },
+    {
+      "query": "kaia gerber quinn hughes relationship",
+      "search_volume": 500,
+      "increase": 100,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "7oOFwXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu0b6qcXpeYtCg2G8LUKl02G8AHPwBLP"
+    },
+    {
+      "query": "frontier airlines",
+      "search_volume": 10000,
       "increase": 75,
       "categories": [
         "law_and_government"
       ],
-      "news_token": "1ja1NHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRp2gOXMXpeYtCg2G8LV_Lc9F4assaUfma1VsfA_hAwDjyh74"
+      "news_token": "kyu8WXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRh2Jb8sWpeYtCg2G8u2PKKHwWzZ9QOFLrGxA4RfM0EDma09rrILwAU8sKZo"
     },
     {
-      "query": "hawaii volcano",
-      "search_volume": 2000,
-      "increase": 50,
+      "query": "kaitlyn bristowe",
+      "search_volume": 1000,
+      "increase": 75,
       "categories": [
-        "other"
+        "entertainment"
       ],
-      "news_token": "dRTvRXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3SWQ6LUvMWhQYDAM_SDF0"
+      "news_token": "V9qbvXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRp16z-pFqXmLQoMBz0sMUg"
     },
     {
-      "query": "pixel 10 11 camera coach",
+      "query": "happy new years eve images",
+      "search_volume": 500,
+      "increase": 75,
+      "categories": [
+        "hobbies_and_leisure"
+      ],
+      "news_token": "APxCwnica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu1T_h2LUvMWhQZD-Fp_QmuQ-ToZb8xR-K1lCsh87U-B61H4YbUnUPjvPX-g6OcIWo4if85mM4QPAP-jPA8"
+    },
+    {
+      "query": "dan schulman",
       "search_volume": 1000,
       "increase": 50,
       "categories": [
+        "business_and_finance",
         "technology"
       ],
-      "news_token": "syc5N3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh3Hpd8WpeYtCg0GANNaDOs"
+      "news_token": "yi3ACHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh3fq4mLUvMWhQYDANEzDJI"
     },
     {
-      "query": "nick cannon unpaid taxes",
+      "query": "tsa precheck app",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "travel_and_transportation"
+      ],
+      "news_token": "-3uTJHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh3LD-qLUvMWhQYDAM_BDF8"
+    },
+    {
+      "query": "scarlett johansson franchise sequel update",
       "search_volume": 1000,
       "increase": 50,
       "categories": [
         "entertainment"
       ],
-      "news_token": "MJB_bHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRq2j8-ctSs1bFBoMANVSDQ8"
+      "news_token": "y7abHnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRp1k__uLUvMWhQYDANE7DKA"
     },
     {
-      "query": "jonathan haight",
+      "query": "appetizers for new years eve",
       "search_volume": 500,
       "increase": 50,
       "categories": [
-        "law_and_government"
+        "food_and_drink"
       ],
-      "news_token": "rz5yJ3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu3LFpMXpeYtCg0GANJVDKw"
+      "news_token": "v4M0t3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRh0hznmLUvMWhQZD-VGKc1H4DfNCIHwA8WwW8A"
     },
     {
-      "query": "pge power outage",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "FNYQaHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRp1IpweLUvMWhQZD-XEeXih8G-YyFL40hyoKP1xvLYQPAHhAIOU"
-    },
-    {
-      "query": "bb stock",
-      "search_volume": 200,
+      "query": "gopro stock",
+      "search_volume": 100,
       "increase": 50,
       "categories": [
         "technology",
         "business_and_finance"
       ],
-      "news_token": "iqMKDHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh2f59sWpeYtCg0GANQNDPg"
-    },
-    {
-      "query": "thời tiết ngày mai",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "climate"
-      ],
-      "news_token": "-xZtBHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu1d09oXlWUuCg2G8HXc9MwgfADKphH2"
-    },
-    {
-      "query": "hailey glassman",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "oLa6gHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu246dWLUvMWhQYDANCIDH4"
+      "news_token": "6sW-onica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2W5e8XpeYtCg0GANWKDSg"
     }
   ]
 }

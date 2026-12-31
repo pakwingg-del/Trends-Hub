@@ -10,102 +10,187 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 27,
+      "keywords_count": 32,
       "fetch_errors": 0,
-      "last_updated_hkt": "2026-12-31 06:31:08"
+      "last_updated_hkt": "2026-12-31 21:31:03"
     }
   },
   "trending_seeds": [
     {
-      "query": "power grid emergency declared",
-      "search_volume": 20000,
+      "query": "bank",
+      "search_volume": 2000,
       "increase": 1000,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "c1E6V3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh3Z99WLUvMWhQYDANEJDJY"
-    },
-    {
-      "query": "student loan forgiveness news",
-      "search_volume": 2000,
-      "increase": 700,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "HU5ZRHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2SfWcXpeYtCg2G8DUEBW9C-ADOIBJT"
-    },
-    {
-      "query": "nvidia stock outlook 2027",
-      "search_volume": 2000,
-      "increase": 200,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "DVBphHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRp1Y81OLUvMWhQZD-NprSnch87Vao1JR5F3frUDma9oXvoLwAeG-JDY"
-    },
-    {
-      "query": "pl",
-      "search_volume": 2000,
-      "increase": 200,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "KJ435nica1xTlFpYmlpcEp-SWJI4a_J5BgYGRm03xX2LCnIWhQZD-DoaObeR-do1gswo8ubPNVH4LMLSKPzQ3f4o_Nyyt6jmTy1A5mtd_v4RRT7oSh6EDwCJHj90"
-    },
-    {
-      "query": "is the stock market open on new year's eve",
-      "search_volume": 10000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "MTtXY3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu3QpR8XpeYtCg2G8DVumJ5H5muelLiLzNfJStNB4YeVVUP4AAUuJAs"
-    },
-    {
-      "query": "dow jones industrial average",
-      "search_volume": 10000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "rrBgqnica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRu2Yl1cXpeYtCg2G8htTXJH5Gkm8fch8ze2zpqDwj-g9RObrpGfIo_Irc1H4Sb3TUficRSUofEv_18h8rWXxvCjui176CMIHAC4gS3U"
-    },
-    {
-      "query": "debt crisis",
-      "search_volume": 5000,
-      "increase": 100,
       "categories": [
         "other"
       ],
-      "news_token": "gIVH33ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRq07WxQXpeYtCg2G8m-ahiLztReZzkPhH9w6BUX9v3NZyHzNZC0dCB8AazwqEQ"
+      "news_token": "jrI9L3ica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZG7auX7y1KzVsUGgzlJ3ToI_O1Xv-7j8zX8VjggaK-pOkBiryKQhOK_JfqeSjy1fNcUfhFh96h8OsM36DwazY6oPDrRR-jmO-T8RvFvaXNyijq0-QOo6ifdbQbRb6Cdy4Kv-lgJQo_aZEVCt9R5BwyX2N1xyQIHwDaAYK1"
     },
     {
-      "query": "princess kate parenting christmas outing",
+      "query": "lottery retailer",
+      "search_volume": 500,
+      "increase": 1000,
+      "categories": [
+        "games"
+      ],
+      "news_token": "jfCid3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRp02d8VFqXmLQoMhfG3vm7sgfAC87xIp"
+    },
+    {
+      "query": "college football playoffs bracket",
+      "search_volume": 5000,
+      "increase": 700,
+      "categories": [
+        "other"
+      ],
+      "news_token": "iBvX-nica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRo3QJ7WLUvMWhQZD-DruDHeR-VrelVko8jaf1FH4SdcdkfmaXOcCIHwAHiAokA"
+    },
+    {
+      "query": "what time does the stock market close today",
+      "search_volume": 20000,
+      "increase": 600,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "OEvJxHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu3QpR8XpeYtCg2G8DVumJ5H5msfWrsRRV7g-11kvuZJCRS-Ts3cnSj8nDnvUfhVdW7IfPXmT89QzJu4aTOEDwDAh0Si"
+    },
+    {
+      "query": "faa boeing jets",
+      "search_volume": 2000,
+      "increase": 400,
+      "categories": [
+        "law_and_government",
+        "business_and_finance"
+      ],
+      "news_token": "SvyGN3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh3zvN5FqXmLQoMBzmkMQQ"
+    },
+    {
+      "query": "walmart new years eve hours",
+      "search_volume": 100000,
+      "increase": 300,
+      "categories": [
+        "hobbies_and_leisure",
+        "shopping"
+      ],
+      "news_token": "F6asFXica1xTlFpYmlpcEp-SWJJ4h0Fr8nkGBgZGzZMSdxel5i0KDYbwdWwLN6Dwc-a8R-ErrBZE4dd7qqHwm38fReFXc15D5mtUfjVCkW-7NBmZr7W9pQhV_65zKPyoV2wo_ApeFHktNy0BFPm8aW9R-HF7KlD4kdOUkPnaoUs_osgnP5VF4ben26DYl6fcgKJffXIjivoaXgcU-feRrSjyrdrmKPKn_DtQ1Ufko_CPPzFG0W9ftwKFX-J5A4Ufs1sZ1T08NqjhO_8IivlLf21G5qtOPzsXJf58TqGEr2a1bj-KebJV6ijmzTp6DIW_5-8b1PjJkEHhZxg-gPABrHz6NQ"
+    },
+    {
+      "query": "supermarket chain",
+      "search_volume": 10000,
+      "increase": 300,
+      "categories": [
+        "other"
+      ],
+      "news_token": "6O9HcHica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRh0r_wWLUvMWhQZD-ZGJ6ch8zW9qD1H48q_EUNQnBaqg8NOM16CoPylxF0W-bXIDMl_7GQs3irzR21gUftNUVPvqLyVB-ACLgUqU"
+    },
+    {
+      "query": "january social security payment schedule",
+      "search_volume": 5000,
+      "increase": 300,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "_vq5nnica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRh0O-4RFqXmLQoMhfK2Iq8eR-dpyzFtQ5OO6wiF8AJq6HKY"
+    },
+    {
+      "query": "togo",
+      "search_volume": 500,
+      "increase": 300,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "7ocFw3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRh3ZNesXpRUtCg2G8LW_b41G5uuwrklC4bOH-qDwC3l8Ufghon4o5j3d9BZFPsznJQpfeP8SCB8AStQ58g"
+    },
+    {
+      "query": "stock market futures",
+      "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "X0I6gHica1xTlFpYmlpcEp-SWJJ4h0Ft8nkGBgZGncovuxel5i0KDYbyfYVNkPnaMS-vosinmsej8FtjrFHUhy79iCKfsUURhd_y8TWK-kNrN6LwZ7F1ofAdbnCh6C_dIY4i33IiG0U-xCUVhR_DGI6ifn20DIq8v_YOZL5WaxSqfnseXRS-BgcrMl_TcCYPirzP820ofFs2ThR-XtokFPv4MvpQzGs6U4_MV2_-9AzF_Rc-8aGYZ1R9C4Xf7obqv3bXGSh8E63zKHxBZVEUfoPGVrT4VUdx77cTKP5XW1MQiczXmBy_EMIHAP5p3GA"
+    },
+    {
+      "query": "nvidia stock outlook 2027",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "VlZInHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRp1Y81OLUvMWhQZD-NprSnch87Vao1JR5L-4GyPzNe0LX0H4ANiqI8k"
+    },
+    {
+      "query": "dow jones industrial average",
+      "search_volume": 5000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "vdvdfHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu2Yl1cXpeYtCg2G8HVidvOj8Cu_7Ebh-wqboPA152-G8AH0DCPB"
+    },
+    {
+      "query": "data center",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance",
+        "science"
+      ],
+      "news_token": "Jh6GHHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRp3GCScWpeYtCg2G8su_n0HhJ_b9RuZrX7q2E0VeWvcVCr91934U9QuZe1D4V-ZKo6iX3K-Jwm-qvQLhAwCjZULy"
+    },
+    {
+      "query": "copper price",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "Vkf2AXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu0Ln_gWpeYtCg2G8HUqv-xG4RemeSLzNXKef0Xma4XOWIXM15xScACFnyQSAuEDAHjjMGE"
+    },
+    {
+      "query": "gucci kering footwear handbag waste",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "shopping",
+        "business_and_finance"
+      ],
+      "news_token": "V2vTTXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRp2qGQ8WpeYtCg2G8lnOHELh5143gvABLa0Ypw"
+    },
+    {
+      "query": "boil water advisory richmond va",
+      "search_volume": 2000,
+      "increase": 100,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "OkVn5Xica1xTlFpYmlpcEp-SWJI4afJ5BgYGRp0c0dZFqXmLQoOhfKeYeggfALjlEYE"
+    },
+    {
+      "query": "plumber",
       "search_volume": 1000,
       "increase": 100,
       "categories": [
-        "law_and_government",
-        "entertainment"
+        "business_and_finance",
+        "hobbies_and_leisure"
       ],
-      "news_token": "gm2hE3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu1zm20XpeYtCg2G8HVMJ5ZB-ADLqRJX"
+      "news_token": "V-xjyHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRp20sMRFqXmLQoOh_Pht51D4lR93o_AbYk-i8Jt8ziLztY2vHkTmq6-tU4fwAUSVMGQ"
     },
     {
-      "query": "fomc minutes",
-      "search_volume": 500,
-      "increase": 100,
+      "query": "frontier airlines",
+      "search_volume": 10000,
+      "increase": 75,
+      "categories": [
+        "law_and_government"
+      ],
+      "news_token": "kyu8WXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRh2Jb8sWpeYtCg2G8u2PKKHwWzZ9QOFLrGxA4RfM0EDma09rrILwAU8sKZo"
+    },
+    {
+      "query": "gucci",
+      "search_volume": 5000,
+      "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "KJexfHica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRp30DPlFWYmLQoMhfO1_XvuQ-VrL4nmR-TqyF0RQ-J7vklD0x7y8isxXX677AkU9yL7UPFT1yHzehw-R-WD9SHydYINwCB8AEZ9MDw"
-    },
-    {
-      "query": "mortgage rates today",
-      "search_volume": 100,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "TAXg0Xica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRh3bKJtFqXmLQoOhfJv2R8h87e6nZ5H5Gvmb41D4jD-NUdQ3nmBHkReb-RKZr3Zp8gIIHwAX9DVz"
+      "news_token": "VP2xVHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRh2WM4cWpeYtCg2G8qtmPEDh5143QuGnHnuIwm-IfwrhAwADkiUV"
     },
     {
       "query": "bitcoin",
@@ -114,43 +199,36 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "tYFKfHica1xTlFpYmlpcEp-SWJI4e_J5BgYGRh1h1vRFqXmLQoOhfA0OVmS-VumlPGS-tkbtIxR-W74Yiv5kWVcUfrRHIgrfovQECt9jgQcKP0nPG8X8zSa6ED4AyEhBeA"
+      "news_token": "y-grDXica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZGrdJLeYtS8xaFBkP4Oo4H_6PwLUpPIPO1L3ziQ5EP-YGiX7sz9jKKvAYHK4r8ZhNdFP6E149R1HOoosjriC_eh6J-1_EOFPlq9ScofJPaChR-vBILMl-j8ksPMl_9FYsSivzk-IUQPgD0xm5G"
     },
     {
-      "query": "gucci",
-      "search_volume": 2000,
+      "query": "grok 5",
+      "search_volume": 500,
       "increase": 75,
       "categories": [
+        "science",
         "business_and_finance"
       ],
-      "news_token": "NYQjS3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRh2WM4cWpeYtCg2G8oPT5iPzNbe-ngbhAwAfHRjK"
+      "news_token": "ZzLz2Xica1xTlFpYmlpcEp-SWJJ4h0F88nkGBgZGLbl_2xel5i0KDYbwdWIYw1H4pTvEkfnas9i6UOQ5Y3-j8FP4OFHUl55vRZFXSNdCkV_Z6Ioin51-G4XP69uDKn_oFop-HwFJFHkLg8sofPeeFSj8BvV0FL7nymgU8-7sP47M19qZMxdFfqbeBRT-jwUByHz1mAV6KPzmT88gfACfU4oS"
     },
     {
-      "query": "pltr stock",
-      "search_volume": 2000,
+      "query": "cryptocurrency",
+      "search_volume": 500,
       "increase": 75,
       "categories": [
-        "business_and_finance"
+        "other"
       ],
-      "news_token": "bDDaMnica1xTlFpYmlpcEp-SWJI4d_J5BgYGRh17Ht1FqXmLQoMhfM37PLbIfO2Yl1dR-P_-XkHm6-Sue4Gi_9SkLyjqoz3eIvPVjy2eiqKft_oyCj9GjxlFf7zxahR58YwoFHn2ZckQPgDsflIr"
+      "news_token": "F3CkA3ica1xTlFpYmlpcEp-SWJI4f_J5BgYGRu3Ljc8XpeYtCg2G8LVKL-Uh83U0OFhR-BalJ1D42TqZKPyYHTuQ-dpnZBVQ5N1yFVH40R6JKOprP9Wi8H2Ee1D4aj8uI_M17yosQ-G__YbC15gcvxDCBwBuF10e"
     },
     {
-      "query": "panw stock",
-      "search_volume": 1000,
+      "query": "loans",
+      "search_volume": 200,
       "increase": 75,
       "categories": [
-        "business_and_finance"
+        "business_and_finance",
+        "jobs_and_education"
       ],
-      "news_token": "eL6z-Xica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu1oj7eLUvMWhQZD-DphpcwofDODUmS-dmOKKzJf099qPoQPAJGBIdE"
-    },
-    {
-      "query": "crwd stock",
-      "search_volume": 1000,
-      "increase": 75,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "J25JaXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRp2wUuZFqXmLQoMhfG32ZcnIfB3Dqb9R-GYGpch8de95YSj6W5-egPAB2UIofg"
+      "news_token": "6lM2BHica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZGzek3Fy9KzVsUGgzh69hG2aDwqxILkfnaTpscUeTbXkxG4Zep1qDyl55G0V-eLIAinxD6BYWfHJCKxjdA4StY3kPht2h9RuGnuNaj2Lf1tDSKfPXuHGS-Vkg31P8APGVn9Q"
     },
     {
       "query": "iren",
@@ -159,7 +237,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "meFYj3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRu22fLFFmSWLQoMhfB1O9aXIfO1ZGzshfAD9vBd9"
+      "news_token": "JDhQNXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRp2ShWaLMksWhQZD-ZzqS5H52pazjVH4bfliED4Amw4cVA"
     },
     {
       "query": "cboe volatility index",
@@ -171,96 +249,70 @@
       "news_token": "_f9g-nica1xTlFpYmlpcEp-SWJI4efJ5BgYGRp10HYVFqXmLQoMhfO2Yl1eR-RpZtc8gfAALRhhC"
     },
     {
-      "query": "supplemental security income",
-      "search_volume": 200,
-      "increase": 75,
+      "query": "dan schulman",
+      "search_volume": 1000,
+      "increase": 50,
       "categories": [
-        "business_and_finance"
+        "business_and_finance",
+        "technology"
       ],
-      "news_token": "WXqTb3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRh0O-4RFqXmLQoMhfO2b8UnIfK2Iq8dR-HFd4Sjq5Zi3QPgAp0oijg"
+      "news_token": "yi3ACHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh3fq4mLUvMWhQYDANEzDJI"
     },
     {
-      "query": "nato",
-      "search_volume": 2000,
+      "query": "퇴직",
+      "search_volume": 1000,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "93svIXica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRu1zEgsWpeYtCg2G8HWcJosi8zVLFF6gyGudVUfhJz_qR-ZrW7_SR-H32LKjqE8XW4Vq3hlpZL7WoqVeKPoNI3-juKd57l8IHwB8J0rV"
+      "news_token": "S4mlxHica1xTlFpYmlpcEp-SWJI4c_J5BgYGRu0lqVMXZecvCg2G8HU0Fr5G5mvXb8tAkVea-AOZr_lgmRyKvETQKRS-C88OFH5K-QMUfvbmRggfAO88O5U"
     },
     {
-      "query": "ncaa football playoffs bracket",
+      "query": "countdown nye",
       "search_volume": 500,
       "increase": 50,
       "categories": [
-        "other"
+        "travel_and_transportation",
+        "hobbies_and_leisure"
       ],
-      "news_token": "Nx6dMHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRo3QJ7WLUvMWhQZD-Do2n9RR-O4Md1H4ub-skflaXKenQPgA0UAjfw"
+      "news_token": "PkVqt3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh27rwcXpeYtCg2G8l1dtkH4AM-nEpE"
     },
     {
-      "query": "methane",
+      "query": "the price is right at night",
       "search_volume": 200,
       "increase": 50,
       "categories": [
-        "business_and_finance"
+        "entertainment"
       ],
-      "news_token": "N2IyWHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu3eV9cXpeYtCg2G8HUS7sig8K2SY1H4fqeYUPhcH_uQ-dq-ZUIo8rqpkRA-AAHTLeo"
+      "news_token": "gfCEGHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu25zH8WpeYtCg2G8DWuuX6G8AHOFRMD"
     },
     {
-      "query": "vxus",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "Etz0MXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh0RYYZFqXmLQoOh_LiLUD4ApVUQtA"
-    },
-    {
-      "query": "okta stock",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "qIOV1nica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRp3Yu6cWpeYtCg2G8iOTjVD4GcbSKHwF1g4UfuqjTyh8w6m_UfhmBqXIfPUZu3MgfADVjzQc"
-    },
-    {
-      "query": "djt stock",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "EL0i9Hica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu3as3KLUvMWhQZD-DpijRIofAdraxR-0rUoCB8Ak-IcWg"
-    },
-    {
-      "query": "bb stock",
-      "search_volume": 200,
+      "query": "gopro stock",
+      "search_volume": 100,
       "increase": 50,
       "categories": [
         "technology",
         "business_and_finance"
       ],
-      "news_token": "-7sgu3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRh2f59sWpeYtCg2G8j0OrEDma4ddyIHwAS_0GNc"
+      "news_token": "6sW-onica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRu2W5e8XpeYtCg0GANWKDSg"
     },
     {
-      "query": "countdown nye",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "entertainment",
-        "hobbies_and_leisure"
-      ],
-      "news_token": "az2jXHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh1Xl22LUvMWhQZD-XZfD0L4AMRXEpE"
-    },
-    {
-      "query": "2027 tax changes standard deduction",
+      "query": "elon musk net worth",
       "search_volume": 100,
       "increase": 50,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "6bJd03ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRh3l1XmLUvMWhQZD-Nq-jyxR-Mv1q1D4n_OOIfNVbWMmQ_gAxc4jiA"
+      "news_token": "mta4pHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRp28KdsWpeYtCg2G8qW230bhs66ajMJ3ij2GzNdM2B2CzNeqFn2GzFe_3XENwgcAGWAwCA"
+    },
+    {
+      "query": "ubisoft",
+      "search_volume": 100,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "L45fTnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRp2iVbmLUvMWhQYDANF8DJg"
     }
   ]
 }
