@@ -10,57 +10,39 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 45,
+      "keywords_count": 41,
       "fetch_errors": 0,
-      "last_updated_hkt": "2027-01-01 06:31:00"
+      "last_updated_hkt": "2027-01-01 21:31:01"
     }
   },
   "trending_seeds": [
     {
-      "query": "countdown to 2027",
+      "query": "new years countdown",
       "search_volume": 500000,
       "increase": 1000,
       "categories": [
-        "hobbies_and_leisure"
+        "hobbies_and_leisure",
+        "entertainment"
       ],
-      "news_token": "FTCUenicVZRdSJNhFMc3lEAo7ENqlRKr2Ne7i2B9oCYVSophCm0W5ZjWRi1zS3unDB3SZtNpZbgbWRa2SKGEii52kWYfe7MMioTESIugj4uSimqsZVRQF-_v8sf_Oec55_-c8xwfanDUexzHRJu9RqyZVojhJwqFQilMmfVRhytq2fWPjSeETXIWItJ96MsOpcCd0kucH_71EfrpyGdw93UT4xMRcKO2ENwSmJOz4b1jCe6LXvyB89smdOCO2F6wX1UM1jyyId9sSpKz1tW8AZwyi8xXugJ8auAFWL35PPIfCe6HXtDQDj5jzZaz_qFqBnpa-VM566IPZpF_enSM-UQPODtWCj_nLC2Ibwx_A1u-vgbX3qbfuWu-gOePj9L_ylqwr-kt43t-Iv9UYQL8uOMV6u0rX8d5yoc_BvWz7dDLwvBL2CEEoVsTldDvHNgJ_uA-Rz-vpcP_vNha6MHJCXB7F_IbenXU_cp74LpF_exvpYn-_N1Xp8h9k7HRvfww3-8S3sfg72mFHndu4f4HCqBPXuX_4B3OADc9t4PNSTO4eojnvSNHUU9zhR9-Lug_iPk33cW8aMeLLqM-T5uP9Wfxvu54CeKr3uB9dcXSDdQTSWYivmsGfhmtTsy3LqDPBYdWX8D5-gr8p8bOsbPUc_LAVcrd6L_693pwyUYV-v-0x816B0e4D-lXoHuc7_g_-3LArUI-ODOuBi9N3QJn3cR-CqnBOuhOG_d1qyXJferjfEvzvkMPpfWyv6LFjNfwP_Lbua8nVzHfvgwv7jOXsR6f1QVuCy1kP5r_8_UHqZun2w"
-    },
-    {
-      "query": "new years countdown",
-      "search_volume": 200000,
-      "increase": 1000,
-      "categories": [
-        "hobbies_and_leisure"
-      ],
-      "news_token": "xykk73ica1xTlFpYmlpcEp-SWJJ4h0F48nkGBgZGna5vsxal5i0KDYbyW7XNkfnaN0I0Ufh7_r5BUR_7LQyF33X0Hor6nLYkFHnxjF_IfK3nqcIo8rZF7Sj86g8JKPwJV7JRzC-b_AWFP-voMRT1TYyHUfg9s1RR-P0bjVH4ijbzUMx77_kDwgcA_yV3_w"
+      "news_token": "Y2j5Knica1xTlFpYmlpcEp-SWJJ4h8F-8nkGBgZG7RshmotS8xaFBkP4OpZ1ySj8rqP3kPnae_6-QeHPOnoMRb1iVjiKfE5bEop8q7Y5Ct9H-QOK-u5fNqjumfQb1T3fZqGo99ZuQ5EXz_iFwp9QUorCt1KJQOF3h5oi87WepwqjyPfNQnGfWtvZHSjyTV5SKPy5CkIo_CjrFyjm_wmtQXH_osU_UdRX7tqJwq87cRPVPsbDKPyFs1D8r928zh5FfmbOaRT-Yo8lKPzYb2Eo7lO86oYiP0_wMgp_kvh7FPtCPz9Eke_faIzM17DaroIiP19gLmp4RZxHla8OQuFHv1VD4SeEXkGx__3xdmS-5kmJuyj-aZpUj6K_pvkPCr8wtQmFnyu4ADV9uKDEJzi_ZJag5gckvk7vstso-mfc40Xhl6k7o5h3Z_9xFPfmKTeg8APP70fRL7L7Pop_PcwkUOR9J19EMV-zaDWEDwBu2HhN"
     },
     {
       "query": "restaurant chain",
       "search_volume": 50000,
       "increase": 1000,
       "categories": [
-        "business_and_finance",
-        "law_and_government"
+        "business_and_finance"
       ],
-      "news_token": "feItOXica1xTlFpYmlpcEp-SWJJ4h0F68nkGBgZGnaLkm4tS8xaFBkP5LRsbUPh5H1RQ-FVXrVD4dfc_oPBFt6xG4bfuPofCl05zQ-GHL-BC4TuLV6Dwe2apIvM1T0rcRZFvy8xE4Xc-VkDhK6wWRHVPGz8Kv3oXqvvi4i-j8Ptm_ULhd-iIIfO1Cz5Ko7o3lRvVf1miqO67FI_CT1jDiWKee9sBFPl2CScIHwDf6KEg"
+      "news_token": "hYHGQHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRm33tgOLUvMWhQZD-DotGxtQ-CqKeSj8qqtWKHzRLatR-K27z6HyS7tR-A1JSsh8jfdtd1DkC-VaIXwAeE1Avw"
     },
     {
-      "query": "new year countdown 2027 live",
-      "search_volume": 50000,
+      "query": "2027 countdown",
+      "search_volume": 20000,
       "increase": 1000,
       "categories": [
         "entertainment"
       ],
-      "news_token": "D1DKgnica1xTlFpYmlpcEp-SWJJ4h0Fs8nkGBgZG7UWLfy5KzVsUGgzh63ScXIzC7y6rR-G3apsj87X3_H2DIt_L7I3M13A_uhlF_Y0QTRT1VioRyHwt_pDzKPLt3WEo_Anr6lDtu1aBwle0mYfCl9nuhWL_e88fKPY9TxVGUd_1bRaK-n3sBijyAd8-opp_Yg4Kv2e1M4QPAKqdh8Q"
-    },
-    {
-      "query": "mall chain store closures",
-      "search_volume": 10000,
-      "increase": 1000,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "9yGlEHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh2XwwyLUvMWhQZD-SWL5CF8ALqsEZo"
+      "news_token": "i_rm-nica1xTlFpYmlpcEp-SWJI4f_J5BgYGRh0f5Q-LUvMWhQZD-FrPU4WR-Tq9ZsnIfO09f9-gyM_MOY3C755mgsIXz_iFwm9iPIxi3qyjx1D43b9sUNR3fZuFwm_VNkfhNz9WQ-HXnbiJwhe9cxTCBwAeOWAR"
     },
     {
       "query": "new years count down",
@@ -69,141 +51,105 @@
       "categories": [
         "hobbies_and_leisure"
       ],
-      "news_token": "oYJD_3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRp3Yb2GLUvMWhQZD-No3QjRR-Hv-vkHm63QdvYfCb9U2h_ABFSAlAA"
+      "news_token": "wiDotXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRp3Yb2GLUvMWhQZD-eIZv5D5Ws9ThZH52jdCNFH4s44eQ9FvWZeMIv86fy6EDwAbHi_w"
     },
     {
-      "query": "count down",
-      "search_volume": 5000,
-      "increase": 1000,
-      "categories": [
-        "politics"
-      ],
-      "news_token": "KhyIR3ica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRp3a2LxFqXmLQoMhfO0bIZrIfJ3-y3wo_K6j91DU7_n7BsIHANfMJSg"
-    },
-    {
-      "query": "live countdown to new year",
-      "search_volume": 5000,
+      "query": "midnight countdown",
+      "search_volume": 10000,
       "increase": 1000,
       "categories": [
         "hobbies_and_leisure",
         "entertainment"
       ],
-      "news_token": "xVv_nHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRp1WbfNFqXmLQoMhfO0bIZrIfB1Fm3ko8nv-voHwAaCWHdY"
+      "news_token": "DY6xInica1xTlFpYmlpcEp-SWJI4c_J5BgYGRp0pTJMXpeYtCg2G8LX3mXYj83Vatc1R5Pf8fYMiX3fiJgq_NjYPRf2NEE0U_ud8FhT1k29cgfABx2A8Fw"
     },
     {
       "query": "countdown to midnight",
-      "search_volume": 2000,
+      "search_volume": 5000,
       "increase": 1000,
       "categories": [
-        "entertainment",
         "hobbies_and_leisure"
       ],
-      "news_token": "1vGdl3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu3P-SyLUvMWhQZD-DreJicgfADD4xIK"
+      "news_token": "uYMKiHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh1vkxOLUvMWhQZD-Nqf81kgfADCAxIK"
     },
     {
-      "query": "bank",
-      "search_volume": 2000,
+      "query": "supermarket",
+      "search_volume": 1000,
       "increase": 1000,
       "categories": [
-        "other"
+        "law_and_government"
       ],
-      "news_token": "jrI9L3ica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZG7auX7y1KzVsUGgzlJ3ToI_O1Xv-7j8zX8VjggaK-pOkBiryKQhOK_JfqeSjy1fNcUfhFh96h8OsM36DwazY6oPDrRR-jmO-T8RvFvaXNyijq0-QOo6ifdbQbRb6Cdy4Kv-lgJQo_aZEVCt9R5BwyX2N1xyQIHwDaAYK1"
+      "news_token": "PPeRi3ica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRp2k6zyLUvMWhQZD-fM0slD4Vv4LkPma39QeIvO1D3Kao_CfsXCj6O-f-Q1F3sPwGYq8yIVSFD7nnSPIfK15TJ0o9su_EoPwAb21SsE"
     },
     {
-      "query": "lottery retailer",
-      "search_volume": 500,
-      "increase": 1000,
+      "query": "count down",
+      "search_volume": 10000,
+      "increase": 900,
       "categories": [
-        "games"
+        "politics"
       ],
-      "news_token": "jfCid3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRp02d8VFqXmLQoMhfG3vm7sgfAC87xIp"
+      "news_token": "14q543ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRp3a2LxFqXmLQoMhfO2V_8-h8Pf8fYPM13qeKowifyNEE5mvY1mXjML3Uf6Awq87cRPCBwC83Tbi"
     },
     {
-      "query": "nye countdown 2027",
+      "query": "new years clock",
       "search_volume": 5000,
       "increase": 900,
       "categories": [
-        "entertainment",
-        "hobbies_and_leisure"
+        "hobbies_and_leisure",
+        "business_and_finance"
       ],
-      "news_token": "PLLwinica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZGnSbGw4tS8xaFBkP5Xd9mofBjv4Uh87X3_H2Dqv7oPRS-eMYvFPU3QjSR-VrPU4VR5HPaklD4y5-nofD3sRugmO87-SIK3zphNYp6n4azKPx7HxaiqJd3dUeR_1TwAcIHAPt3bII"
+      "news_token": "JqKbW3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRp2ZshsWpeYtCg0GANBIDHU"
     },
     {
-      "query": "january social security payment schedule",
-      "search_volume": 20000,
+      "query": "time countdown",
+      "search_volume": 5000,
       "increase": 800,
       "categories": [
-        "business_and_finance"
+        "games"
       ],
-      "news_token": "sIOvkXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh0O-4RFqXmLQoMByg8Ltg"
+      "news_token": "9caF_Xica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq1u5-mLUvMWhQZD-No3QjSR-Tp1J24i87WepwpD-ADNpB4v"
     },
     {
-      "query": "what time does the stock market close today",
-      "search_volume": 20000,
-      "increase": 600,
+      "query": "west coast new years countdown",
+      "search_volume": 1000,
+      "increase": 500,
+      "categories": [
+        "hobbies_and_leisure",
+        "entertainment"
+      ],
+      "news_token": "8E6x4Hica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu2DyX6LUvMWhQZD-DqLPZYg87X3_H2Dwl_5_xwKf59pN4p-H-UPKPxWbXMIHwCKYzDF"
+    },
+    {
+      "query": "social security payroll rules 2027",
+      "search_volume": 5000,
+      "increase": 400,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "ebgt6Xica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu3QpR8XpeYtCg2G8DVumJ5H5msfWrsRRV7g-11kvnrzp2fIfM2TEijyOjVzd6Lw6z3VUNRP3LQZRT5nznsIHwDRvERS"
+      "news_token": "FlCezXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRu0dOusWpeYtCg2G8HU0pJai8FvLk5D52u8VylHkOewTUPiR9bkQPgAB_yfh"
     },
     {
-      "query": "faa boeing wing crack inspections",
+      "query": "is the stock market open today",
+      "search_volume": 5000,
+      "increase": 400,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "V7vP4nica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRu3QpR8XpeYtCg2G8HWy0nSQ-ZonJe6iyFd-2Q3hAwDYlh7F"
+    },
+    {
+      "query": "kate prince william parenting walks",
       "search_volume": 10000,
       "increase": 300,
       "categories": [
         "law_and_government",
-        "business_and_finance"
-      ],
-      "news_token": "SvyGN3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh3zvN5FqXmLQoMBzmkMQQ"
-    },
-    {
-      "query": "india time",
-      "search_volume": 5000,
-      "increase": 300,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "3dfCMnica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRu07pY2LUvMWhQZD-DoqSmwofDV-HmS-9hQRfxT5sqIMFH7PuXkQPgCuMCc2"
-    },
-    {
-      "query": "togo",
-      "search_volume": 500,
-      "increase": 300,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "7ocFw3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRh3ZNesXpRUtCg2G8LW_b41G5uuwrklC4bOH-qDwC3l8Ufghon4o5j3d9BZFPsznJQpfeP8SCB8AStQ58g"
-    },
-    {
-      "query": "supermarket chain",
-      "search_volume": 10000,
-      "increase": 200,
-      "categories": [
-        "other"
-      ],
-      "news_token": "9Vu1Hnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRh0r_wWLUvMWhQZD-Jrf1B4i83UiE9NR-FWJW1DUy78Sg_AByqkjOg"
-    },
-    {
-      "query": "michael burry warning nvidia investors",
-      "search_volume": 2000,
-      "increase": 200,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "3KbZmnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRp3m4DWLUvMWhQZD-fY8uhA-AL-cEVg"
-    },
-    {
-      "query": "where to watch chicago new years countdown",
-      "search_volume": 2000,
-      "increase": 200,
-      "categories": [
         "entertainment"
       ],
-      "news_token": "P9RBJnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRu2ctqRFqXmLQoMhfB3xjF_IfO09f98g89VjnvihqO_6NgvCBwD9nCVe"
+      "news_token": "b80zNHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRm3JNJ1FqXmLQoMhfB3TiWXIfO1dCxdD-AD3LheQ"
     },
     {
       "query": "trump emergency power grid orders",
-      "search_volume": 1000,
+      "search_volume": 5000,
       "increase": 200,
       "categories": [
         "business_and_finance"
@@ -211,42 +157,50 @@
       "news_token": "c1E6V3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh3Z99WLUvMWhQYDANEJDJY"
     },
     {
-      "query": "grok 5",
-      "search_volume": 5000,
-      "increase": 100,
+      "query": "space",
+      "search_volume": 2000,
+      "increase": 200,
       "categories": [
         "science",
         "business_and_finance"
       ],
-      "news_token": "1t6yPXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi25f9sXpeYtCg0GANMaDOA"
+      "news_token": "bY2YEHica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZG7fX9cotS8xaFBkP50311kfla_XdrUOT_5gsh83V6zZai8Kck30FRbxSQgyIfx78ChR-rtAmFL17ji8Jf9OQzCn8B4y4UfuOEEyj2HXLNQJFnE3-HwneaLIrCn5FwHUV_iRLUvwAN9m2m"
     },
     {
-      "query": "hong kong",
-      "search_volume": 5000,
-      "increase": 100,
+      "query": "nvidia stock outlook end 2027",
+      "search_volume": 2000,
+      "increase": 200,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "EHTrLXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRp0JB_sWpeYtCg2G8LW7f9mg8B-fjEbm6_iY-6PwSzKZUdR3yXNC-ABlYSii"
+      "news_token": "oOupi3ica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRp1Y81OLUvMWhQZD-NotJ7JR-F_cjZH5Wq1Rqch8Hc35m1HUN7FoIPM17QtfQfgA6ZQuaw"
     },
     {
-      "query": "data center",
-      "search_volume": 5000,
-      "increase": 100,
+      "query": "california new years countdown live",
+      "search_volume": 1000,
+      "increase": 200,
       "categories": [
-        "business_and_finance"
+        "hobbies_and_leisure"
       ],
-      "news_token": "1tlLfXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRp3GCScWpeYtCg2G8jMfnUHhS-7XROZrX7q2E0Xew-IDMl8rTmAeinyjqSoKv_ueFwo_se83hA8AEGA7yg"
+      "news_token": "QWzD9Hica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRh3-I4qLUvMWhQZD-Np39h9H5uuEf7dG4Xd9m4XCz5fMQuEv9liCwvdR_gDhAwAuTi_B"
     },
     {
-      "query": "submarine",
+      "query": "home prices",
+      "search_volume": 500,
+      "increase": 200,
+      "categories": [
+        "other"
+      ],
+      "news_token": "nxC1nnica1xTlFpYmlpcEp-SWJJ4h0F88nkGBgZGHRsZ1kWpeYtCg6H89pA0FH7Le38UvqjvXhQ-a3oSMl_7ufM_FPmG2V4o_FkCPCj8qLVfUfghrodQ-NnSISh8bw5OFH4_92oUfnOeOgq_0bQdxX1f1Sai2lddgczXYPxpjCI_b6cKqn80tqLwvT5cQeFLLsxA5qvPtd8A4QMAvyyHhQ"
+    },
+    {
+      "query": "jensen huang nvidia stock donation",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
-        "law_and_government",
         "business_and_finance"
       ],
-      "news_token": "PhMuqnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRh2rjTGLUvMWhQZD-e3ps5D52o8SJVD4U4TYUNQrPSpBkfcReo_Cj_K0Q-FHvFwG4QMAunYzlg"
+      "news_token": "WG5vsXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRm2R7vBFqXmLQoOh_CYWDWS-Tm2UJgp_7rqdKPxki9co_NBDf5H5Glla3ijynno3IXwAmP4zow"
     },
     {
       "query": "elon musk fortune end 2026",
@@ -255,63 +209,46 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "TB2zYXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRh2n2GOL0ooWhQZD-XlTtqHwQfKpeajyyHyp7beR-VrVos-Q-eq3O64h8zUTdoeg6GddNRnCBwDqKjvN"
+      "news_token": "wHPjgXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh2n2GOL0ooWhQZD-XlTtkH4AMapEoU"
     },
     {
-      "query": "copper price",
+      "query": "nye countdown for kids 2027",
       "search_volume": 2000,
       "increase": 100,
       "categories": [
-        "business_and_finance"
+        "entertainment",
+        "hobbies_and_leisure"
       ],
-      "news_token": "TG_NgHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu0Ln_gWpeYtCg2G8HXqtTtQ-JVfdiPztWNeXkWRL0zzROHLrT2GzNfIef4Vma8VOmMVMl9zSsEBFH6SSAiEDwA0O0Iq"
+      "news_token": "CBfwTXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRp0mxsOLUvMWhQZD-Np7_r5B5uvEfgtDkd_HboAi7zv5Ior8vQ8LUfjLn6ehqE8Lm4PCt05YjcKX8fkO4QMAQwpCbA"
     },
     {
-      "query": "gucci kering footwear handbag waste",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "shopping",
-        "business_and_finance"
-      ],
-      "news_token": "V2vTTXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRp2qGQ8WpeYtCg2G8lnOHELh5143gvABLa0Ypw"
-    },
-    {
-      "query": "boil water advisory richmond va",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "yBhF2nica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRp0c0dZFqXmLQoMBzUYMFQ"
-    },
-    {
-      "query": "plumber",
+      "query": "robert downey jr.",
       "search_volume": 1000,
       "increase": 100,
       "categories": [
-        "business_and_finance",
-        "hobbies_and_leisure"
+        "entertainment"
       ],
-      "news_token": "V-xjyHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRp20sMRFqXmLQoOh_Pht51D4lR93o_AbYk-i8Jt8ziLztY2vHkTmq6-tU4fwAUSVMGQ"
+      "news_token": "YwHd1nica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRp0JAQcXpeYtCg2G8p1fnkDhO8neQ-Zrf3m0H0Xer1Ufma_19UcwivrtZ5SR-RoX1aejqE-X34LM13x_ZDsK37KlEoXvq_ERwgcAYfFOfw"
     },
     {
-      "query": "2026 countdown",
-      "search_volume": 500,
+      "query": "countdown till 2027",
+      "search_volume": 1000,
       "increase": 100,
       "categories": [
-        "games"
+        "travel_and_transportation",
+        "hobbies_and_leisure",
+        "entertainment"
       ],
-      "news_token": "VmOKAXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRq1u5-mLUvMWhQZD-DpdR--h8JsYD6Pw-2plIXwA2EYd-g"
+      "news_token": "JZW-Anica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRp3JN64sSs1bFBoMANbmDU4"
     },
     {
-      "query": "frontier airlines",
-      "search_volume": 10000,
-      "increase": 75,
+      "query": "land clearing",
+      "search_volume": 200,
+      "increase": 100,
       "categories": [
-        "law_and_government"
+        "business_and_finance"
       ],
-      "news_token": "kyu8WXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRh2Jb8sWpeYtCg2G8u2PKKHwWzZ9QOFLrGxA4RfM0EDma09rrILwAU8sKZo"
+      "news_token": "LgkKXHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRp2GPysWpeYtCg2G8jPNVCF8ANFfEkY"
     },
     {
       "query": "s&p 500",
@@ -320,20 +257,23 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "bmagFnica1xTlFpYmlpcEp-SWJJ4h8F68nkGBgZGncovuxel5i0KDYby-yS9kfna87ano8grTc1F4ae41qPwYxjDUfgZh16g8Ou1O1D4seanUPgTK7hR-Bz2hih8y0m_UfitM9eg8Kve86K4P_TzQxT5TqM5KPyue1eQ-Vpa19SQ-RqndZ6gmHfntTuKfqESHRT5mJdXUcwrbVZGUR8_dzIKP1KlGEX9Ls86FPNu3_FHUd_megNFPmcPJ4p8g6cZinxjiiuK-bEejMh8zYmbNqPol7V-hSKfwLQIxbwZ586jqG_5-Bo1vJd-RLW_5B1q_Pmjqn-x0AaF73CDC0V9cuV7FH7tDBT_aF9fKoki75o9D4VvIc6Pwu9_vA-FHzLRFsW8YDsxFPm8tEko_NId4ijhyZfRh8xXb_70DCX8ms6g5g-DI_dR-L7CJij8pjufUfgmWtDwBgClOFue"
+      "news_token": "N3kiU3ica1xTlFpYmlpcEp-SWJJ4h0Fw8nkGBgZGncovuxel5i0KDYby7YMXofAnxx9C4WvO34zCFyrRQeZrt51SQ5FXUL6GzNcQ-H4XRX3OHk5kvtbd8sUo-t3XTEBR35jiisJ_sdAGRX2b6w0U_pQACRTzYz0YkfmaEzdB_QMA8t9owQ"
     },
     {
-      "query": "nasdaq composite",
-      "search_volume": 1000,
+      "query": "is safeway open on new year's day",
+      "search_volume": 2000,
       "increase": 75,
       "categories": [
-        "business_and_finance"
+        "hobbies_and_leisure",
+        "shopping",
+        "business_and_finance",
+        "food_and_drink"
       ],
-      "news_token": "D4JCEnica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRh374EWLUvMWhQZD-Nptp9SQ-TqVX3aj8DXnb0bhC5XoQPgA1EIjSQ"
+      "news_token": "ZFcLiHica1xTlFpYmlpcEp-SWJI4afJ5BgYGRp0FN74uSs1bFBoM4WuelLgL4QMA32QThg"
     },
     {
       "query": "nsa nist cryptography mitigation warning",
-      "search_volume": 1000,
+      "search_volume": 2000,
       "increase": 75,
       "categories": [
         "technology"
@@ -341,13 +281,25 @@
       "news_token": "A6rsSXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh2PBR6LUvMWhQYDAM6vDD8"
     },
     {
-      "query": "cryptocurrency",
+      "query": "is hannaford open on new year's day",
       "search_volume": 500,
+      "increase": 75,
+      "categories": [
+        "food_and_drink",
+        "business_and_finance",
+        "hobbies_and_leisure",
+        "shopping"
+      ],
+      "news_token": "foqcg3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRp1qzmuLUvMWhQZD-JonJe5C-ADFlhJz"
+    },
+    {
+      "query": "石油",
+      "search_volume": 200,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "J1yhrXica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRu3Ljc8XpeYtCg2G8HWiPRKR-dqZPzxR5N1yFVHkp28ORuH_nMaOwl_xPwyFP6szHpmvVXopD0XeR7gHha_24zIyX_OuwjIIHwCX7E0K"
+      "news_token": "BJmKHXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu2dW3YtqspYFBoM4es4Jhej8GdbdKHwy8T0Ufjz5S1Q-Jb-r1H45VckkfnaDdO7IXwAC4w0cw"
     },
     {
       "query": "burt reynolds",
@@ -357,83 +309,100 @@
         "business_and_finance",
         "law_and_government"
       ],
-      "news_token": "Yi4mGXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRp3SeV2LUvMWhQZD-NqX0xmR-ToycVNR-JlxphA-ALkgHN4"
+      "news_token": "25h9xHica1xTlFpYmlpcEp-SWJI4efJ5BgYGRp3SeV2LUvMWhQZD-NqX0xmR-TqZcaYQPgAWLReA"
     },
     {
-      "query": "loans",
-      "search_volume": 200,
+      "query": "copper price",
+      "search_volume": 100,
       "increase": 75,
       "categories": [
-        "business_and_finance",
-        "jobs_and_education"
+        "business_and_finance"
       ],
-      "news_token": "wSBpC3ica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZGzek3Fy9KzVsUGgzh66Qq1qHwU1zrUfiVSyai8EOc41H4xQoLkfnadolbUfhOmxxR1FclFqLw215MRuGXqdag8peeRuF3tmuj8G2jbFD4LVqfUezfeloaRb49eD4Kv3p3DgpfwRxFXiukGyW8tJ8G90D4APrUfwk"
+      "news_token": "9maVUXica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu0Ln_gWpeYtCg2G8HUK0zxR-BN3fUPhy609hszXyHn-FZmvFTpjFTJfM0kkBIU_peAAhA8Ak3o2Wg"
     },
     {
-      "query": "trump account deadline",
+      "query": "time count down",
+      "search_volume": 100,
+      "increase": 75,
+      "categories": [
+        "entertainment"
+      ],
+      "news_token": "o-Lwonica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRp26EzcXpeYtCg2G8LVvhGgi87Wepwoj83XEM35B-ADkoR5F"
+    },
+    {
+      "query": "gas prices",
       "search_volume": 2000,
       "increase": 50,
       "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "TB2aynica1xTlFpYmlpcEp-SWJI4afJ5BgYGRp3SHeKLUvMWhQZD-RMOZUD4AMR5Elw"
-    },
-    {
-      "query": "dan schulman",
-      "search_volume": 2000,
-      "increase": 50,
-      "categories": [
         "business_and_finance",
-        "technology"
+        "autos_and_vehicles"
       ],
-      "news_token": "yi3ACHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh3fq4mLUvMWhQYDANEzDJI"
-    },
-    {
-      "query": "gucci ceo",
-      "search_volume": 1000,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "cC4XkXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRh2WM4cWpeYtCg2G8qtmPEDhZ9cmQ_gAJiIYfA"
+      "news_token": "ybs6Vnica1xTlFpYmlpcEp-SWJJ4h0F48nkGBgZGnVnPXBal5i0KDYby-VdrovDj5UJR-JwlW5D5Wvv-o-qPu6iEwi9ldkThm-cZovAt_V-j8G2OByLztSMXvESRT7xbhsL3ajyDon7-PksU-UU25Sj8IM1_KPy-iPMo_lk79y2KvGyGMIQPAD1Mc0o"
     },
     {
       "query": "alaska airlines 2027 route cuts",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "travel_and_transportation",
+        "business_and_finance"
+      ],
+      "news_token": "KoEmN3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRp385XqLUvMWhQZD-anHr6PwbWP5IXwAF5MXnQ"
+    },
+    {
+      "query": "happy new year countdown",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "hobbies_and_leisure"
+      ],
+      "news_token": "wGRNbHica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRp2ub7MWpeYtCg2G8LUPJvuh8O_sP47C3_P3DTJf63mqMDJfp1XbHMIHAM0vK24"
+    },
+    {
+      "query": "elon musk spacex shares gift",
       "search_volume": 500,
       "increase": 50,
       "categories": [
-        "travel_and_transportation"
+        "business_and_finance"
       ],
-      "news_token": "tlfXG3ica1xTlFpYmlpcEp-SWJI4efJ5BgYGRp3U49cXpeYtCg2G8vOX66HwbWP5IXwAI4MXnQ"
+      "news_token": "CxaUWHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRp3SHeKLUvMWhQZD-RMOZSDz1e6-3YrM18pT_g3hAwDfox79"
     },
     {
-      "query": "shadow and cleo eagles",
-      "search_volume": 200,
+      "query": "debt",
+      "search_volume": 500,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "Fa5KNXica1xTlFpYmlpcEp-SWJJ4h0F08nkGBgZGrTtbFBel5i0KDYbwtUVii1H4s-bII_N1qvQMUfjad3ej8Puk4lH4mvM3o5i3e7k0qnnJdsh8rZumoSjy_O8foKpPLEThL-b-jcKf9f0nCj9m9hwUfvKjNSj8-YecUPhciQ4ofKv7B5H5mgkvNqC4N2jWCwgfAFvegVM"
+    },
+    {
+      "query": "countdown timer to 2027",
+      "search_volume": 500,
       "increase": 50,
       "categories": [
         "hobbies_and_leisure",
-        "pets_and_animals"
+        "entertainment"
       ],
-      "news_token": "VIixq3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRp3kQLdFqXmLQoMBzRwMCQ"
+      "news_token": "uKtydnica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu3GcqNFqXmLQoOh_B2B5RA-AMAfEgY"
     },
     {
-      "query": "gopro stock",
-      "search_volume": 100,
+      "query": "bear bachmeier parents",
+      "search_volume": 200,
       "increase": 50,
       "categories": [
-        "technology",
-        "business_and_finance"
+        "other"
       ],
-      "news_token": "U0RX0nica1xTlFpYmlpcEp-SWJI4afJ5BgYGRu2W5e8XpeYtCg2G8HU6JGogfADSmhKT"
+      "news_token": "N_oqwXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh3PGYsWpaQuCg2G8uM93kD4AMbLEmA"
     },
     {
-      "query": "ubisoft",
-      "search_volume": 100,
+      "query": "widow's bay",
+      "search_volume": 200,
       "increase": 50,
       "categories": [
-        "business_and_finance"
+        "entertainment"
       ],
-      "news_token": "L45fTnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRp2iVbmLUvMWhQYDANF8DJg"
+      "news_token": "wxgqC3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRp3MhRaLUvMWhQZD-TP_XkLhG7_wRuG36zeh8Ds7jqLwXXfwIPO1pzP8ReHLPfqMzFcPVwiE8AHfbDr2"
     }
   ]
 }
