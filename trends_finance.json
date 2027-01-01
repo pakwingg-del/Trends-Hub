@@ -10,12 +10,22 @@
     "strategy": "Slim SerpAPI: few categories + scoop from all@24; empty never overwrites",
     "provider": "serpapi",
     "config": {
-      "keywords_count": 35,
+      "keywords_count": 36,
       "fetch_errors": 0,
-      "last_updated_hkt": "2027-01-01 00:31:01"
+      "last_updated_hkt": "2027-01-01 03:30:56"
     }
   },
   "trending_seeds": [
+    {
+      "query": "restaurant chain",
+      "search_volume": 10000,
+      "increase": 1000,
+      "categories": [
+        "business_and_finance",
+        "law_and_government"
+      ],
+      "news_token": "Eq_i6Hica1xTlFpYmlpcEp-SWJI4c_J5BgYGRp2i5JuLUvMWhQZD-S0bG1D4eR9UUPh19z-g8GN0TFH4VVetUPiiW1aj8Ft3n0Phhy_ggvAB_Nc7gg"
+    },
     {
       "query": "bank",
       "search_volume": 2000,
@@ -36,12 +46,22 @@
     },
     {
       "query": "january social security payment schedule",
-      "search_volume": 10000,
+      "search_volume": 20000,
       "increase": 800,
       "categories": [
         "business_and_finance"
       ],
       "news_token": "4PrISHica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRh0O-4RFqXmLQoMhfG055i3IfK2Iq8dR-HFd4RA-AIjaHKY"
+    },
+    {
+      "query": "walmart hours new years eve",
+      "search_volume": 200000,
+      "increase": 700,
+      "categories": [
+        "shopping",
+        "hobbies_and_leisure"
+      ],
+      "news_token": "wU83cHica1xTlFpYmlpcEp-SWJJ4h0Fp8nkGBgZGzZMSdxel5i0KDYbwdZKfyqLwc49mofAVVgui8Ps0H6HwAw7uROHbFm5A4VfvOofM13LTEkCRj9tTgczX9p6shSIf_C0ZhZ8z5z0KP2a3Mgq_68gHFPu2txShmB-69CMyX6PyqxGK_hLPGyj89nQbVP9wXkPlzz-Cwo-cpoTC7712H5VfsQnFPUt_bUbmq04_OxfFfT6nUMJLs1q3H8U82Sp1FPNmHT2Gwt_z9w2K-jQXexR-XoYMhA8AY0LOTA"
     },
     {
       "query": "college football playoffs bracket",
@@ -50,17 +70,7 @@
       "categories": [
         "other"
       ],
-      "news_token": "HS164Xica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo3QJ7WLUvMWhQZD-DruDHeR-VrelVko8jaf1FH4Sdcdkfna008uQZGvd1uLwtfdnAjhAwAIhzS_"
-    },
-    {
-      "query": "walmart hours new years eve",
-      "search_volume": 200000,
-      "increase": 600,
-      "categories": [
-        "shopping",
-        "hobbies_and_leisure"
-      ],
-      "news_token": "C5d9s3ica1xTlFpYmlpcEp-SWJJ4h0F58nkGBgZGzZMSdxel5i0KDYbwdZKfyqLw29NtUPgxu5VR-EKl5ih828INKPy2S5NR-AqrBVH41bvOIfO13LQEUOTj9lSg8COnKaHwa3hQ3KftPVkLRT5nznsUvuCVVSj84G_JyHyNyq9GKPJdRz6guG97SxGKfaFLP6KoDzi4E4WfN-0tCr_E8waq_zmvofLnH0Exf-mvzch81eln56K41-cUSnhpVuv2o5gnW6WOYt6so8dQ5NNc7FHdmyGDon7P3zcQPgBw5NJa"
+      "news_token": "9bPf4nica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRo3QJ7WLUvMWhQZD-DruDHeR-VrelVko8jaf1FH4Sdcdkfna008uQZHX3ZyIwo-6oA_hAwAFCDSm"
     },
     {
       "query": "what time does the stock market close today",
@@ -69,16 +79,16 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "Oq1LqXica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRu3QpR8XpeYtCg2G8DVumJ5H5msfWrsRRV7g-11kvuZJCRS-Ts6c9yj8qjo3CB8Ap40xmg"
+      "news_token": "93R6w3ica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRu3QpR8XpeYtCg2G8DVumJ5H5msfWrsRRV7g-11kvuZJCRS-Ts6c98h89eZPz1DUT9y0GcIHAAxtOPQ"
     },
     {
-      "query": "supermarket chain",
+      "query": "restaurant",
       "search_volume": 10000,
-      "increase": 300,
+      "increase": 500,
       "categories": [
-        "other"
+        "business_and_finance"
       ],
-      "news_token": "VArJHXica1xTlFpYmlpcEp-SWJI4e_J5BgYGRh0r_wWLUvMWhQZD-ZGJ6ch8zW9qD1H48q_EUNQnBaqg8q_zIPO1n7Fwo8gbvY1F4TdNRTWv_lISCt9YUxLCBwDdE0Nm"
+      "news_token": "2M1_zXica1xTlFpYmlpcEp-SWJJ4h0Fo8nkGBgZGbfe2A4tS8xaFBkP4OkXJN1H4tkcWoPDbMjNR-D2zVJH5micl7iLztQs-SqOor951DoXf2saPwu98rIDCV1gtiMzXWuCXgWL-m8lZKOrj4i-j8Dt0xFD44VmiqPZdikfht0s4QfgA3qtt2g"
     },
     {
       "query": "togo",
@@ -90,22 +100,31 @@
       "news_token": "7ocFw3ica1xTlFpYmlpcEp-SWJI4c_J5BgYGRh3ZNesXpRUtCg2G8LW_b41G5uuwrklC4bOH-qDwC3l8Ufghon4o5j3d9BZFPsznJQpfeP8SCB8AStQ58g"
     },
     {
-      "query": "nvidia stock outlook 2027",
+      "query": "supermarket chain",
+      "search_volume": 10000,
+      "increase": 200,
+      "categories": [
+        "other"
+      ],
+      "news_token": "-5Lqu3ica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRh0r_wWLUvMWhQZD-ZGJ6ch8zW9qD1H48q_EIHwAsggdXA"
+    },
+    {
+      "query": "new year countdown",
+      "search_volume": 2000,
+      "increase": 200,
+      "categories": [
+        "hobbies_and_leisure"
+      ],
+      "news_token": "XFX5FHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRp3Yb2GLUvMWhQZD-b3LbqPwu47eQ-Zr_QmtQeZrH0z2Q1GfK7gARX3l7lQIHwCD6DC-"
+    },
+    {
+      "query": "data center",
       "search_volume": 5000,
       "increase": 100,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "VlZInHica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRp1Y81OLUvMWhQZD-NprSnch87Vao1JR5L-4GyPzNe0LX0H4ANiqI8k"
-    },
-    {
-      "query": "widows bay",
-      "search_volume": 5000,
-      "increase": 100,
-      "categories": [
-        "entertainment"
-      ],
-      "news_token": "LgPBHHica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRp3MhRaLUvMWhQZD-RWlv1H4rjt4UPjGL7xR-OZtkij8xpK5KHxf-yfIfG25R5-R-erhCoEo6tv1m1DUv5OMRnVf8V0IHwDEYEr7"
+      "news_token": "B8Ah0nica1xTlFpYmlpcEp-SWJI4Z_J5BgYGRp3GCScWpeYtCg2G8jMfnUHlf_2DzNe-dG0ninyvxRQUfo_LJ1S-AgcKX3K_Jgo_se83qvpUKRT75gVwIfO14gTmQfgAk11M5A"
     },
     {
       "query": "grok 5",
@@ -115,17 +134,7 @@
         "science",
         "business_and_finance"
       ],
-      "news_token": "1t6yPXica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRi25f9sXpeYtCg0GANMaDOA"
-    },
-    {
-      "query": "data center",
-      "search_volume": 2000,
-      "increase": 100,
-      "categories": [
-        "business_and_finance",
-        "science"
-      ],
-      "news_token": "eFUtvHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRp3GCScWpeYtCg2G8jMfnUHma1-6thNFXnK_JjJf69BMPRT1F3PEUNQn9v1G4TP83o-iP05gHor-10tYIXwAVtpCQQ"
+      "news_token": "hvl2vXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRi25f9sXpeYtCg2G8HW65U6j8GMYwyF8AB-2F6Y"
     },
     {
       "query": "faa boeing jets",
@@ -144,7 +153,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "-fhWLnica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu0Ln_gWpeYtCg2G8HXqtTtQ-JVfdiPztWNeXkWRL0zzROHLrT2GzNfIef4Vma8VOmMVMl8zSSQEhT-l4ACEDwAkm0Iq"
+      "news_token": "TG_NgHica1xTlFpYmlpcEp-SWJI4a_J5BgYGRu0Ln_gWpeYtCg2G8HXqtTtQ-JVfdiPztWNeXkWRL0zzROHLrT2GzNfIef4Vma8VOmMVMl9zSsEBFH6SSAiEDwA0O0Iq"
     },
     {
       "query": "gucci kering footwear handbag waste",
@@ -176,33 +185,14 @@
       "news_token": "V-xjyHica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRp20sMRFqXmLQoOh_Pht51D4lR93o_AbYk-i8Jt8ziLztY2vHkTmq6-tU4fwAUSVMGQ"
     },
     {
-      "query": "new years countdown",
-      "search_volume": 1000,
-      "increase": 100,
-      "categories": [
-        "entertainment",
-        "hobbies_and_leisure"
-      ],
-      "news_token": "6_LF7nica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRp0mxsOLUvMWhQZD-NoHk_2Q-ToiGTEo8rOOHkPh7_n7BsIHAMPNJKI"
-    },
-    {
-      "query": "submarine",
+      "query": "brazil",
       "search_volume": 500,
       "increase": 100,
       "categories": [
         "law_and_government",
         "business_and_finance"
       ],
-      "news_token": "n35fZnica1xTlFpYmlpcEp-SWJI4Y_J5BgYGRh2rjTGLUvMWhQZD-SKB51H47emzkPnaU4TYUOQ5Y6NR-NW5f1D4qVuqUfRHvFwG4QMApy80BQ"
-    },
-    {
-      "query": "countdown to 2027",
-      "search_volume": 500,
-      "increase": 100,
-      "categories": [
-        "law_and_government"
-      ],
-      "news_token": "5-X1IXica1xTlFpYmlpcEp-SWJI4dfJ5BgYGRh2xg1MWpeYtCg2G8LVnHT2GzNexUolAkd_z9w2KfBPjYQgfAPBYJHo"
+      "news_token": "AEcwuXica1xTlFpYmlpcEp-SWJI4a_J5BgYGRp2mW18XpeYtCg2G8q0TeZD52hG2y1DkXSwzUfipi7hQ5fuyUfTXxiaiyPuYt6HIf_dZgMJ3O1sK4QMA6Q4-6Q"
     },
     {
       "query": "s&p 500",
@@ -211,7 +201,7 @@
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "oOkPc3ica1xTlFpYmlpcEp-SWJJ4h0F18nkGBgZGncovuxel5i0KDYby7YMXIfO1206pocgLleig8DXnb0bmawh8v4si3-Z6A8W823f8UfiNKa4o6hs8zVD41W53kPlasR6MyHzNiZtQ7NdMYEJ1_4xz51HMa_n4GkU-dOlHFH7My6so6mPNT6HwLf1R9Tvc4EKRT658j-q_knco_OtLJVHUs6Ynoci_WGiDIp_eheI_ndId4ijqg-3EUOQDAg-i8PPSJqGEH19GH4q8wZH7KHxfYRMUvtLUXBR-053PKHwTLWj4AgC5Et0X"
+      "news_token": "DG_TJnica1xTlFpYmlpcEp-SWJJ4h8Fw8nkGBgZGncovuxel5i0KDYby7YMXIfO1206pochrzt-Mwhcq0UHmawh8v4uiP-blVRT-ggPPkPla_18aoZhXsUoORf1C5g0o8vkHdFH4MdNQ7Ncx6jdB0d-Y4orCv33HH0V9m-sNFPmcPZwo8g2eZijujfVgROZrTtyEGh6y1q9Q5BOYUMPzxUIbFPUtH1-jyIcu_YjCP7R2I0r43jA9j6I_1vwUCt_SH9U8hxtcKPLJle9Rw6fkHQr_-lJJFPW8vv9R-CXNKP7T7oy9jCLvk2qKwg-ZaIuiPthODEU-L20SCr90hzhKePNl9CHz1Zs_oaQfHYMj91H4vsIo8a-jNDUXhd905zMK30QLGp4AFTMjTQ"
     },
     {
       "query": "frontier airlines",
@@ -223,22 +213,33 @@
       "news_token": "kyu8WXica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRh2Jb8sWpeYtCg2G8u2PKKHwWzZ9QOFLrGxA4RfM0EDma09rrILwAU8sKZo"
     },
     {
-      "query": "cryptocurrency",
+      "query": "countdown nye",
       "search_volume": 2000,
+      "increase": 75,
+      "categories": [
+        "travel_and_transportation",
+        "hobbies_and_leisure"
+      ],
+      "news_token": "PkVqt3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh27rwcXpeYtCg2G8l1dtkH4AM-nEpE"
+    },
+    {
+      "query": "cryptocurrency",
+      "search_volume": 500,
       "increase": 75,
       "categories": [
         "business_and_finance"
       ],
-      "news_token": "pNDazXica1xTlFpYmlpcEp-SWJJ4h0Fh8nkGBgZGrdJLeYtS8xaFBkP42pcbnyPzdbrsb6DwY3bsQOFrcLCi8LN1MlHMOyOrgMLP_OGJot4tVxFFfsX_MBT5aI9EFPnaT7UofB_hHhS-2o_LyHzNuwrLUPhvv6HwNSbHL0Sxz_HgfxS-RekJFPMvfOJDkQ_5gRp-nbEo9mtvNtFF4U94_RhFP4cqiryO-OJ9KOp3He9Aka9Wf4LCN6mtQOHHK7Gg-K_yC0r4qL9iUYLwAYK2wK8"
+      "news_token": "HgYkK3ica1xTlFpYmlpcEp-SWJJ4h0F48nkGBgZG7cuNzxel5i0KDYbwtUov5SHztTN_eKLwH7ZFIvN1YnbsQOFn62Si8DU4WFH0n5FVQJG3KD2BwnfLVUThZ_ZXouj_OY0dRT7aIxFFfsX_MBS-j3APCl_tx2VkvuZdhWUo_LffUPgak-MXQvgAuPJ1JQ"
     },
     {
-      "query": "new year countdown",
-      "search_volume": 500,
+      "query": "burt reynolds",
+      "search_volume": 200,
       "increase": 75,
       "categories": [
-        "hobbies_and_leisure"
+        "business_and_finance",
+        "law_and_government"
       ],
-      "news_token": "iTt-WXica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh2RjJhFqXmLQoMhfO09f99A-ADAqRLa"
+      "news_token": "Yi4mGXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRp3SeV2LUvMWhQZD-NqX0xmR-ToycVNR-JlxphA-ALkgHN4"
     },
     {
       "query": "bobby flay",
@@ -270,6 +271,26 @@
       "news_token": "JDhQNXica1xTlFpYmlpcEp-SWJI4ZfJ5BgYGRp2ShWaLMksWhQZD-ZzqS5H52pazjVH4bfliED4Amw4cVA"
     },
     {
+      "query": "nye countdown",
+      "search_volume": 200,
+      "increase": 75,
+      "categories": [
+        "hobbies_and_leisure",
+        "entertainment",
+        "food_and_drink"
+      ],
+      "news_token": "OSDoV3ica1xTlFpYmlpcEp-SWJI4bfJ5BgYGRp2eWaqLUvMWhQZD-Wlhc1D4vctuI_O1Zx09hiLfdfQeivyev28gfAB4DixA"
+    },
+    {
+      "query": "trump account deadline",
+      "search_volume": 2000,
+      "increase": 50,
+      "categories": [
+        "business_and_finance"
+      ],
+      "news_token": "OWgBw3ica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRp3SHeKLUvMWhQYDAM-tDFM"
+    },
+    {
       "query": "dan schulman",
       "search_volume": 2000,
       "increase": 50,
@@ -280,32 +301,23 @@
       "news_token": "yi3ACHica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh3fq4mLUvMWhQYDANEzDJI"
     },
     {
-      "query": "countdown nye",
+      "query": "gucci ceo",
       "search_volume": 1000,
       "increase": 50,
       "categories": [
-        "travel_and_transportation",
+        "business_and_finance"
+      ],
+      "news_token": "cC4XkXica1xTlFpYmlpcEp-SWJI4efJ5BgYGRh2WM4cWpeYtCg2G8qtmPEDhZ9cmQ_gAJiIYfA"
+    },
+    {
+      "query": "new year countdown 2027",
+      "search_volume": 1000,
+      "increase": 50,
+      "categories": [
+        "entertainment",
         "hobbies_and_leisure"
       ],
-      "news_token": "PkVqt3ica1xTlFpYmlpcEp-SWJI4afJ5BgYGRh27rwcXpeYtCg2G8l1dtkH4AM-nEpE"
-    },
-    {
-      "query": "gucci ceo",
-      "search_volume": 500,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "t84mbnica1xTlFpYmlpcEp-SWJI4cfJ5BgYGRh2WM4cWpeYtCg0GANEBDKE"
-    },
-    {
-      "query": "石油",
-      "search_volume": 200,
-      "increase": 50,
-      "categories": [
-        "business_and_finance"
-      ],
-      "news_token": "jED1DXica1xTlFpYmlpcEp-SWJI4c_J5BgYGRp2M7d8WVWUsCg2G8ltO96LwLf1fI_O10-sbUOQbJleg8MvE9FH45Vckkfla306wIvPVnXNOQvgAG7s7tQ"
+      "news_token": "6f4wQnica1xTlFpYmlpcEp-SWJI4ffJ5BgYGRp0mxsOLUvMWhQZD-NqLFv9E5uv0LruNzNd6niqMon7P3zco_Bshmij85c_TIHwAg2sxwg"
     },
     {
       "query": "the price is right at night",
